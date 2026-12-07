@@ -1,0 +1,226 @@
+=================================================================
+D1: JPEG COMPRESSION EXPERIMENTS
+=================================================================
+=================================================================
+FROZEN EXPERIMENT CONFIGURATION
+=================================================================
+GPU: NVIDIA GeForce RTX 2080 Ti
+Best epoch: 5
+Threshold: 0.8183331490
+Baseline ROC-AUC: 0.9964800601956358
+Baseline accuracy: 0.976161369193154
+Checkpoint identity: VERIFIED
+Manifest identity: VERIFIED
+Model frozen: YES
+
+Experiment 1/4
+
+=================================================================
+CONDITION: jpeg_q90
+=================================================================
+Parameters: {'experiment': 'D1', 'degradation': 'jpeg_compression', 'reference_quality': 96, 'jpeg_quality': 90, 'chroma_subsampling': '4:4:4', 'image_size': 256, 'additional_compressions': 1}
+Test manifest identity verified.
+Batch 10/52 | Elapsed: 7.5s
+Batch 20/52 | Elapsed: 13.8s
+Batch 30/52 | Elapsed: 20.2s
+Batch 40/52 | Elapsed: 26.4s
+Batch 50/52 | Elapsed: 32.5s
+Batch 52/52 | Elapsed: 32.9s
+
+CONDITION RESULTS
+accuracy                    : 0.960269
+precision                   : 0.973721
+recall                      : 0.938667
+f1                          : 0.955872
+roc_auc                     : 0.995115
+specificity                 : 0.978555
+fpr                         : 0.021445
+fnr                         : 0.061333
+roc_auc_drop                : 0.001365
+accuracy_drop               : 0.015892
+f1_drop                     : 0.018419
+
+Image quality:
+Mean finite PSNR: 37.712537074636614
+Mean SSIM: 0.9668242098607531
+
+Prediction flip analysis:
+correct_to_correct          : 1558
+correct_to_incorrect        : 39
+incorrect_to_correct        : 13
+incorrect_to_incorrect      : 26
+
+Saved files:
+/mnt/vstor/courses/csds465/kxd457/Final_project/results/robustness/predictions/jpeg_q90.csv
+/mnt/vstor/courses/csds465/kxd457/Final_project/results/robustness/metrics/jpeg_q90.json
+
+Condition completed in 33.01s
+
+Experiment 2/4
+
+=================================================================
+CONDITION: jpeg_q70
+=================================================================
+Parameters: {'experiment': 'D1', 'degradation': 'jpeg_compression', 'reference_quality': 96, 'jpeg_quality': 70, 'chroma_subsampling': '4:4:4', 'image_size': 256, 'additional_compressions': 1}
+Test manifest identity verified.
+Batch 10/52 | Elapsed: 5.8s
+Batch 20/52 | Elapsed: 11.3s
+Batch 30/52 | Elapsed: 16.8s
+Batch 40/52 | Elapsed: 22.4s
+Batch 50/52 | Elapsed: 27.9s
+Batch 52/52 | Elapsed: 28.9s
+
+CONDITION RESULTS
+accuracy                    : 0.732274
+precision                   : 0.993671
+recall                      : 0.418667
+f1                          : 0.589118
+roc_auc                     : 0.977681
+specificity                 : 0.997743
+fpr                         : 0.002257
+fnr                         : 0.581333
+roc_auc_drop                : 0.018799
+accuracy_drop               : 0.243888
+f1_drop                     : 0.385173
+
+Image quality:
+Mean finite PSNR: 33.03866887902661
+Mean SSIM: 0.9237500428898098
+
+Prediction flip analysis:
+correct_to_correct          : 1172
+correct_to_incorrect        : 425
+incorrect_to_correct        : 26
+incorrect_to_incorrect      : 13
+
+Saved files:
+/mnt/vstor/courses/csds465/kxd457/Final_project/results/robustness/predictions/jpeg_q70.csv
+/mnt/vstor/courses/csds465/kxd457/Final_project/results/robustness/metrics/jpeg_q70.json
+
+Condition completed in 28.90s
+
+Experiment 3/4
+
+=================================================================
+CONDITION: jpeg_q50
+=================================================================
+Parameters: {'experiment': 'D1', 'degradation': 'jpeg_compression', 'reference_quality': 96, 'jpeg_quality': 50, 'chroma_subsampling': '4:4:4', 'image_size': 256, 'additional_compressions': 1}
+Test manifest identity verified.
+Batch 10/52 | Elapsed: 5.8s
+Batch 20/52 | Elapsed: 11.3s
+Batch 30/52 | Elapsed: 16.9s
+Batch 40/52 | Elapsed: 22.5s
+Batch 50/52 | Elapsed: 28.0s
+Batch 52/52 | Elapsed: 28.9s
+
+CONDITION RESULTS
+accuracy                    : 0.603301
+precision                   : 1.000000
+recall                      : 0.134667
+f1                          : 0.237368
+roc_auc                     : 0.944907
+specificity                 : 1.000000
+fpr                         : 0.000000
+fnr                         : 0.865333
+roc_auc_drop                : 0.051573
+accuracy_drop               : 0.372861
+f1_drop                     : 0.736924
+
+Image quality:
+Mean finite PSNR: 31.22888727387995
+Mean SSIM: 0.8951738377353012
+
+Prediction flip analysis:
+correct_to_correct          : 959
+correct_to_incorrect        : 638
+incorrect_to_correct        : 28
+incorrect_to_incorrect      : 11
+
+Saved files:
+/mnt/vstor/courses/csds465/kxd457/Final_project/results/robustness/predictions/jpeg_q50.csv
+/mnt/vstor/courses/csds465/kxd457/Final_project/results/robustness/metrics/jpeg_q50.json
+
+Condition completed in 28.95s
+
+Experiment 4/4
+
+=================================================================
+CONDITION: jpeg_q30
+=================================================================
+Parameters: {'experiment': 'D1', 'degradation': 'jpeg_compression', 'reference_quality': 96, 'jpeg_quality': 30, 'chroma_subsampling': '4:4:4', 'image_size': 256, 'additional_compressions': 1}
+Test manifest identity verified.
+Batch 10/52 | Elapsed: 5.7s
+Batch 20/52 | Elapsed: 11.3s
+Batch 30/52 | Elapsed: 16.8s
+Batch 40/52 | Elapsed: 22.3s
+Batch 50/52 | Elapsed: 27.7s
+Batch 52/52 | Elapsed: 28.6s
+
+CONDITION RESULTS
+accuracy                    : 0.554401
+precision                   : 1.000000
+recall                      : 0.028000
+f1                          : 0.054475
+roc_auc                     : 0.897126
+specificity                 : 1.000000
+fpr                         : 0.000000
+fnr                         : 0.972000
+roc_auc_drop                : 0.099354
+accuracy_drop               : 0.421760
+f1_drop                     : 0.919817
+
+Image quality:
+Mean finite PSNR: 29.557694194887574
+Mean SSIM: 0.8589359551037433
+
+Prediction flip analysis:
+correct_to_correct          : 879
+correct_to_incorrect        : 718
+incorrect_to_correct        : 28
+incorrect_to_incorrect      : 11
+
+Saved files:
+/mnt/vstor/courses/csds465/kxd457/Final_project/results/robustness/predictions/jpeg_q30.csv
+/mnt/vstor/courses/csds465/kxd457/Final_project/results/robustness/metrics/jpeg_q30.json
+
+Condition completed in 28.61s
+
+=====================================================================================
+JPEG COMPRESSION: FINAL PERFORMANCE SUMMARY
+=====================================================================================
+ jpeg_quality  accuracy  precision   recall       f1  roc_auc      fpr      fnr
+           96  0.976161   0.963494 0.985333 0.974291 0.996480 0.031603 0.014667
+           90  0.960269   0.973721 0.938667 0.955872 0.995115 0.021445 0.061333
+           70  0.732274   0.993671 0.418667 0.589118 0.977681 0.002257 0.581333
+           50  0.603301   1.000000 0.134667 0.237368 0.944907 0.000000 0.865333
+           30  0.554401   1.000000 0.028000 0.054475 0.897126 0.000000 0.972000
+
+IMAGE QUALITY AND PERFORMANCE DROP
+ jpeg_quality mean_finite_psnr  mean_ssim  roc_auc_drop  accuracy_drop  f1_drop
+           96             None   1.000000      0.000000       0.000000 0.000000
+           90        37.712537   0.966824      0.001365       0.015892 0.018419
+           70        33.038669   0.923750      0.018799       0.243888 0.385173
+           50        31.228887   0.895174      0.051573       0.372861 0.736924
+           30        29.557694   0.858936      0.099354       0.421760 0.919817
+
+PREDICTION FLIP ANALYSIS
+ jpeg_quality  correct_to_correct  correct_to_incorrect  incorrect_to_correct  incorrect_to_incorrect  total_prediction_flips
+           96                1597                     0                     0                      39                       0
+           90                1558                    39                    13                      26                      52
+           70                1172                   425                    26                      13                     451
+           50                 959                   638                    28                      11                     666
+           30                 879                   718                    28                      11                     746
+
+=================================================================
+D1 JPEG COMPRESSION EXPERIMENTS COMPLETED
+=================================================================
+Completed degradation conditions: 4
+Images evaluated per condition: 1636
+Total degraded image evaluations: 6544
+Total duration: 2.04 minutes
+Model weights unchanged.
+Classification threshold unchanged.
+Reference dataset unchanged.
+
+Summary saved to:
+/mnt/vstor/courses/csds465/kxd457/Final_project/results/robustness/jpeg_compression_summary.csv

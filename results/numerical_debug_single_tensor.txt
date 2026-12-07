@@ -1,0 +1,982 @@
+Starting numerical debugging script...
+Imports completed.
+GPU: NVIDIA GeForce RTX 2080 Ti
+Loading manifests and DataLoaders...
+Initializing fresh pretrained ResNet-50...
+
+============================================================
+NUMERICAL DEBUGGING CONFIGURATION
+============================================================
+Input resolution: 256
+Batch size: 32
+Learning rate: 0.0001
+Weight decay: 0.01
+Random seed: 42
+Epochs: 1
+Intermediate hooks: False
+Diagnostics only: no checkpoints will be written.
+
+EPOCH 1/1
+
+Batch 1/239: starting
+Before AdamW update | Batch: 1 | Gradient norm: 2.02417 | Conv1 max gradient: 8.691454e-03
+Epoch 1 | Batch 1/239 | Loss: 0.713518 | Average: 0.713518 | Gradient norm: 2.02417 | Logits: [-0.4452, 0.3391] | Elapsed: 1.0s
+
+Batch 2/239: starting
+Before AdamW update | Batch: 2 | Gradient norm: 1.78289 | Conv1 max gradient: 7.806612e-03
+Epoch 1 | Batch 2/239 | Loss: 0.698026 | Average: 0.705772 | Gradient norm: 1.78289 | Logits: [-0.2014, 0.5654] | Elapsed: 1.3s
+
+Batch 3/239: starting
+Before AdamW update | Batch: 3 | Gradient norm: 2.04527 | Conv1 max gradient: 9.700631e-03
+Epoch 1 | Batch 3/239 | Loss: 0.683691 | Average: 0.698412 | Gradient norm: 2.04527 | Logits: [-0.1732, 0.3854] | Elapsed: 1.7s
+
+Batch 4/239: starting
+Before AdamW update | Batch: 4 | Gradient norm: 1.73835 | Conv1 max gradient: 7.856067e-03
+Epoch 1 | Batch 4/239 | Loss: 0.675433 | Average: 0.692667 | Gradient norm: 1.73835 | Logits: [-0.5011, 0.4766] | Elapsed: 2.0s
+
+Batch 5/239: starting
+Before AdamW update | Batch: 5 | Gradient norm: 1.75343 | Conv1 max gradient: 8.144836e-03
+Epoch 1 | Batch 5/239 | Loss: 0.674847 | Average: 0.689103 | Gradient norm: 1.75343 | Logits: [-0.3917, 0.4115] | Elapsed: 2.4s
+
+Batch 6/239: starting
+Before AdamW update | Batch: 6 | Gradient norm: 1.80039 | Conv1 max gradient: 1.023881e-02
+Epoch 1 | Batch 6/239 | Loss: 0.670090 | Average: 0.685934 | Gradient norm: 1.80039 | Logits: [-0.4582, 0.5217] | Elapsed: 2.8s
+
+Batch 7/239: starting
+Before AdamW update | Batch: 7 | Gradient norm: 1.81208 | Conv1 max gradient: 7.768283e-03
+Epoch 1 | Batch 7/239 | Loss: 0.691018 | Average: 0.686661 | Gradient norm: 1.81208 | Logits: [-0.3152, 0.4212] | Elapsed: 3.1s
+
+Batch 8/239: starting
+Before AdamW update | Batch: 8 | Gradient norm: 1.67715 | Conv1 max gradient: 8.788734e-03
+Epoch 1 | Batch 8/239 | Loss: 0.653497 | Average: 0.682515 | Gradient norm: 1.67715 | Logits: [-0.3058, 0.8408] | Elapsed: 3.5s
+
+Batch 9/239: starting
+Before AdamW update | Batch: 9 | Gradient norm: 2.06413 | Conv1 max gradient: 7.986133e-03
+Epoch 1 | Batch 9/239 | Loss: 0.658752 | Average: 0.679875 | Gradient norm: 2.06413 | Logits: [-0.4217, 0.8561] | Elapsed: 3.9s
+
+Batch 10/239: starting
+Before AdamW update | Batch: 10 | Gradient norm: 1.79189 | Conv1 max gradient: 1.264688e-02
+Epoch 1 | Batch 10/239 | Loss: 0.666502 | Average: 0.678537 | Gradient norm: 1.79189 | Logits: [-0.3105, 0.6483] | Elapsed: 4.3s
+
+Batch 11/239: starting
+Before AdamW update | Batch: 11 | Gradient norm: 1.89255 | Conv1 max gradient: 6.952013e-03
+Epoch 1 | Batch 11/239 | Loss: 0.654741 | Average: 0.676374 | Gradient norm: 1.89255 | Logits: [-0.2628, 0.5533] | Elapsed: 4.6s
+
+Batch 12/239: starting
+Before AdamW update | Batch: 12 | Gradient norm: 1.72349 | Conv1 max gradient: 9.596293e-03
+Epoch 1 | Batch 12/239 | Loss: 0.635539 | Average: 0.672971 | Gradient norm: 1.72349 | Logits: [-0.5733, 0.5522] | Elapsed: 4.9s
+
+Batch 13/239: starting
+Before AdamW update | Batch: 13 | Gradient norm: 1.91292 | Conv1 max gradient: 1.010167e-02
+Epoch 1 | Batch 13/239 | Loss: 0.611465 | Average: 0.668240 | Gradient norm: 1.91292 | Logits: [-0.5840, 0.7091] | Elapsed: 5.2s
+
+Batch 14/239: starting
+Before AdamW update | Batch: 14 | Gradient norm: 1.80995 | Conv1 max gradient: 2.045872e-02
+Epoch 1 | Batch 14/239 | Loss: 0.642358 | Average: 0.666391 | Gradient norm: 1.80995 | Logits: [-0.6957, 0.7384] | Elapsed: 5.6s
+
+Batch 15/239: starting
+Before AdamW update | Batch: 15 | Gradient norm: 1.78323 | Conv1 max gradient: 9.571680e-03
+Epoch 1 | Batch 15/239 | Loss: 0.614787 | Average: 0.662951 | Gradient norm: 1.78323 | Logits: [-0.4437, 0.7106] | Elapsed: 5.9s
+
+Batch 16/239: starting
+Before AdamW update | Batch: 16 | Gradient norm: 1.75724 | Conv1 max gradient: 1.666896e-02
+Epoch 1 | Batch 16/239 | Loss: 0.637328 | Average: 0.661349 | Gradient norm: 1.75724 | Logits: [-0.5166, 0.8218] | Elapsed: 6.2s
+
+Batch 17/239: starting
+Before AdamW update | Batch: 17 | Gradient norm: 1.67299 | Conv1 max gradient: 9.145859e-03
+Epoch 1 | Batch 17/239 | Loss: 0.586294 | Average: 0.656934 | Gradient norm: 1.67299 | Logits: [-0.5469, 1.2379] | Elapsed: 6.6s
+
+Batch 18/239: starting
+Before AdamW update | Batch: 18 | Gradient norm: 1.77329 | Conv1 max gradient: 1.142960e-02
+Epoch 1 | Batch 18/239 | Loss: 0.578922 | Average: 0.652600 | Gradient norm: 1.77329 | Logits: [-0.4201, 0.9145] | Elapsed: 6.9s
+
+Batch 19/239: starting
+Before AdamW update | Batch: 19 | Gradient norm: 1.81376 | Conv1 max gradient: 9.408820e-03
+Epoch 1 | Batch 19/239 | Loss: 0.599596 | Average: 0.649811 | Gradient norm: 1.81376 | Logits: [-0.7024, 1.1635] | Elapsed: 7.3s
+
+Batch 20/239: starting
+Before AdamW update | Batch: 20 | Gradient norm: 1.80556 | Conv1 max gradient: 1.460006e-02
+Epoch 1 | Batch 20/239 | Loss: 0.583411 | Average: 0.646491 | Gradient norm: 1.80556 | Logits: [-0.8404, 1.1096] | Elapsed: 7.7s
+
+Batch 21/239: starting
+Before AdamW update | Batch: 21 | Gradient norm: 1.93105 | Conv1 max gradient: 1.318481e-02
+Epoch 1 | Batch 21/239 | Loss: 0.605106 | Average: 0.644520 | Gradient norm: 1.93105 | Logits: [-0.6011, 0.8239] | Elapsed: 8.1s
+
+Batch 22/239: starting
+Before AdamW update | Batch: 22 | Gradient norm: 1.91998 | Conv1 max gradient: 9.526977e-03
+Epoch 1 | Batch 22/239 | Loss: 0.561185 | Average: 0.640732 | Gradient norm: 1.91998 | Logits: [-0.5814, 0.8975] | Elapsed: 8.4s
+
+Batch 23/239: starting
+Before AdamW update | Batch: 23 | Gradient norm: 2.08203 | Conv1 max gradient: 1.725560e-02
+Epoch 1 | Batch 23/239 | Loss: 0.640383 | Average: 0.640717 | Gradient norm: 2.08203 | Logits: [-0.5452, 1.1640] | Elapsed: 8.8s
+
+Batch 24/239: starting
+Before AdamW update | Batch: 24 | Gradient norm: 2.35006 | Conv1 max gradient: 1.749320e-02
+Epoch 1 | Batch 24/239 | Loss: 0.601915 | Average: 0.639100 | Gradient norm: 2.35006 | Logits: [-0.8585, 1.0185] | Elapsed: 9.1s
+
+Batch 25/239: starting
+Before AdamW update | Batch: 25 | Gradient norm: 2.39614 | Conv1 max gradient: 2.193624e-02
+Epoch 1 | Batch 25/239 | Loss: 0.629591 | Average: 0.638720 | Gradient norm: 2.39614 | Logits: [-0.6939, 1.0482] | Elapsed: 9.5s
+
+Batch 26/239: starting
+Before AdamW update | Batch: 26 | Gradient norm: 2.02413 | Conv1 max gradient: 1.125188e-02
+Epoch 1 | Batch 26/239 | Loss: 0.626827 | Average: 0.638262 | Gradient norm: 2.02413 | Logits: [-1.8918, 2.1125] | Elapsed: 9.8s
+
+Batch 27/239: starting
+Before AdamW update | Batch: 27 | Gradient norm: 2.024 | Conv1 max gradient: 1.294330e-02
+Epoch 1 | Batch 27/239 | Loss: 0.532527 | Average: 0.634346 | Gradient norm: 2.024 | Logits: [-0.8640, 1.3037] | Elapsed: 10.1s
+
+Batch 28/239: starting
+Before AdamW update | Batch: 28 | Gradient norm: 1.91656 | Conv1 max gradient: 3.106313e-02
+Epoch 1 | Batch 28/239 | Loss: 0.504491 | Average: 0.629709 | Gradient norm: 1.91656 | Logits: [-1.1622, 1.9280] | Elapsed: 10.5s
+
+Batch 29/239: starting
+Before AdamW update | Batch: 29 | Gradient norm: 1.8567 | Conv1 max gradient: 1.543817e-02
+Epoch 1 | Batch 29/239 | Loss: 0.553791 | Average: 0.627091 | Gradient norm: 1.8567 | Logits: [-0.8722, 1.5423] | Elapsed: 10.9s
+
+Batch 30/239: starting
+Before AdamW update | Batch: 30 | Gradient norm: 2.3703 | Conv1 max gradient: 1.752438e-02
+Epoch 1 | Batch 30/239 | Loss: 0.532865 | Average: 0.623950 | Gradient norm: 2.3703 | Logits: [-2.5561, 3.1236] | Elapsed: 11.3s
+
+Batch 31/239: starting
+Before AdamW update | Batch: 31 | Gradient norm: 2.20224 | Conv1 max gradient: 3.183400e-02
+Epoch 1 | Batch 31/239 | Loss: 0.470829 | Average: 0.619010 | Gradient norm: 2.20224 | Logits: [-1.3479, 1.6470] | Elapsed: 11.6s
+
+Batch 32/239: starting
+Before AdamW update | Batch: 32 | Gradient norm: 2.04071 | Conv1 max gradient: 2.237879e-02
+Epoch 1 | Batch 32/239 | Loss: 0.507331 | Average: 0.615520 | Gradient norm: 2.04071 | Logits: [-1.4430, 1.8229] | Elapsed: 11.9s
+
+Batch 33/239: starting
+Before AdamW update | Batch: 33 | Gradient norm: 1.72135 | Conv1 max gradient: 1.051468e-02
+Epoch 1 | Batch 33/239 | Loss: 0.475147 | Average: 0.611267 | Gradient norm: 1.72135 | Logits: [-1.6509, 3.2770] | Elapsed: 12.2s
+
+Batch 34/239: starting
+Before AdamW update | Batch: 34 | Gradient norm: 2.11897 | Conv1 max gradient: 1.426271e-02
+Epoch 1 | Batch 34/239 | Loss: 0.490139 | Average: 0.607704 | Gradient norm: 2.11897 | Logits: [-1.1927, 2.2336] | Elapsed: 12.6s
+
+Batch 35/239: starting
+Before AdamW update | Batch: 35 | Gradient norm: 2.19114 | Conv1 max gradient: 1.341634e-02
+Epoch 1 | Batch 35/239 | Loss: 0.487949 | Average: 0.604283 | Gradient norm: 2.19114 | Logits: [-1.9868, 2.3886] | Elapsed: 12.9s
+
+Batch 36/239: starting
+Before AdamW update | Batch: 36 | Gradient norm: 2.94326 | Conv1 max gradient: 1.554477e-02
+Epoch 1 | Batch 36/239 | Loss: 0.521427 | Average: 0.601981 | Gradient norm: 2.94326 | Logits: [-1.6092, 2.1736] | Elapsed: 13.2s
+
+Batch 37/239: starting
+Before AdamW update | Batch: 37 | Gradient norm: 2.11741 | Conv1 max gradient: 1.488231e-02
+Epoch 1 | Batch 37/239 | Loss: 0.504429 | Average: 0.599344 | Gradient norm: 2.11741 | Logits: [-1.8541, 2.0420] | Elapsed: 13.6s
+
+Batch 38/239: starting
+Before AdamW update | Batch: 38 | Gradient norm: 3.84017 | Conv1 max gradient: 4.236162e-02
+Epoch 1 | Batch 38/239 | Loss: 0.401369 | Average: 0.594135 | Gradient norm: 3.84017 | Logits: [-1.4249, 1.9336] | Elapsed: 13.9s
+
+Batch 39/239: starting
+Before AdamW update | Batch: 39 | Gradient norm: 2.3359 | Conv1 max gradient: 1.599160e-02
+Epoch 1 | Batch 39/239 | Loss: 0.495784 | Average: 0.591613 | Gradient norm: 2.3359 | Logits: [-1.3174, 1.5856] | Elapsed: 14.3s
+
+Batch 40/239: starting
+Before AdamW update | Batch: 40 | Gradient norm: 1.87614 | Conv1 max gradient: 1.365438e-02
+Epoch 1 | Batch 40/239 | Loss: 0.403168 | Average: 0.586902 | Gradient norm: 1.87614 | Logits: [-1.7581, 1.9060] | Elapsed: 14.7s
+
+Batch 41/239: starting
+Before AdamW update | Batch: 41 | Gradient norm: 2.93952 | Conv1 max gradient: 3.131240e-02
+Epoch 1 | Batch 41/239 | Loss: 0.493168 | Average: 0.584615 | Gradient norm: 2.93952 | Logits: [-2.2954, 3.0291] | Elapsed: 15.1s
+
+Batch 42/239: starting
+Before AdamW update | Batch: 42 | Gradient norm: 3.24741 | Conv1 max gradient: 2.751724e-02
+Epoch 1 | Batch 42/239 | Loss: 0.533943 | Average: 0.583409 | Gradient norm: 3.24741 | Logits: [-1.5294, 1.9449] | Elapsed: 15.5s
+
+Batch 43/239: starting
+Before AdamW update | Batch: 43 | Gradient norm: 2.76748 | Conv1 max gradient: 2.668697e-02
+Epoch 1 | Batch 43/239 | Loss: 0.413788 | Average: 0.579464 | Gradient norm: 2.76748 | Logits: [-1.9543, 2.2853] | Elapsed: 15.8s
+
+Batch 44/239: starting
+Before AdamW update | Batch: 44 | Gradient norm: 4.06341 | Conv1 max gradient: 1.474424e-01
+Epoch 1 | Batch 44/239 | Loss: 0.565694 | Average: 0.579151 | Gradient norm: 4.06341 | Logits: [-1.5312, 2.4518] | Elapsed: 16.2s
+
+Batch 45/239: starting
+Before AdamW update | Batch: 45 | Gradient norm: 2.3972 | Conv1 max gradient: 1.689308e-02
+Epoch 1 | Batch 45/239 | Loss: 0.405331 | Average: 0.575289 | Gradient norm: 2.3972 | Logits: [-2.6739, 3.5467] | Elapsed: 16.6s
+
+Batch 46/239: starting
+Before AdamW update | Batch: 46 | Gradient norm: 2.38591 | Conv1 max gradient: 2.095432e-02
+Epoch 1 | Batch 46/239 | Loss: 0.432171 | Average: 0.572177 | Gradient norm: 2.38591 | Logits: [-3.2711, 3.3291] | Elapsed: 17.0s
+
+Batch 47/239: starting
+Before AdamW update | Batch: 47 | Gradient norm: 2.41869 | Conv1 max gradient: 1.745645e-02
+Epoch 1 | Batch 47/239 | Loss: 0.400607 | Average: 0.568527 | Gradient norm: 2.41869 | Logits: [-2.8265, 3.8029] | Elapsed: 17.3s
+
+Batch 48/239: starting
+Before AdamW update | Batch: 48 | Gradient norm: 1.68207 | Conv1 max gradient: 1.333589e-02
+Epoch 1 | Batch 48/239 | Loss: 0.346786 | Average: 0.563907 | Gradient norm: 1.68207 | Logits: [-2.0548, 2.6924] | Elapsed: 17.6s
+
+Batch 49/239: starting
+Before AdamW update | Batch: 49 | Gradient norm: 1.90367 | Conv1 max gradient: 2.254245e-02
+Epoch 1 | Batch 49/239 | Loss: 0.319588 | Average: 0.558921 | Gradient norm: 1.90367 | Logits: [-1.8428, 3.3006] | Elapsed: 17.9s
+
+Batch 50/239: starting
+Before AdamW update | Batch: 50 | Gradient norm: 2.32607 | Conv1 max gradient: 7.665242e-02
+Epoch 1 | Batch 50/239 | Loss: 0.340971 | Average: 0.554562 | Gradient norm: 2.32607 | Logits: [-2.4326, 3.1660] | Elapsed: 18.2s
+
+Batch 51/239: starting
+Before AdamW update | Batch: 51 | Gradient norm: 2.02989 | Conv1 max gradient: 2.228975e-02
+Epoch 1 | Batch 51/239 | Loss: 0.375523 | Average: 0.551052 | Gradient norm: 2.02989 | Logits: [-3.7430, 4.5847] | Elapsed: 18.6s
+
+Batch 52/239: starting
+Before AdamW update | Batch: 52 | Gradient norm: 2.29665 | Conv1 max gradient: 1.891667e-02
+Epoch 1 | Batch 52/239 | Loss: 0.364513 | Average: 0.547464 | Gradient norm: 2.29665 | Logits: [-4.2145, 4.3855] | Elapsed: 18.9s
+
+Batch 53/239: starting
+Before AdamW update | Batch: 53 | Gradient norm: 3.69946 | Conv1 max gradient: 4.041317e-02
+Epoch 1 | Batch 53/239 | Loss: 0.499910 | Average: 0.546567 | Gradient norm: 3.69946 | Logits: [-2.0082, 2.7240] | Elapsed: 19.2s
+
+Batch 54/239: starting
+Before AdamW update | Batch: 54 | Gradient norm: 1.83854 | Conv1 max gradient: 1.083623e-02
+Epoch 1 | Batch 54/239 | Loss: 0.247047 | Average: 0.541020 | Gradient norm: 1.83854 | Logits: [-3.4062, 3.5916] | Elapsed: 19.5s
+
+Batch 55/239: starting
+Before AdamW update | Batch: 55 | Gradient norm: 3.05879 | Conv1 max gradient: 3.094025e-02
+Epoch 1 | Batch 55/239 | Loss: 0.292926 | Average: 0.536510 | Gradient norm: 3.05879 | Logits: [-3.8861, 4.1685] | Elapsed: 19.8s
+
+Batch 56/239: starting
+Before AdamW update | Batch: 56 | Gradient norm: 1.9098 | Conv1 max gradient: 2.145689e-02
+Epoch 1 | Batch 56/239 | Loss: 0.250031 | Average: 0.531394 | Gradient norm: 1.9098 | Logits: [-2.2735, 2.6108] | Elapsed: 20.2s
+
+Batch 57/239: starting
+Before AdamW update | Batch: 57 | Gradient norm: 2.45787 | Conv1 max gradient: 2.072920e-02
+Epoch 1 | Batch 57/239 | Loss: 0.288049 | Average: 0.527125 | Gradient norm: 2.45787 | Logits: [-3.0239, 4.3833] | Elapsed: 20.5s
+
+Batch 58/239: starting
+Before AdamW update | Batch: 58 | Gradient norm: 2.23372 | Conv1 max gradient: 1.717884e-02
+Epoch 1 | Batch 58/239 | Loss: 0.317713 | Average: 0.523514 | Gradient norm: 2.23372 | Logits: [-4.3231, 5.2940] | Elapsed: 20.9s
+
+Batch 59/239: starting
+Before AdamW update | Batch: 59 | Gradient norm: 3.29884 | Conv1 max gradient: 6.117267e-02
+Epoch 1 | Batch 59/239 | Loss: 0.364765 | Average: 0.520824 | Gradient norm: 3.29884 | Logits: [-3.2049, 4.0326] | Elapsed: 21.2s
+
+Batch 60/239: starting
+Before AdamW update | Batch: 60 | Gradient norm: 4.92235 | Conv1 max gradient: 1.822596e-01
+Epoch 1 | Batch 60/239 | Loss: 0.345468 | Average: 0.517901 | Gradient norm: 4.92235 | Logits: [-6.3683, 7.9983] | Elapsed: 21.6s
+
+Batch 61/239: starting
+Before AdamW update | Batch: 61 | Gradient norm: 1.95369 | Conv1 max gradient: 1.649646e-02
+Epoch 1 | Batch 61/239 | Loss: 0.204358 | Average: 0.512761 | Gradient norm: 1.95369 | Logits: [-3.1837, 3.9486] | Elapsed: 21.9s
+
+Batch 62/239: starting
+Before AdamW update | Batch: 62 | Gradient norm: 2.81194 | Conv1 max gradient: 3.475061e-02
+Epoch 1 | Batch 62/239 | Loss: 0.237779 | Average: 0.508326 | Gradient norm: 2.81194 | Logits: [-3.2783, 4.1725] | Elapsed: 22.2s
+
+Batch 63/239: starting
+Before AdamW update | Batch: 63 | Gradient norm: 1.71019 | Conv1 max gradient: 2.243352e-02
+Epoch 1 | Batch 63/239 | Loss: 0.180271 | Average: 0.503118 | Gradient norm: 1.71019 | Logits: [-4.5182, 4.9871] | Elapsed: 22.5s
+
+Batch 64/239: starting
+Before AdamW update | Batch: 64 | Gradient norm: 2.13032 | Conv1 max gradient: 2.196697e-02
+Epoch 1 | Batch 64/239 | Loss: 0.214898 | Average: 0.498615 | Gradient norm: 2.13032 | Logits: [-2.5558, 2.6125] | Elapsed: 22.9s
+
+Batch 65/239: starting
+Before AdamW update | Batch: 65 | Gradient norm: 3.17644 | Conv1 max gradient: 4.974730e-02
+Epoch 1 | Batch 65/239 | Loss: 0.364955 | Average: 0.496559 | Gradient norm: 3.17644 | Logits: [-4.7697, 5.8637] | Elapsed: 23.3s
+
+Batch 66/239: starting
+Before AdamW update | Batch: 66 | Gradient norm: 3.79133 | Conv1 max gradient: 3.470103e-02
+Epoch 1 | Batch 66/239 | Loss: 0.357524 | Average: 0.494452 | Gradient norm: 3.79133 | Logits: [-4.2821, 5.4756] | Elapsed: 23.6s
+
+Batch 67/239: starting
+Before AdamW update | Batch: 67 | Gradient norm: 2.87806 | Conv1 max gradient: 3.770091e-02
+Epoch 1 | Batch 67/239 | Loss: 0.278773 | Average: 0.491233 | Gradient norm: 2.87806 | Logits: [-3.2584, 4.0877] | Elapsed: 24.0s
+
+Batch 68/239: starting
+Before AdamW update | Batch: 68 | Gradient norm: 2.55941 | Conv1 max gradient: 2.096923e-02
+Epoch 1 | Batch 68/239 | Loss: 0.233669 | Average: 0.487445 | Gradient norm: 2.55941 | Logits: [-6.7454, 7.3422] | Elapsed: 24.3s
+
+Batch 69/239: starting
+Before AdamW update | Batch: 69 | Gradient norm: 2.62066 | Conv1 max gradient: 1.754764e-02
+Epoch 1 | Batch 69/239 | Loss: 0.158093 | Average: 0.482672 | Gradient norm: 2.62066 | Logits: [-5.1230, 5.5386] | Elapsed: 24.7s
+
+Batch 70/239: starting
+Before AdamW update | Batch: 70 | Gradient norm: 2.09069 | Conv1 max gradient: 1.832577e-02
+Epoch 1 | Batch 70/239 | Loss: 0.198173 | Average: 0.478608 | Gradient norm: 2.09069 | Logits: [-5.7083, 7.0626] | Elapsed: 25.0s
+
+Batch 71/239: starting
+Before AdamW update | Batch: 71 | Gradient norm: 4.90004 | Conv1 max gradient: 4.887907e-02
+Epoch 1 | Batch 71/239 | Loss: 0.258281 | Average: 0.475505 | Gradient norm: 4.90004 | Logits: [-5.8334, 6.5981] | Elapsed: 25.3s
+
+Batch 72/239: starting
+Before AdamW update | Batch: 72 | Gradient norm: 2.53478 | Conv1 max gradient: 3.569955e-02
+Epoch 1 | Batch 72/239 | Loss: 0.225515 | Average: 0.472033 | Gradient norm: 2.53478 | Logits: [-4.2064, 4.6748] | Elapsed: 25.7s
+
+Batch 73/239: starting
+Before AdamW update | Batch: 73 | Gradient norm: 2.17555 | Conv1 max gradient: 2.803725e-02
+Epoch 1 | Batch 73/239 | Loss: 0.196327 | Average: 0.468256 | Gradient norm: 2.17555 | Logits: [-6.6952, 7.2567] | Elapsed: 26.0s
+
+Batch 74/239: starting
+Before AdamW update | Batch: 74 | Gradient norm: 2.85818 | Conv1 max gradient: 2.260397e-02
+Epoch 1 | Batch 74/239 | Loss: 0.282894 | Average: 0.465751 | Gradient norm: 2.85818 | Logits: [-6.6384, 7.3733] | Elapsed: 26.3s
+
+Batch 75/239: starting
+Before AdamW update | Batch: 75 | Gradient norm: 3.69173 | Conv1 max gradient: 2.939646e-02
+Epoch 1 | Batch 75/239 | Loss: 0.441236 | Average: 0.465424 | Gradient norm: 3.69173 | Logits: [-6.5421, 8.7571] | Elapsed: 26.7s
+
+Batch 76/239: starting
+Before AdamW update | Batch: 76 | Gradient norm: 1.45499 | Conv1 max gradient: 2.568622e-02
+Epoch 1 | Batch 76/239 | Loss: 0.162183 | Average: 0.461434 | Gradient norm: 1.45499 | Logits: [-6.5174, 6.9025] | Elapsed: 27.1s
+
+Batch 77/239: starting
+Before AdamW update | Batch: 77 | Gradient norm: 1.60511 | Conv1 max gradient: 1.047902e-02
+Epoch 1 | Batch 77/239 | Loss: 0.196532 | Average: 0.457994 | Gradient norm: 1.60511 | Logits: [-7.6913, 8.8769] | Elapsed: 27.5s
+
+Batch 78/239: starting
+Before AdamW update | Batch: 78 | Gradient norm: 2.68737 | Conv1 max gradient: 2.929654e-02
+Epoch 1 | Batch 78/239 | Loss: 0.243671 | Average: 0.455246 | Gradient norm: 2.68737 | Logits: [-6.4750, 6.9630] | Elapsed: 27.9s
+
+Batch 79/239: starting
+Before AdamW update | Batch: 79 | Gradient norm: 3.00114 | Conv1 max gradient: 2.277071e-02
+Epoch 1 | Batch 79/239 | Loss: 0.291935 | Average: 0.453179 | Gradient norm: 3.00114 | Logits: [-8.6771, 9.7197] | Elapsed: 28.2s
+
+Batch 80/239: starting
+Before AdamW update | Batch: 80 | Gradient norm: 4.58587 | Conv1 max gradient: 4.706074e-02
+Epoch 1 | Batch 80/239 | Loss: 0.312421 | Average: 0.451419 | Gradient norm: 4.58587 | Logits: [-9.0503, 9.9989] | Elapsed: 28.6s
+
+Batch 81/239: starting
+Before AdamW update | Batch: 81 | Gradient norm: 4.00991 | Conv1 max gradient: 6.239353e-02
+Epoch 1 | Batch 81/239 | Loss: 0.349649 | Average: 0.450163 | Gradient norm: 4.00991 | Logits: [-7.0276, 7.6495] | Elapsed: 29.0s
+
+Batch 82/239: starting
+Before AdamW update | Batch: 82 | Gradient norm: 4.48142 | Conv1 max gradient: 6.568073e-02
+Epoch 1 | Batch 82/239 | Loss: 0.305800 | Average: 0.448402 | Gradient norm: 4.48142 | Logits: [-7.3086, 7.9597] | Elapsed: 29.4s
+
+Batch 83/239: starting
+Before AdamW update | Batch: 83 | Gradient norm: 3.26512 | Conv1 max gradient: 2.770065e-02
+Epoch 1 | Batch 83/239 | Loss: 0.280311 | Average: 0.446377 | Gradient norm: 3.26512 | Logits: [-4.9204, 6.1808] | Elapsed: 29.7s
+
+Batch 84/239: starting
+Before AdamW update | Batch: 84 | Gradient norm: 3.07938 | Conv1 max gradient: 3.469913e-02
+Epoch 1 | Batch 84/239 | Loss: 0.197615 | Average: 0.443416 | Gradient norm: 3.07938 | Logits: [-7.2640, 8.0376] | Elapsed: 30.1s
+
+Batch 85/239: starting
+Before AdamW update | Batch: 85 | Gradient norm: 4.20671 | Conv1 max gradient: 6.058575e-02
+Epoch 1 | Batch 85/239 | Loss: 0.277113 | Average: 0.441459 | Gradient norm: 4.20671 | Logits: [-6.6874, 8.0769] | Elapsed: 30.5s
+
+Batch 86/239: starting
+Before AdamW update | Batch: 86 | Gradient norm: 2.59747 | Conv1 max gradient: 2.560415e-02
+Epoch 1 | Batch 86/239 | Loss: 0.199096 | Average: 0.438641 | Gradient norm: 2.59747 | Logits: [-7.3956, 8.3964] | Elapsed: 30.9s
+
+Batch 87/239: starting
+Before AdamW update | Batch: 87 | Gradient norm: 1.9204 | Conv1 max gradient: 1.825981e-02
+Epoch 1 | Batch 87/239 | Loss: 0.147485 | Average: 0.435294 | Gradient norm: 1.9204 | Logits: [-8.5055, 9.3959] | Elapsed: 31.3s
+
+Batch 88/239: starting
+Before AdamW update | Batch: 88 | Gradient norm: 2.55654 | Conv1 max gradient: 2.218283e-02
+Epoch 1 | Batch 88/239 | Loss: 0.222867 | Average: 0.432880 | Gradient norm: 2.55654 | Logits: [-5.7285, 6.5825] | Elapsed: 31.6s
+
+Batch 89/239: starting
+Before AdamW update | Batch: 89 | Gradient norm: 3.12513 | Conv1 max gradient: 5.723454e-02
+Epoch 1 | Batch 89/239 | Loss: 0.237595 | Average: 0.430686 | Gradient norm: 3.12513 | Logits: [-7.0492, 7.9246] | Elapsed: 32.0s
+
+Batch 90/239: starting
+Before AdamW update | Batch: 90 | Gradient norm: 2.48677 | Conv1 max gradient: 2.707462e-02
+Epoch 1 | Batch 90/239 | Loss: 0.213454 | Average: 0.428273 | Gradient norm: 2.48677 | Logits: [-10.1696, 12.2292] | Elapsed: 32.4s
+
+Batch 91/239: starting
+Before AdamW update | Batch: 91 | Gradient norm: 2.66382 | Conv1 max gradient: 3.457196e-02
+Epoch 1 | Batch 91/239 | Loss: 0.251826 | Average: 0.426334 | Gradient norm: 2.66382 | Logits: [-2.9078, 4.0471] | Elapsed: 32.8s
+
+Batch 92/239: starting
+Before AdamW update | Batch: 92 | Gradient norm: 4.93654 | Conv1 max gradient: 7.346969e-02
+Epoch 1 | Batch 92/239 | Loss: 0.335866 | Average: 0.425350 | Gradient norm: 4.93654 | Logits: [-4.8623, 5.6262] | Elapsed: 33.1s
+
+Batch 93/239: starting
+Before AdamW update | Batch: 93 | Gradient norm: 2.84578 | Conv1 max gradient: 2.609081e-02
+Epoch 1 | Batch 93/239 | Loss: 0.229019 | Average: 0.423239 | Gradient norm: 2.84578 | Logits: [-5.6684, 6.1842] | Elapsed: 33.5s
+
+Batch 94/239: starting
+Before AdamW update | Batch: 94 | Gradient norm: 1.98212 | Conv1 max gradient: 2.519265e-02
+Epoch 1 | Batch 94/239 | Loss: 0.149873 | Average: 0.420331 | Gradient norm: 1.98212 | Logits: [-6.7098, 7.6183] | Elapsed: 33.9s
+
+Batch 95/239: starting
+Before AdamW update | Batch: 95 | Gradient norm: 1.64259 | Conv1 max gradient: 1.552437e-02
+Epoch 1 | Batch 95/239 | Loss: 0.165392 | Average: 0.417647 | Gradient norm: 1.64259 | Logits: [-7.4857, 8.6432] | Elapsed: 34.3s
+
+Batch 96/239: starting
+Before AdamW update | Batch: 96 | Gradient norm: 3.76243 | Conv1 max gradient: 4.533472e-02
+Epoch 1 | Batch 96/239 | Loss: 0.211180 | Average: 0.415497 | Gradient norm: 3.76243 | Logits: [-8.8130, 11.0320] | Elapsed: 34.7s
+
+Batch 97/239: starting
+Before AdamW update | Batch: 97 | Gradient norm: 4.08715 | Conv1 max gradient: 7.664503e-02
+Epoch 1 | Batch 97/239 | Loss: 0.350476 | Average: 0.414826 | Gradient norm: 4.08715 | Logits: [-9.8036, 10.8547] | Elapsed: 35.0s
+
+Batch 98/239: starting
+Before AdamW update | Batch: 98 | Gradient norm: 1.88934 | Conv1 max gradient: 2.881327e-02
+Epoch 1 | Batch 98/239 | Loss: 0.154085 | Average: 0.412166 | Gradient norm: 1.88934 | Logits: [-6.5680, 7.5318] | Elapsed: 35.4s
+
+Batch 99/239: starting
+Before AdamW update | Batch: 99 | Gradient norm: 1.3139 | Conv1 max gradient: 1.056667e-02
+Epoch 1 | Batch 99/239 | Loss: 0.140171 | Average: 0.409418 | Gradient norm: 1.3139 | Logits: [-7.1072, 8.5208] | Elapsed: 35.8s
+
+Batch 100/239: starting
+Before AdamW update | Batch: 100 | Gradient norm: 3.69643 | Conv1 max gradient: 6.660328e-02
+Epoch 1 | Batch 100/239 | Loss: 0.180687 | Average: 0.407131 | Gradient norm: 3.69643 | Logits: [-5.7874, 6.6148] | Elapsed: 36.1s
+
+Batch 101/239: starting
+Before AdamW update | Batch: 101 | Gradient norm: 6.20778 | Conv1 max gradient: 5.150540e-02
+Epoch 1 | Batch 101/239 | Loss: 0.425840 | Average: 0.407316 | Gradient norm: 6.20778 | Logits: [-7.2749, 8.7804] | Elapsed: 36.4s
+
+Batch 102/239: starting
+Before AdamW update | Batch: 102 | Gradient norm: 3.64054 | Conv1 max gradient: 2.720139e-02
+Epoch 1 | Batch 102/239 | Loss: 0.299070 | Average: 0.406255 | Gradient norm: 3.64054 | Logits: [-7.5860, 8.2156] | Elapsed: 36.8s
+
+Batch 103/239: starting
+Before AdamW update | Batch: 103 | Gradient norm: 3.09964 | Conv1 max gradient: 4.198846e-02
+Epoch 1 | Batch 103/239 | Loss: 0.238734 | Average: 0.404629 | Gradient norm: 3.09964 | Logits: [-6.5849, 6.4990] | Elapsed: 37.2s
+
+Batch 104/239: starting
+Before AdamW update | Batch: 104 | Gradient norm: 2.36386 | Conv1 max gradient: 3.030294e-02
+Epoch 1 | Batch 104/239 | Loss: 0.214841 | Average: 0.402804 | Gradient norm: 2.36386 | Logits: [-7.3745, 8.8044] | Elapsed: 37.6s
+
+Batch 105/239: starting
+Before AdamW update | Batch: 105 | Gradient norm: 1.26646 | Conv1 max gradient: 2.262948e-02
+Epoch 1 | Batch 105/239 | Loss: 0.095043 | Average: 0.399873 | Gradient norm: 1.26646 | Logits: [-6.5093, 7.7510] | Elapsed: 37.9s
+
+Batch 106/239: starting
+Before AdamW update | Batch: 106 | Gradient norm: 1.67683 | Conv1 max gradient: 1.734202e-02
+Epoch 1 | Batch 106/239 | Loss: 0.143250 | Average: 0.397452 | Gradient norm: 1.67683 | Logits: [-5.0747, 6.0222] | Elapsed: 38.3s
+
+Batch 107/239: starting
+Before AdamW update | Batch: 107 | Gradient norm: 3.33343 | Conv1 max gradient: 4.804996e-02
+Epoch 1 | Batch 107/239 | Loss: 0.248259 | Average: 0.396057 | Gradient norm: 3.33343 | Logits: [-6.8368, 7.9563] | Elapsed: 38.7s
+
+Batch 108/239: starting
+Before AdamW update | Batch: 108 | Gradient norm: 1.33887 | Conv1 max gradient: 1.174169e-02
+Epoch 1 | Batch 108/239 | Loss: 0.079440 | Average: 0.393126 | Gradient norm: 1.33887 | Logits: [-4.4745, 4.8038] | Elapsed: 39.1s
+
+Batch 109/239: starting
+Before AdamW update | Batch: 109 | Gradient norm: 2.90967 | Conv1 max gradient: 2.808169e-02
+Epoch 1 | Batch 109/239 | Loss: 0.192500 | Average: 0.391285 | Gradient norm: 2.90967 | Logits: [-5.3046, 6.3106] | Elapsed: 39.5s
+
+Batch 110/239: starting
+Before AdamW update | Batch: 110 | Gradient norm: 2.31155 | Conv1 max gradient: 3.293866e-02
+Epoch 1 | Batch 110/239 | Loss: 0.150365 | Average: 0.389095 | Gradient norm: 2.31155 | Logits: [-5.6071, 6.2052] | Elapsed: 39.8s
+
+Batch 111/239: starting
+Before AdamW update | Batch: 111 | Gradient norm: 4.8722 | Conv1 max gradient: 7.588922e-02
+Epoch 1 | Batch 111/239 | Loss: 0.242935 | Average: 0.387778 | Gradient norm: 4.8722 | Logits: [-6.9628, 7.9521] | Elapsed: 40.2s
+
+Batch 112/239: starting
+Before AdamW update | Batch: 112 | Gradient norm: 1.31664 | Conv1 max gradient: 1.336806e-02
+Epoch 1 | Batch 112/239 | Loss: 0.136113 | Average: 0.385531 | Gradient norm: 1.31664 | Logits: [-6.2402, 7.1262] | Elapsed: 40.5s
+
+Batch 113/239: starting
+Before AdamW update | Batch: 113 | Gradient norm: 1.94549 | Conv1 max gradient: 1.917794e-02
+Epoch 1 | Batch 113/239 | Loss: 0.200782 | Average: 0.383896 | Gradient norm: 1.94549 | Logits: [-8.7124, 9.9299] | Elapsed: 40.8s
+
+Batch 114/239: starting
+Before AdamW update | Batch: 114 | Gradient norm: 3.68209 | Conv1 max gradient: 7.249320e-02
+Epoch 1 | Batch 114/239 | Loss: 0.207090 | Average: 0.382345 | Gradient norm: 3.68209 | Logits: [-10.7838, 12.2490] | Elapsed: 41.2s
+
+Batch 115/239: starting
+Before AdamW update | Batch: 115 | Gradient norm: 3.7326 | Conv1 max gradient: 5.096952e-02
+Epoch 1 | Batch 115/239 | Loss: 0.265537 | Average: 0.381330 | Gradient norm: 3.7326 | Logits: [-6.4374, 7.1956] | Elapsed: 41.5s
+
+Batch 116/239: starting
+Before AdamW update | Batch: 116 | Gradient norm: 1.11648 | Conv1 max gradient: 1.414683e-02
+Epoch 1 | Batch 116/239 | Loss: 0.072840 | Average: 0.378670 | Gradient norm: 1.11648 | Logits: [-5.7682, 6.7526] | Elapsed: 41.8s
+
+Batch 117/239: starting
+Before AdamW update | Batch: 117 | Gradient norm: 1.5194 | Conv1 max gradient: 1.900738e-02
+Epoch 1 | Batch 117/239 | Loss: 0.134507 | Average: 0.376583 | Gradient norm: 1.5194 | Logits: [-5.2000, 5.7677] | Elapsed: 42.2s
+
+Batch 118/239: starting
+Before AdamW update | Batch: 118 | Gradient norm: 3.07393 | Conv1 max gradient: 3.380225e-02
+Epoch 1 | Batch 118/239 | Loss: 0.179572 | Average: 0.374914 | Gradient norm: 3.07393 | Logits: [-6.1168, 7.4375] | Elapsed: 42.6s
+
+Batch 119/239: starting
+Before AdamW update | Batch: 119 | Gradient norm: 4.16507 | Conv1 max gradient: 6.718673e-02
+Epoch 1 | Batch 119/239 | Loss: 0.372272 | Average: 0.374892 | Gradient norm: 4.16507 | Logits: [-5.5576, 6.4870] | Elapsed: 43.0s
+
+Batch 120/239: starting
+Before AdamW update | Batch: 120 | Gradient norm: 4.31507 | Conv1 max gradient: 3.931099e-02
+Epoch 1 | Batch 120/239 | Loss: 0.184277 | Average: 0.373303 | Gradient norm: 4.31507 | Logits: [-4.5030, 5.1967] | Elapsed: 43.4s
+
+Batch 121/239: starting
+Before AdamW update | Batch: 121 | Gradient norm: 2.58052 | Conv1 max gradient: 3.194020e-02
+Epoch 1 | Batch 121/239 | Loss: 0.178993 | Average: 0.371697 | Gradient norm: 2.58052 | Logits: [-6.0508, 6.7026] | Elapsed: 43.7s
+
+Batch 122/239: starting
+Before AdamW update | Batch: 122 | Gradient norm: 0.942713 | Conv1 max gradient: 7.530002e-03
+Epoch 1 | Batch 122/239 | Loss: 0.071982 | Average: 0.369241 | Gradient norm: 0.942713 | Logits: [-4.8906, 5.9946] | Elapsed: 44.1s
+
+Batch 123/239: starting
+Before AdamW update | Batch: 123 | Gradient norm: 0.678479 | Conv1 max gradient: 9.338037e-03
+Epoch 1 | Batch 123/239 | Loss: 0.054695 | Average: 0.366683 | Gradient norm: 0.678479 | Logits: [-8.0341, 8.7668] | Elapsed: 44.5s
+
+Batch 124/239: starting
+Before AdamW update | Batch: 124 | Gradient norm: 1.65032 | Conv1 max gradient: 3.567231e-02
+Epoch 1 | Batch 124/239 | Loss: 0.106983 | Average: 0.364589 | Gradient norm: 1.65032 | Logits: [-7.4632, 8.0168] | Elapsed: 44.9s
+
+Batch 125/239: starting
+Before AdamW update | Batch: 125 | Gradient norm: 4.15134 | Conv1 max gradient: 5.918120e-02
+Epoch 1 | Batch 125/239 | Loss: 0.242404 | Average: 0.363611 | Gradient norm: 4.15134 | Logits: [-4.5055, 5.1689] | Elapsed: 45.3s
+
+Batch 126/239: starting
+Before AdamW update | Batch: 126 | Gradient norm: 2.25738 | Conv1 max gradient: 2.285250e-02
+Epoch 1 | Batch 126/239 | Loss: 0.095917 | Average: 0.361487 | Gradient norm: 2.25738 | Logits: [-5.0499, 5.8030] | Elapsed: 45.7s
+
+Batch 127/239: starting
+Before AdamW update | Batch: 127 | Gradient norm: 3.9734 | Conv1 max gradient: 7.518807e-02
+Epoch 1 | Batch 127/239 | Loss: 0.215700 | Average: 0.360339 | Gradient norm: 3.9734 | Logits: [-4.6459, 4.5400] | Elapsed: 46.0s
+
+Batch 128/239: starting
+Before AdamW update | Batch: 128 | Gradient norm: 1.01803 | Conv1 max gradient: 1.518400e-02
+Epoch 1 | Batch 128/239 | Loss: 0.072289 | Average: 0.358089 | Gradient norm: 1.01803 | Logits: [-7.0250, 8.0718] | Elapsed: 46.4s
+
+Batch 129/239: starting
+Before AdamW update | Batch: 129 | Gradient norm: 1.57707 | Conv1 max gradient: 2.418475e-02
+Epoch 1 | Batch 129/239 | Loss: 0.066417 | Average: 0.355828 | Gradient norm: 1.57707 | Logits: [-8.5593, 9.3972] | Elapsed: 46.8s
+
+Batch 130/239: starting
+Before AdamW update | Batch: 130 | Gradient norm: 3.33623 | Conv1 max gradient: 6.203224e-02
+Epoch 1 | Batch 130/239 | Loss: 0.146887 | Average: 0.354220 | Gradient norm: 3.33623 | Logits: [-4.0728, 5.3304] | Elapsed: 47.1s
+
+Batch 131/239: starting
+Before AdamW update | Batch: 131 | Gradient norm: 4.00935 | Conv1 max gradient: 6.919546e-02
+Epoch 1 | Batch 131/239 | Loss: 0.287582 | Average: 0.353712 | Gradient norm: 4.00935 | Logits: [-4.1988, 4.2835] | Elapsed: 47.5s
+
+Batch 132/239: starting
+Before AdamW update | Batch: 132 | Gradient norm: 4.98561 | Conv1 max gradient: 6.177645e-02
+Epoch 1 | Batch 132/239 | Loss: 0.411092 | Average: 0.354146 | Gradient norm: 4.98561 | Logits: [-6.6177, 8.1202] | Elapsed: 47.9s
+
+Batch 133/239: starting
+Before AdamW update | Batch: 133 | Gradient norm: 3.75347 | Conv1 max gradient: 8.209520e-02
+Epoch 1 | Batch 133/239 | Loss: 0.161045 | Average: 0.352694 | Gradient norm: 3.75347 | Logits: [-5.4264, 5.8741] | Elapsed: 48.3s
+
+Batch 134/239: starting
+Before AdamW update | Batch: 134 | Gradient norm: 3.32376 | Conv1 max gradient: 3.859602e-02
+Epoch 1 | Batch 134/239 | Loss: 0.211184 | Average: 0.351638 | Gradient norm: 3.32376 | Logits: [-5.7324, 6.3302] | Elapsed: 48.7s
+
+Batch 135/239: starting
+Before AdamW update | Batch: 135 | Gradient norm: 1.1956 | Conv1 max gradient: 1.685789e-02
+Epoch 1 | Batch 135/239 | Loss: 0.069429 | Average: 0.349548 | Gradient norm: 1.1956 | Logits: [-4.3142, 5.1771] | Elapsed: 49.1s
+
+Batch 136/239: starting
+Before AdamW update | Batch: 136 | Gradient norm: 2.40528 | Conv1 max gradient: 2.854586e-02
+Epoch 1 | Batch 136/239 | Loss: 0.150196 | Average: 0.348082 | Gradient norm: 2.40528 | Logits: [-4.4701, 5.1946] | Elapsed: 49.4s
+
+Batch 137/239: starting
+Before AdamW update | Batch: 137 | Gradient norm: 2.61956 | Conv1 max gradient: 2.725048e-02
+Epoch 1 | Batch 137/239 | Loss: 0.127602 | Average: 0.346473 | Gradient norm: 2.61956 | Logits: [-6.0577, 7.1938] | Elapsed: 49.8s
+
+Batch 138/239: starting
+Before AdamW update | Batch: 138 | Gradient norm: 2.29598 | Conv1 max gradient: 4.059148e-02
+Epoch 1 | Batch 138/239 | Loss: 0.170305 | Average: 0.345196 | Gradient norm: 2.29598 | Logits: [-5.1415, 5.8243] | Elapsed: 50.2s
+
+Batch 139/239: starting
+Before AdamW update | Batch: 139 | Gradient norm: 2.83011 | Conv1 max gradient: 4.881703e-02
+Epoch 1 | Batch 139/239 | Loss: 0.126116 | Average: 0.343620 | Gradient norm: 2.83011 | Logits: [-3.7820, 4.4314] | Elapsed: 50.6s
+
+Batch 140/239: starting
+Before AdamW update | Batch: 140 | Gradient norm: 3.52525 | Conv1 max gradient: 3.838204e-02
+Epoch 1 | Batch 140/239 | Loss: 0.157996 | Average: 0.342294 | Gradient norm: 3.52525 | Logits: [-6.0284, 6.5115] | Elapsed: 51.0s
+
+Batch 141/239: starting
+Before AdamW update | Batch: 141 | Gradient norm: 3.30862 | Conv1 max gradient: 2.003832e-02
+Epoch 1 | Batch 141/239 | Loss: 0.156885 | Average: 0.340979 | Gradient norm: 3.30862 | Logits: [-5.2896, 5.5396] | Elapsed: 51.3s
+
+Batch 142/239: starting
+Before AdamW update | Batch: 142 | Gradient norm: 1.31678 | Conv1 max gradient: 2.158097e-02
+Epoch 1 | Batch 142/239 | Loss: 0.097736 | Average: 0.339266 | Gradient norm: 1.31678 | Logits: [-5.0635, 5.4825] | Elapsed: 51.7s
+
+Batch 143/239: starting
+Before AdamW update | Batch: 143 | Gradient norm: 4.44009 | Conv1 max gradient: 5.941363e-02
+Epoch 1 | Batch 143/239 | Loss: 0.345568 | Average: 0.339310 | Gradient norm: 4.44009 | Logits: [-5.7388, 7.1673] | Elapsed: 52.0s
+
+Batch 144/239: starting
+Before AdamW update | Batch: 144 | Gradient norm: 2.01015 | Conv1 max gradient: 3.649663e-02
+Epoch 1 | Batch 144/239 | Loss: 0.102881 | Average: 0.337668 | Gradient norm: 2.01015 | Logits: [-6.8875, 7.3895] | Elapsed: 52.4s
+
+Batch 145/239: starting
+Before AdamW update | Batch: 145 | Gradient norm: 4.92353 | Conv1 max gradient: 9.427293e-02
+Epoch 1 | Batch 145/239 | Loss: 0.240755 | Average: 0.337000 | Gradient norm: 4.92353 | Logits: [-6.0303, 6.6657] | Elapsed: 52.8s
+
+Batch 146/239: starting
+Before AdamW update | Batch: 146 | Gradient norm: 3.39771 | Conv1 max gradient: 6.502306e-02
+Epoch 1 | Batch 146/239 | Loss: 0.217478 | Average: 0.336181 | Gradient norm: 3.39771 | Logits: [-7.8917, 8.8513] | Elapsed: 53.2s
+
+Batch 147/239: starting
+Before AdamW update | Batch: 147 | Gradient norm: 1.91201 | Conv1 max gradient: 2.141285e-02
+Epoch 1 | Batch 147/239 | Loss: 0.092611 | Average: 0.334525 | Gradient norm: 1.91201 | Logits: [-5.7026, 6.0669] | Elapsed: 53.6s
+
+Batch 148/239: starting
+Before AdamW update | Batch: 148 | Gradient norm: 2.67918 | Conv1 max gradient: 4.775441e-02
+Epoch 1 | Batch 148/239 | Loss: 0.198885 | Average: 0.333608 | Gradient norm: 2.67918 | Logits: [-4.8476, 5.9118] | Elapsed: 54.0s
+
+Batch 149/239: starting
+Before AdamW update | Batch: 149 | Gradient norm: 1.55327 | Conv1 max gradient: 2.025096e-02
+Epoch 1 | Batch 149/239 | Loss: 0.110817 | Average: 0.332113 | Gradient norm: 1.55327 | Logits: [-6.7797, 7.4784] | Elapsed: 54.3s
+
+Batch 150/239: starting
+Before AdamW update | Batch: 150 | Gradient norm: 4.63794 | Conv1 max gradient: 1.099171e-01
+Epoch 1 | Batch 150/239 | Loss: 0.229865 | Average: 0.331431 | Gradient norm: 4.63794 | Logits: [-5.6879, 6.3853] | Elapsed: 54.7s
+
+Batch 151/239: starting
+Before AdamW update | Batch: 151 | Gradient norm: 1.2577 | Conv1 max gradient: 2.000778e-02
+Epoch 1 | Batch 151/239 | Loss: 0.086820 | Average: 0.329811 | Gradient norm: 1.2577 | Logits: [-5.4002, 6.6740] | Elapsed: 55.1s
+
+Batch 152/239: starting
+Before AdamW update | Batch: 152 | Gradient norm: 1.68457 | Conv1 max gradient: 1.833583e-02
+Epoch 1 | Batch 152/239 | Loss: 0.091870 | Average: 0.328246 | Gradient norm: 1.68457 | Logits: [-6.5817, 6.5285] | Elapsed: 55.5s
+
+Batch 153/239: starting
+Before AdamW update | Batch: 153 | Gradient norm: 2.42068 | Conv1 max gradient: 6.661799e-02
+Epoch 1 | Batch 153/239 | Loss: 0.096196 | Average: 0.326729 | Gradient norm: 2.42068 | Logits: [-8.4084, 8.9875] | Elapsed: 55.9s
+
+Batch 154/239: starting
+Before AdamW update | Batch: 154 | Gradient norm: 2.69095 | Conv1 max gradient: 5.128551e-02
+Epoch 1 | Batch 154/239 | Loss: 0.211682 | Average: 0.325982 | Gradient norm: 2.69095 | Logits: [-5.5731, 6.3564] | Elapsed: 56.3s
+
+Batch 155/239: starting
+Before AdamW update | Batch: 155 | Gradient norm: 5.43716 | Conv1 max gradient: 7.925700e-02
+Epoch 1 | Batch 155/239 | Loss: 0.278555 | Average: 0.325676 | Gradient norm: 5.43716 | Logits: [-6.0793, 6.4330] | Elapsed: 56.7s
+
+Batch 156/239: starting
+Before AdamW update | Batch: 156 | Gradient norm: 1.98876 | Conv1 max gradient: 2.525821e-02
+Epoch 1 | Batch 156/239 | Loss: 0.108503 | Average: 0.324284 | Gradient norm: 1.98876 | Logits: [-6.3306, 6.9468] | Elapsed: 57.1s
+
+Batch 157/239: starting
+Before AdamW update | Batch: 157 | Gradient norm: 1.94046 | Conv1 max gradient: 1.709302e-02
+Epoch 1 | Batch 157/239 | Loss: 0.138431 | Average: 0.323100 | Gradient norm: 1.94046 | Logits: [-5.6365, 6.8303] | Elapsed: 57.4s
+
+Batch 158/239: starting
+Before AdamW update | Batch: 158 | Gradient norm: 3.00287 | Conv1 max gradient: 4.128021e-02
+Epoch 1 | Batch 158/239 | Loss: 0.159332 | Average: 0.322064 | Gradient norm: 3.00287 | Logits: [-5.6260, 6.6289] | Elapsed: 57.8s
+
+Batch 159/239: starting
+Before AdamW update | Batch: 159 | Gradient norm: 3.48033 | Conv1 max gradient: 4.025718e-02
+Epoch 1 | Batch 159/239 | Loss: 0.194884 | Average: 0.321264 | Gradient norm: 3.48033 | Logits: [-7.1925, 8.7994] | Elapsed: 58.2s
+
+Batch 160/239: starting
+Before AdamW update | Batch: 160 | Gradient norm: 2.61824 | Conv1 max gradient: 3.263147e-02
+Epoch 1 | Batch 160/239 | Loss: 0.202982 | Average: 0.320525 | Gradient norm: 2.61824 | Logits: [-5.7795, 6.7829] | Elapsed: 58.6s
+
+Batch 161/239: starting
+Before AdamW update | Batch: 161 | Gradient norm: 0.92076 | Conv1 max gradient: 1.458950e-02
+Epoch 1 | Batch 161/239 | Loss: 0.051166 | Average: 0.318851 | Gradient norm: 0.92076 | Logits: [-7.7439, 8.3939] | Elapsed: 59.0s
+
+Batch 162/239: starting
+Before AdamW update | Batch: 162 | Gradient norm: 3.55944 | Conv1 max gradient: 4.691114e-02
+Epoch 1 | Batch 162/239 | Loss: 0.173998 | Average: 0.317957 | Gradient norm: 3.55944 | Logits: [-6.3002, 6.4763] | Elapsed: 59.4s
+
+Batch 163/239: starting
+Before AdamW update | Batch: 163 | Gradient norm: 3.6632 | Conv1 max gradient: 8.204738e-02
+Epoch 1 | Batch 163/239 | Loss: 0.244051 | Average: 0.317504 | Gradient norm: 3.6632 | Logits: [-5.6294, 7.0732] | Elapsed: 59.8s
+
+Batch 164/239: starting
+Before AdamW update | Batch: 164 | Gradient norm: 4.51941 | Conv1 max gradient: 5.603924e-02
+Epoch 1 | Batch 164/239 | Loss: 0.289202 | Average: 0.317331 | Gradient norm: 4.51941 | Logits: [-6.4553, 7.2314] | Elapsed: 60.1s
+
+Batch 165/239: starting
+Before AdamW update | Batch: 165 | Gradient norm: 5.86588 | Conv1 max gradient: 7.698410e-02
+Epoch 1 | Batch 165/239 | Loss: 0.486821 | Average: 0.318359 | Gradient norm: 5.86588 | Logits: [-7.2582, 8.7484] | Elapsed: 60.4s
+
+Batch 166/239: starting
+Before AdamW update | Batch: 166 | Gradient norm: 2.06125 | Conv1 max gradient: 2.296795e-02
+Epoch 1 | Batch 166/239 | Loss: 0.125033 | Average: 0.317194 | Gradient norm: 2.06125 | Logits: [-5.9309, 6.8290] | Elapsed: 60.8s
+
+Batch 167/239: starting
+Before AdamW update | Batch: 167 | Gradient norm: 1.43387 | Conv1 max gradient: 2.026795e-02
+Epoch 1 | Batch 167/239 | Loss: 0.090434 | Average: 0.315836 | Gradient norm: 1.43387 | Logits: [-5.3395, 5.7695] | Elapsed: 61.2s
+
+Batch 168/239: starting
+Before AdamW update | Batch: 168 | Gradient norm: 2.79446 | Conv1 max gradient: 3.037042e-02
+Epoch 1 | Batch 168/239 | Loss: 0.167974 | Average: 0.314956 | Gradient norm: 2.79446 | Logits: [-7.1396, 7.8817] | Elapsed: 61.6s
+
+Batch 169/239: starting
+Before AdamW update | Batch: 169 | Gradient norm: 1.68467 | Conv1 max gradient: 3.041879e-02
+Epoch 1 | Batch 169/239 | Loss: 0.102609 | Average: 0.313699 | Gradient norm: 1.68467 | Logits: [-7.1002, 8.0911] | Elapsed: 62.0s
+
+Batch 170/239: starting
+Before AdamW update | Batch: 170 | Gradient norm: 1.80855 | Conv1 max gradient: 2.491546e-02
+Epoch 1 | Batch 170/239 | Loss: 0.136317 | Average: 0.312656 | Gradient norm: 1.80855 | Logits: [-8.9171, 10.4198] | Elapsed: 62.4s
+
+Batch 171/239: starting
+Before AdamW update | Batch: 171 | Gradient norm: 4.29025 | Conv1 max gradient: 5.796638e-02
+Epoch 1 | Batch 171/239 | Loss: 0.234030 | Average: 0.312196 | Gradient norm: 4.29025 | Logits: [-7.2126, 8.3161] | Elapsed: 62.8s
+
+Batch 172/239: starting
+Before AdamW update | Batch: 172 | Gradient norm: 2.3749 | Conv1 max gradient: 3.739197e-02
+Epoch 1 | Batch 172/239 | Loss: 0.078395 | Average: 0.310837 | Gradient norm: 2.3749 | Logits: [-6.2272, 6.7240] | Elapsed: 63.1s
+
+Batch 173/239: starting
+Before AdamW update | Batch: 173 | Gradient norm: 1.59694 | Conv1 max gradient: 3.027634e-02
+Epoch 1 | Batch 173/239 | Loss: 0.072564 | Average: 0.309460 | Gradient norm: 1.59694 | Logits: [-7.2477, 8.4737] | Elapsed: 63.5s
+
+Batch 174/239: starting
+Before AdamW update | Batch: 174 | Gradient norm: 2.61166 | Conv1 max gradient: 3.951955e-02
+Epoch 1 | Batch 174/239 | Loss: 0.124365 | Average: 0.308396 | Gradient norm: 2.61166 | Logits: [-5.0417, 6.1481] | Elapsed: 63.9s
+
+Batch 175/239: starting
+Before AdamW update | Batch: 175 | Gradient norm: 2.04317 | Conv1 max gradient: 3.373198e-02
+Epoch 1 | Batch 175/239 | Loss: 0.101568 | Average: 0.307214 | Gradient norm: 2.04317 | Logits: [-7.4036, 8.2248] | Elapsed: 64.3s
+
+Batch 176/239: starting
+Before AdamW update | Batch: 176 | Gradient norm: 1.03371 | Conv1 max gradient: 1.807832e-02
+Epoch 1 | Batch 176/239 | Loss: 0.054331 | Average: 0.305777 | Gradient norm: 1.03371 | Logits: [-4.3239, 4.6772] | Elapsed: 64.7s
+
+Batch 177/239: starting
+Before AdamW update | Batch: 177 | Gradient norm: 2.81731 | Conv1 max gradient: 3.860267e-02
+Epoch 1 | Batch 177/239 | Loss: 0.191218 | Average: 0.305130 | Gradient norm: 2.81731 | Logits: [-8.0441, 9.1163] | Elapsed: 65.1s
+
+Batch 178/239: starting
+Before AdamW update | Batch: 178 | Gradient norm: 2.90111 | Conv1 max gradient: 2.929982e-02
+Epoch 1 | Batch 178/239 | Loss: 0.158815 | Average: 0.304308 | Gradient norm: 2.90111 | Logits: [-6.3449, 6.7064] | Elapsed: 65.5s
+
+Batch 179/239: starting
+Before AdamW update | Batch: 179 | Gradient norm: 2.16235 | Conv1 max gradient: 5.691989e-02
+Epoch 1 | Batch 179/239 | Loss: 0.121051 | Average: 0.303284 | Gradient norm: 2.16235 | Logits: [-9.4471, 11.0348] | Elapsed: 65.9s
+
+Batch 180/239: starting
+Before AdamW update | Batch: 180 | Gradient norm: 2.36888 | Conv1 max gradient: 4.778026e-02
+Epoch 1 | Batch 180/239 | Loss: 0.095431 | Average: 0.302129 | Gradient norm: 2.36888 | Logits: [-7.8469, 8.8708] | Elapsed: 66.3s
+
+Batch 181/239: starting
+Before AdamW update | Batch: 181 | Gradient norm: 2.26891 | Conv1 max gradient: 4.285148e-02
+Epoch 1 | Batch 181/239 | Loss: 0.125769 | Average: 0.301155 | Gradient norm: 2.26891 | Logits: [-8.3290, 9.2536] | Elapsed: 66.7s
+
+Batch 182/239: starting
+Before AdamW update | Batch: 182 | Gradient norm: 2.08957 | Conv1 max gradient: 2.769195e-02
+Epoch 1 | Batch 182/239 | Loss: 0.127397 | Average: 0.300200 | Gradient norm: 2.08957 | Logits: [-7.3122, 7.9508] | Elapsed: 67.1s
+
+Batch 183/239: starting
+Before AdamW update | Batch: 183 | Gradient norm: 2.1206 | Conv1 max gradient: 2.200898e-02
+Epoch 1 | Batch 183/239 | Loss: 0.178954 | Average: 0.299538 | Gradient norm: 2.1206 | Logits: [-6.7967, 7.9274] | Elapsed: 67.5s
+
+Batch 184/239: starting
+Before AdamW update | Batch: 184 | Gradient norm: 2.88606 | Conv1 max gradient: 5.693470e-02
+Epoch 1 | Batch 184/239 | Loss: 0.254971 | Average: 0.299296 | Gradient norm: 2.88606 | Logits: [-5.6694, 6.6693] | Elapsed: 67.9s
+
+Batch 185/239: starting
+Before AdamW update | Batch: 185 | Gradient norm: 2.59853 | Conv1 max gradient: 3.116789e-02
+Epoch 1 | Batch 185/239 | Loss: 0.153869 | Average: 0.298510 | Gradient norm: 2.59853 | Logits: [-7.4937, 8.5740] | Elapsed: 68.3s
+
+Batch 186/239: starting
+Before AdamW update | Batch: 186 | Gradient norm: 1.11385 | Conv1 max gradient: 1.167824e-02
+Epoch 1 | Batch 186/239 | Loss: 0.081819 | Average: 0.297345 | Gradient norm: 1.11385 | Logits: [-7.7673, 9.0311] | Elapsed: 68.6s
+
+Batch 187/239: starting
+Before AdamW update | Batch: 187 | Gradient norm: 2.08942 | Conv1 max gradient: 2.442473e-02
+Epoch 1 | Batch 187/239 | Loss: 0.127562 | Average: 0.296437 | Gradient norm: 2.08942 | Logits: [-6.2311, 6.8047] | Elapsed: 69.0s
+
+Batch 188/239: starting
+Before AdamW update | Batch: 188 | Gradient norm: 1.00221 | Conv1 max gradient: 1.261720e-02
+Epoch 1 | Batch 188/239 | Loss: 0.088442 | Average: 0.295330 | Gradient norm: 1.00221 | Logits: [-9.7365, 10.6334] | Elapsed: 69.4s
+
+Batch 189/239: starting
+Before AdamW update | Batch: 189 | Gradient norm: 2.97416 | Conv1 max gradient: 3.945985e-02
+Epoch 1 | Batch 189/239 | Loss: 0.121440 | Average: 0.294410 | Gradient norm: 2.97416 | Logits: [-6.4413, 6.5547] | Elapsed: 69.8s
+
+Batch 190/239: starting
+Before AdamW update | Batch: 190 | Gradient norm: 1.30545 | Conv1 max gradient: 2.300582e-02
+Epoch 1 | Batch 190/239 | Loss: 0.062205 | Average: 0.293188 | Gradient norm: 1.30545 | Logits: [-7.9370, 8.2841] | Elapsed: 70.2s
+
+Batch 191/239: starting
+Before AdamW update | Batch: 191 | Gradient norm: 0.648577 | Conv1 max gradient: 6.359385e-03
+Epoch 1 | Batch 191/239 | Loss: 0.036894 | Average: 0.291846 | Gradient norm: 0.648577 | Logits: [-6.0034, 6.9144] | Elapsed: 70.6s
+
+Batch 192/239: starting
+Before AdamW update | Batch: 192 | Gradient norm: 2.34467 | Conv1 max gradient: 3.070940e-02
+Epoch 1 | Batch 192/239 | Loss: 0.168769 | Average: 0.291205 | Gradient norm: 2.34467 | Logits: [-5.9076, 7.1800] | Elapsed: 70.9s
+
+Batch 193/239: starting
+Before AdamW update | Batch: 193 | Gradient norm: 2.90989 | Conv1 max gradient: 3.606148e-02
+Epoch 1 | Batch 193/239 | Loss: 0.193172 | Average: 0.290697 | Gradient norm: 2.90989 | Logits: [-7.0533, 7.6922] | Elapsed: 71.3s
+
+Batch 194/239: starting
+Before AdamW update | Batch: 194 | Gradient norm: 1.29746 | Conv1 max gradient: 2.154236e-02
+Epoch 1 | Batch 194/239 | Loss: 0.054645 | Average: 0.289480 | Gradient norm: 1.29746 | Logits: [-9.1770, 10.8160] | Elapsed: 71.7s
+
+Batch 195/239: starting
+Before AdamW update | Batch: 195 | Gradient norm: 1.06693 | Conv1 max gradient: 1.605319e-02
+Epoch 1 | Batch 195/239 | Loss: 0.040079 | Average: 0.288201 | Gradient norm: 1.06693 | Logits: [-6.2345, 7.3854] | Elapsed: 72.1s
+
+Batch 196/239: starting
+Before AdamW update | Batch: 196 | Gradient norm: 2.87926 | Conv1 max gradient: 3.153040e-02
+Epoch 1 | Batch 196/239 | Loss: 0.136845 | Average: 0.287429 | Gradient norm: 2.87926 | Logits: [-7.6925, 9.4892] | Elapsed: 72.5s
+
+Batch 197/239: starting
+Before AdamW update | Batch: 197 | Gradient norm: 1.2929 | Conv1 max gradient: 1.689477e-02
+Epoch 1 | Batch 197/239 | Loss: 0.048797 | Average: 0.286218 | Gradient norm: 1.2929 | Logits: [-8.1314, 9.1548] | Elapsed: 72.9s
+
+Batch 198/239: starting
+Before AdamW update | Batch: 198 | Gradient norm: 1.39529 | Conv1 max gradient: 2.965862e-02
+Epoch 1 | Batch 198/239 | Loss: 0.069094 | Average: 0.285121 | Gradient norm: 1.39529 | Logits: [-4.6498, 5.5556] | Elapsed: 73.2s
+
+Batch 199/239: starting
+Before AdamW update | Batch: 199 | Gradient norm: 2.56373 | Conv1 max gradient: 3.438679e-02
+Epoch 1 | Batch 199/239 | Loss: 0.161608 | Average: 0.284501 | Gradient norm: 2.56373 | Logits: [-8.6523, 10.4226] | Elapsed: 73.6s
+
+Batch 200/239: starting
+Before AdamW update | Batch: 200 | Gradient norm: 2.5359 | Conv1 max gradient: 2.445505e-02
+Epoch 1 | Batch 200/239 | Loss: 0.081353 | Average: 0.283485 | Gradient norm: 2.5359 | Logits: [-6.0127, 6.5688] | Elapsed: 74.0s
+
+Batch 201/239: starting
+Before AdamW update | Batch: 201 | Gradient norm: 0.554825 | Conv1 max gradient: 8.815419e-03
+Epoch 1 | Batch 201/239 | Loss: 0.029817 | Average: 0.282223 | Gradient norm: 0.554825 | Logits: [-8.2215, 9.1052] | Elapsed: 74.4s
+
+Batch 202/239: starting
+Before AdamW update | Batch: 202 | Gradient norm: 2.6541 | Conv1 max gradient: 6.033157e-02
+Epoch 1 | Batch 202/239 | Loss: 0.072491 | Average: 0.281185 | Gradient norm: 2.6541 | Logits: [-8.4635, 9.5948] | Elapsed: 74.7s
+
+Batch 203/239: starting
+Before AdamW update | Batch: 203 | Gradient norm: 2.29666 | Conv1 max gradient: 3.663061e-02
+Epoch 1 | Batch 203/239 | Loss: 0.084980 | Average: 0.280218 | Gradient norm: 2.29666 | Logits: [-6.4709, 7.4930] | Elapsed: 75.1s
+
+Batch 204/239: starting
+Before AdamW update | Batch: 204 | Gradient norm: 2.93515 | Conv1 max gradient: 5.504605e-02
+Epoch 1 | Batch 204/239 | Loss: 0.151113 | Average: 0.279585 | Gradient norm: 2.93515 | Logits: [-9.3575, 10.5913] | Elapsed: 75.5s
+
+Batch 205/239: starting
+Before AdamW update | Batch: 205 | Gradient norm: 6.73355 | Conv1 max gradient: 1.283766e-01
+Epoch 1 | Batch 205/239 | Loss: 0.224200 | Average: 0.279315 | Gradient norm: 6.73355 | Logits: [-11.4537, 12.2560] | Elapsed: 75.8s
+
+Batch 206/239: starting
+Before AdamW update | Batch: 206 | Gradient norm: 4.39939 | Conv1 max gradient: 7.373311e-02
+Epoch 1 | Batch 206/239 | Loss: 0.214130 | Average: 0.278999 | Gradient norm: 4.39939 | Logits: [-7.4101, 8.4237] | Elapsed: 76.2s
+
+Batch 207/239: starting
+Before AdamW update | Batch: 207 | Gradient norm: 1.95557 | Conv1 max gradient: 1.946174e-02
+Epoch 1 | Batch 207/239 | Loss: 0.108738 | Average: 0.278176 | Gradient norm: 1.95557 | Logits: [-8.9933, 10.1200] | Elapsed: 76.5s
+
+Batch 208/239: starting
+Before AdamW update | Batch: 208 | Gradient norm: 3.79272 | Conv1 max gradient: 9.377024e-02
+Epoch 1 | Batch 208/239 | Loss: 0.315325 | Average: 0.278355 | Gradient norm: 3.79272 | Logits: [-7.1895, 8.9676] | Elapsed: 76.9s
+
+Batch 209/239: starting
+Before AdamW update | Batch: 209 | Gradient norm: 3.09902 | Conv1 max gradient: 5.384700e-02
+Epoch 1 | Batch 209/239 | Loss: 0.251584 | Average: 0.278227 | Gradient norm: 3.09902 | Logits: [-10.4003, 10.9376] | Elapsed: 77.2s
+
+Batch 210/239: starting
+Before AdamW update | Batch: 210 | Gradient norm: 2.55793 | Conv1 max gradient: 3.695802e-02
+Epoch 1 | Batch 210/239 | Loss: 0.176472 | Average: 0.277742 | Gradient norm: 2.55793 | Logits: [-10.4623, 11.7901] | Elapsed: 77.6s
+
+Batch 211/239: starting
+Before AdamW update | Batch: 211 | Gradient norm: 1.79457 | Conv1 max gradient: 2.506144e-02
+Epoch 1 | Batch 211/239 | Loss: 0.077648 | Average: 0.276794 | Gradient norm: 1.79457 | Logits: [-7.4180, 8.4020] | Elapsed: 77.9s
+
+Batch 212/239: starting
+Before AdamW update | Batch: 212 | Gradient norm: 1.83246 | Conv1 max gradient: 2.728536e-02
+Epoch 1 | Batch 212/239 | Loss: 0.087302 | Average: 0.275900 | Gradient norm: 1.83246 | Logits: [-6.9559, 7.7291] | Elapsed: 78.3s
+
+Batch 213/239: starting
+Before AdamW update | Batch: 213 | Gradient norm: 1.97039 | Conv1 max gradient: 2.501195e-02
+Epoch 1 | Batch 213/239 | Loss: 0.077878 | Average: 0.274970 | Gradient norm: 1.97039 | Logits: [-9.4144, 9.9053] | Elapsed: 78.6s
+
+Batch 214/239: starting
+Before AdamW update | Batch: 214 | Gradient norm: 1.2485 | Conv1 max gradient: 2.724919e-02
+Epoch 1 | Batch 214/239 | Loss: 0.069018 | Average: 0.274008 | Gradient norm: 1.2485 | Logits: [-12.2296, 13.5177] | Elapsed: 79.0s
+
+Batch 215/239: starting
+Before AdamW update | Batch: 215 | Gradient norm: 5.03536 | Conv1 max gradient: 1.242264e-01
+Epoch 1 | Batch 215/239 | Loss: 0.296610 | Average: 0.274113 | Gradient norm: 5.03536 | Logits: [-8.7201, 10.0851] | Elapsed: 79.4s
+
+Batch 216/239: starting
+Before AdamW update | Batch: 216 | Gradient norm: 2.77371 | Conv1 max gradient: 3.769208e-02
+Epoch 1 | Batch 216/239 | Loss: 0.157561 | Average: 0.273573 | Gradient norm: 2.77371 | Logits: [-9.6301, 10.8543] | Elapsed: 79.7s
+
+Batch 217/239: starting
+Before AdamW update | Batch: 217 | Gradient norm: 1.2659 | Conv1 max gradient: 2.121090e-02
+Epoch 1 | Batch 217/239 | Loss: 0.070321 | Average: 0.272637 | Gradient norm: 1.2659 | Logits: [-7.1188, 7.7586] | Elapsed: 80.1s
+
+Batch 218/239: starting
+Before AdamW update | Batch: 218 | Gradient norm: 2.30616 | Conv1 max gradient: 2.063381e-02
+Epoch 1 | Batch 218/239 | Loss: 0.124970 | Average: 0.271959 | Gradient norm: 2.30616 | Logits: [-8.0726, 8.5983] | Elapsed: 80.5s
+
+Batch 219/239: starting
+Before AdamW update | Batch: 219 | Gradient norm: 2.09311 | Conv1 max gradient: 2.997792e-02
+Epoch 1 | Batch 219/239 | Loss: 0.090325 | Average: 0.271130 | Gradient norm: 2.09311 | Logits: [-7.8801, 7.5260] | Elapsed: 80.8s
+
+Batch 220/239: starting
+Before AdamW update | Batch: 220 | Gradient norm: 1.91911 | Conv1 max gradient: 3.471318e-02
+Epoch 1 | Batch 220/239 | Loss: 0.139332 | Average: 0.270531 | Gradient norm: 1.91911 | Logits: [-7.9587, 8.6827] | Elapsed: 81.2s
+
+Batch 221/239: starting
+Before AdamW update | Batch: 221 | Gradient norm: 3.30834 | Conv1 max gradient: 4.857669e-02
+Epoch 1 | Batch 221/239 | Loss: 0.158111 | Average: 0.270022 | Gradient norm: 3.30834 | Logits: [-10.4692, 12.1644] | Elapsed: 81.6s
+
+Batch 222/239: starting
+Before AdamW update | Batch: 222 | Gradient norm: 1.75191 | Conv1 max gradient: 5.561191e-02
+Epoch 1 | Batch 222/239 | Loss: 0.075314 | Average: 0.269145 | Gradient norm: 1.75191 | Logits: [-8.3566, 9.1543] | Elapsed: 82.0s
+
+Batch 223/239: starting
+Before AdamW update | Batch: 223 | Gradient norm: 1.27088 | Conv1 max gradient: 2.386916e-02
+Epoch 1 | Batch 223/239 | Loss: 0.067992 | Average: 0.268243 | Gradient norm: 1.27088 | Logits: [-8.8125, 9.0864] | Elapsed: 82.3s
+
+Batch 224/239: starting
+Before AdamW update | Batch: 224 | Gradient norm: 3.3108 | Conv1 max gradient: 4.468938e-02
+Epoch 1 | Batch 224/239 | Loss: 0.276509 | Average: 0.268280 | Gradient norm: 3.3108 | Logits: [-6.0921, 6.9429] | Elapsed: 82.7s
+
+Batch 225/239: starting
+Before AdamW update | Batch: 225 | Gradient norm: 1.35194 | Conv1 max gradient: 1.800553e-02
+Epoch 1 | Batch 225/239 | Loss: 0.076259 | Average: 0.267427 | Gradient norm: 1.35194 | Logits: [-7.2332, 8.6158] | Elapsed: 83.1s
+
+Batch 226/239: starting
+Before AdamW update | Batch: 226 | Gradient norm: 1.58105 | Conv1 max gradient: 1.828246e-02
+Epoch 1 | Batch 226/239 | Loss: 0.071036 | Average: 0.266558 | Gradient norm: 1.58105 | Logits: [-6.6538, 7.9834] | Elapsed: 83.5s
+
+Batch 227/239: starting
+Before AdamW update | Batch: 227 | Gradient norm: 4.22222 | Conv1 max gradient: 1.137208e-01
+Epoch 1 | Batch 227/239 | Loss: 0.291085 | Average: 0.266666 | Gradient norm: 4.22222 | Logits: [-7.8081, 9.0539] | Elapsed: 83.9s
+
+Batch 228/239: starting
+Before AdamW update | Batch: 228 | Gradient norm: 4.73968 | Conv1 max gradient: 7.855416e-02
+Epoch 1 | Batch 228/239 | Loss: 0.295275 | Average: 0.266791 | Gradient norm: 4.73968 | Logits: [-8.3130, 9.8853] | Elapsed: 84.3s
+
+Batch 229/239: starting
+Before AdamW update | Batch: 229 | Gradient norm: 1.39583 | Conv1 max gradient: 2.351371e-02
+Epoch 1 | Batch 229/239 | Loss: 0.076334 | Average: 0.265959 | Gradient norm: 1.39583 | Logits: [-8.8003, 10.3810] | Elapsed: 84.7s
+
+Batch 230/239: starting
+Before AdamW update | Batch: 230 | Gradient norm: 1.71965 | Conv1 max gradient: 2.819893e-02
+Epoch 1 | Batch 230/239 | Loss: 0.102136 | Average: 0.265247 | Gradient norm: 1.71965 | Logits: [-8.7655, 9.9496] | Elapsed: 85.0s
+
+Batch 231/239: starting
+Before AdamW update | Batch: 231 | Gradient norm: 3.74484 | Conv1 max gradient: 5.044829e-02
+Epoch 1 | Batch 231/239 | Loss: 0.175751 | Average: 0.264860 | Gradient norm: 3.74484 | Logits: [-11.9590, 12.6441] | Elapsed: 85.4s
+
+Batch 232/239: starting
+Before AdamW update | Batch: 232 | Gradient norm: 0.988336 | Conv1 max gradient: 1.853204e-02
+Epoch 1 | Batch 232/239 | Loss: 0.054359 | Average: 0.263952 | Gradient norm: 0.988336 | Logits: [-11.6164, 12.5663] | Elapsed: 85.8s
+
+Batch 233/239: starting
+Before AdamW update | Batch: 233 | Gradient norm: 2.90846 | Conv1 max gradient: 6.469303e-02
+Epoch 1 | Batch 233/239 | Loss: 0.217075 | Average: 0.263751 | Gradient norm: 2.90846 | Logits: [-8.0523, 9.3745] | Elapsed: 86.2s
+
+Batch 234/239: starting
+Before AdamW update | Batch: 234 | Gradient norm: 3.09681 | Conv1 max gradient: 4.708051e-02
+Epoch 1 | Batch 234/239 | Loss: 0.243220 | Average: 0.263664 | Gradient norm: 3.09681 | Logits: [-14.2941, 16.6830] | Elapsed: 86.6s
+
+Batch 235/239: starting
+Before AdamW update | Batch: 235 | Gradient norm: 2.03986 | Conv1 max gradient: 2.551662e-02
+Epoch 1 | Batch 235/239 | Loss: 0.095990 | Average: 0.262950 | Gradient norm: 2.03986 | Logits: [-16.8286, 18.5123] | Elapsed: 87.0s
+
+Batch 236/239: starting
+Before AdamW update | Batch: 236 | Gradient norm: 6.90469 | Conv1 max gradient: 1.326230e-01
+Epoch 1 | Batch 236/239 | Loss: 0.387414 | Average: 0.263477 | Gradient norm: 6.90469 | Logits: [-9.7752, 10.2805] | Elapsed: 87.4s
+
+Batch 237/239: starting
+Before AdamW update | Batch: 237 | Gradient norm: 3.6882 | Conv1 max gradient: 5.563759e-02
+Epoch 1 | Batch 237/239 | Loss: 0.264085 | Average: 0.263480 | Gradient norm: 3.6882 | Logits: [-11.4880, 12.4660] | Elapsed: 87.8s
+
+Batch 238/239: starting
+Before AdamW update | Batch: 238 | Gradient norm: 1.39295 | Conv1 max gradient: 2.659888e-02
+Epoch 1 | Batch 238/239 | Loss: 0.091941 | Average: 0.262759 | Gradient norm: 1.39295 | Logits: [-9.7666, 10.7182] | Elapsed: 88.1s
+
+Batch 239/239: starting
+Before AdamW update | Batch: 239 | Gradient norm: 6.01395 | Conv1 max gradient: 8.661928e-01
+Epoch 1 | Batch 239/239 | Loss: 0.266250 | Average: 0.262767 | Gradient norm: 6.01395 | Logits: [-8.8811, 9.2206] | Elapsed: 88.6s
+
+Epoch 1 completed: 7632 images; mean loss=0.262767
+
+============================================================
+ALL TRAINING NUMERICAL CHECKS PASSED
+============================================================
+No checkpoint saved. Validation and test not evaluated.

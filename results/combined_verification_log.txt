@@ -1,0 +1,294 @@
+=====================================================================================
+COMBINED DEGRADATION VERIFICATION
+=====================================================================================
+WebP version: 1.6.0
+
+Condition 1/27
+Name: c1_resize_jpeg_light
+Sequence: resize -> jpeg
+Severity: light
+Parameters: [('resize', {'scale': 0.75, 'interpolation': 'bilinear'}), ('jpeg', {'quality': 90})]
+Changed pixels: 98.97%
+Quality metrics enabled: True
+Experimental scope: original_plan
+Verification: PASSED
+
+Condition 2/27
+Name: c1_resize_jpeg_moderate
+Sequence: resize -> jpeg
+Severity: moderate
+Parameters: [('resize', {'scale': 0.5, 'interpolation': 'bilinear'}), ('jpeg', {'quality': 70})]
+Changed pixels: 99.13%
+Quality metrics enabled: True
+Experimental scope: original_plan
+Verification: PASSED
+
+Condition 3/27
+Name: c1_resize_jpeg_severe
+Sequence: resize -> jpeg
+Severity: severe
+Parameters: [('resize', {'scale': 0.25, 'interpolation': 'bilinear'}), ('jpeg', {'quality': 30})]
+Changed pixels: 99.99%
+Quality metrics enabled: True
+Experimental scope: original_plan
+Verification: PASSED
+
+Condition 4/27
+Name: c2_crop_jpeg_light
+Sequence: crop -> jpeg
+Severity: light
+Parameters: [('crop', {'retained_area': 0.9}), ('jpeg', {'quality': 90})]
+Changed pixels: 99.78%
+Quality metrics enabled: False
+Experimental scope: original_plan
+Verification: PASSED
+
+Condition 5/27
+Name: c2_crop_jpeg_moderate
+Sequence: crop -> jpeg
+Severity: moderate
+Parameters: [('crop', {'retained_area': 0.75}), ('jpeg', {'quality': 70})]
+Changed pixels: 99.97%
+Quality metrics enabled: False
+Experimental scope: original_plan
+Verification: PASSED
+
+Condition 6/27
+Name: c2_crop_jpeg_severe
+Sequence: crop -> jpeg
+Severity: severe
+Parameters: [('crop', {'retained_area': 0.6}), ('jpeg', {'quality': 30})]
+Changed pixels: 100.00%
+Quality metrics enabled: False
+Experimental scope: original_plan
+Verification: PASSED
+
+Condition 7/27
+Name: c3_blur_jpeg_light
+Sequence: blur -> jpeg
+Severity: light
+Parameters: [('blur', {'sigma': 0.5}), ('jpeg', {'quality': 90})]
+Changed pixels: 97.54%
+Quality metrics enabled: True
+Experimental scope: original_plan
+Verification: PASSED
+
+Condition 8/27
+Name: c3_blur_jpeg_moderate
+Sequence: blur -> jpeg
+Severity: moderate
+Parameters: [('blur', {'sigma': 1.0}), ('jpeg', {'quality': 70})]
+Changed pixels: 98.89%
+Quality metrics enabled: True
+Experimental scope: original_plan
+Verification: PASSED
+
+Condition 9/27
+Name: c3_blur_jpeg_severe
+Sequence: blur -> jpeg
+Severity: severe
+Parameters: [('blur', {'sigma': 2.0}), ('jpeg', {'quality': 30})]
+Changed pixels: 99.99%
+Quality metrics enabled: True
+Experimental scope: original_plan
+Verification: PASSED
+
+Condition 10/27
+Name: c4_resize_blur_light
+Sequence: resize -> blur
+Severity: light
+Parameters: [('resize', {'scale': 0.75, 'interpolation': 'bilinear'}), ('blur', {'sigma': 0.5})]
+Changed pixels: 79.28%
+Quality metrics enabled: True
+Experimental scope: original_plan
+Verification: PASSED
+
+Condition 11/27
+Name: c4_resize_blur_moderate
+Sequence: resize -> blur
+Severity: moderate
+Parameters: [('resize', {'scale': 0.5, 'interpolation': 'bilinear'}), ('blur', {'sigma': 1.0})]
+Changed pixels: 99.96%
+Quality metrics enabled: True
+Experimental scope: original_plan
+Verification: PASSED
+
+Condition 12/27
+Name: c4_resize_blur_severe
+Sequence: resize -> blur
+Severity: severe
+Parameters: [('resize', {'scale': 0.25, 'interpolation': 'bilinear'}), ('blur', {'sigma': 2.0})]
+Changed pixels: 100.00%
+Quality metrics enabled: True
+Experimental scope: original_plan
+Verification: PASSED
+
+Condition 13/27
+Name: c5_crop_resize_jpeg_light
+Sequence: crop -> resize -> jpeg
+Severity: light
+Parameters: [('crop', {'retained_area': 0.9}), ('resize', {'scale': 0.75, 'interpolation': 'bilinear'}), ('jpeg', {'quality': 90})]
+Changed pixels: 99.92%
+Quality metrics enabled: False
+Experimental scope: original_plan
+Verification: PASSED
+
+Condition 14/27
+Name: c5_crop_resize_jpeg_moderate
+Sequence: crop -> resize -> jpeg
+Severity: moderate
+Parameters: [('crop', {'retained_area': 0.75}), ('resize', {'scale': 0.5, 'interpolation': 'bilinear'}), ('jpeg', {'quality': 70})]
+Changed pixels: 99.99%
+Quality metrics enabled: False
+Experimental scope: original_plan
+Verification: PASSED
+
+Condition 15/27
+Name: c5_crop_resize_jpeg_severe
+Sequence: crop -> resize -> jpeg
+Severity: severe
+Parameters: [('crop', {'retained_area': 0.6}), ('resize', {'scale': 0.25, 'interpolation': 'bilinear'}), ('jpeg', {'quality': 30})]
+Changed pixels: 100.00%
+Quality metrics enabled: False
+Experimental scope: original_plan
+Verification: PASSED
+
+Condition 16/27
+Name: c6_blur_resize_jpeg_light
+Sequence: blur -> resize -> jpeg
+Severity: light
+Parameters: [('blur', {'sigma': 0.5}), ('resize', {'scale': 0.75, 'interpolation': 'bilinear'}), ('jpeg', {'quality': 90})]
+Changed pixels: 98.13%
+Quality metrics enabled: True
+Experimental scope: original_plan
+Verification: PASSED
+
+Condition 17/27
+Name: c6_blur_resize_jpeg_moderate
+Sequence: blur -> resize -> jpeg
+Severity: moderate
+Parameters: [('blur', {'sigma': 1.0}), ('resize', {'scale': 0.5, 'interpolation': 'bilinear'}), ('jpeg', {'quality': 70})]
+Changed pixels: 99.89%
+Quality metrics enabled: True
+Experimental scope: original_plan
+Verification: PASSED
+
+Condition 18/27
+Name: c6_blur_resize_jpeg_severe
+Sequence: blur -> resize -> jpeg
+Severity: severe
+Parameters: [('blur', {'sigma': 2.0}), ('resize', {'scale': 0.25, 'interpolation': 'bilinear'}), ('jpeg', {'quality': 30})]
+Changed pixels: 100.00%
+Quality metrics enabled: True
+Experimental scope: original_plan
+Verification: PASSED
+
+Condition 19/27
+Name: c7_resize_webp_light
+Sequence: resize -> webp
+Severity: light
+Parameters: [('resize', {'scale': 0.75, 'interpolation': 'bilinear'}), ('webp', {'quality': 90})]
+Changed pixels: 99.95%
+Quality metrics enabled: True
+Experimental scope: supplementary_exploratory
+Verification: PASSED
+
+Condition 20/27
+Name: c7_resize_webp_moderate
+Sequence: resize -> webp
+Severity: moderate
+Parameters: [('resize', {'scale': 0.5, 'interpolation': 'bilinear'}), ('webp', {'quality': 70})]
+Changed pixels: 100.00%
+Quality metrics enabled: True
+Experimental scope: supplementary_exploratory
+Verification: PASSED
+
+Condition 21/27
+Name: c7_resize_webp_severe
+Sequence: resize -> webp
+Severity: severe
+Parameters: [('resize', {'scale': 0.25, 'interpolation': 'bilinear'}), ('webp', {'quality': 30})]
+Changed pixels: 100.00%
+Quality metrics enabled: True
+Experimental scope: supplementary_exploratory
+Verification: PASSED
+
+Condition 22/27
+Name: c8_crop_webp_light
+Sequence: crop -> webp
+Severity: light
+Parameters: [('crop', {'retained_area': 0.9}), ('webp', {'quality': 90})]
+Changed pixels: 99.91%
+Quality metrics enabled: False
+Experimental scope: supplementary_exploratory
+Verification: PASSED
+
+Condition 23/27
+Name: c8_crop_webp_moderate
+Sequence: crop -> webp
+Severity: moderate
+Parameters: [('crop', {'retained_area': 0.75}), ('webp', {'quality': 70})]
+Changed pixels: 99.99%
+Quality metrics enabled: False
+Experimental scope: supplementary_exploratory
+Verification: PASSED
+
+Condition 24/27
+Name: c8_crop_webp_severe
+Sequence: crop -> webp
+Severity: severe
+Parameters: [('crop', {'retained_area': 0.6}), ('webp', {'quality': 30})]
+Changed pixels: 100.00%
+Quality metrics enabled: False
+Experimental scope: supplementary_exploratory
+Verification: PASSED
+
+Condition 25/27
+Name: c9_blur_webp_light
+Sequence: blur -> webp
+Severity: light
+Parameters: [('blur', {'sigma': 0.5}), ('webp', {'quality': 90})]
+Changed pixels: 99.87%
+Quality metrics enabled: True
+Experimental scope: supplementary_exploratory
+Verification: PASSED
+
+Condition 26/27
+Name: c9_blur_webp_moderate
+Sequence: blur -> webp
+Severity: moderate
+Parameters: [('blur', {'sigma': 1.0}), ('webp', {'quality': 70})]
+Changed pixels: 100.00%
+Quality metrics enabled: True
+Experimental scope: supplementary_exploratory
+Verification: PASSED
+
+Condition 27/27
+Name: c9_blur_webp_severe
+Sequence: blur -> webp
+Severity: severe
+Parameters: [('blur', {'sigma': 2.0}), ('webp', {'quality': 30})]
+Changed pixels: 100.00%
+Quality metrics enabled: True
+Experimental scope: supplementary_exploratory
+Verification: PASSED
+
+=====================================================================================
+COMBINED DEGRADATION VERIFICATION SUMMARY
+=====================================================================================
+Total conditions verified: 27
+Original conditions: 18
+Supplementary WebP conditions: 9
+Quality metrics enabled: 18
+Quality metrics disabled: 9
+Output resolution: 256 x 256
+Output mode: RGB
+Sequential composition: PASSED
+Deterministic transformations: PASSED
+Quality metric configuration: PASSED
+Reference image unchanged: PASSED
+ALL COMBINED DEGRADATION CHECKS PASSED
+=====================================================================================
+No model inference performed.
+No dataset images modified.
+No degraded images saved.

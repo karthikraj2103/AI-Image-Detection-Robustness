@@ -1,0 +1,16 @@
+metric,interaction_classification,conditions
+accuracy,amplification,8
+accuracy,attenuation,13
+accuracy,bounded_metric_limitation,1
+accuracy,inconclusive,5
+f1,amplification,12
+f1,attenuation,4
+f1,bounded_metric_limitation,7
+f1,inconclusive,4
+recall,amplification,13
+recall,attenuation,3
+recall,bounded_metric_limitation,9
+recall,inconclusive,2
+roc_auc,amplification,13
+roc_auc,attenuation,5
+roc_auc,inconclusive,9

@@ -1,0 +1,128 @@
+=====================================================================================
+CONFIDENCE AND IMAGE QUALITY ANALYSIS
+=====================================================================================
+baseline: confidence analysis PASSED
+jpeg_q30: confidence analysis PASSED
+jpeg_q50: confidence analysis PASSED
+jpeg_q70: confidence analysis PASSED
+jpeg_q90: confidence analysis PASSED
+resize_25_bicubic: confidence analysis PASSED
+resize_25_bilinear: confidence analysis PASSED
+resize_25_lanczos: confidence analysis PASSED
+resize_25_nearest: confidence analysis PASSED
+resize_50_bicubic: confidence analysis PASSED
+resize_50_bilinear: confidence analysis PASSED
+resize_50_lanczos: confidence analysis PASSED
+resize_50_nearest: confidence analysis PASSED
+resize_75_bicubic: confidence analysis PASSED
+resize_75_bilinear: confidence analysis PASSED
+resize_75_lanczos: confidence analysis PASSED
+resize_75_nearest: confidence analysis PASSED
+crop_60: confidence analysis PASSED
+crop_75: confidence analysis PASSED
+crop_90: confidence analysis PASSED
+blur_sigma_0p5: confidence analysis PASSED
+blur_sigma_1p0: confidence analysis PASSED
+blur_sigma_2p0: confidence analysis PASSED
+recompress_q50_q30: confidence analysis PASSED
+recompress_q70_q50: confidence analysis PASSED
+recompress_q90_q70: confidence analysis PASSED
+webp_q30: confidence analysis PASSED
+webp_q50: confidence analysis PASSED
+webp_q70: confidence analysis PASSED
+webp_q90: confidence analysis PASSED
+c1_resize_jpeg_light: confidence analysis PASSED
+c1_resize_jpeg_moderate: confidence analysis PASSED
+c1_resize_jpeg_severe: confidence analysis PASSED
+c2_crop_jpeg_light: confidence analysis PASSED
+c2_crop_jpeg_moderate: confidence analysis PASSED
+c2_crop_jpeg_severe: confidence analysis PASSED
+c3_blur_jpeg_light: confidence analysis PASSED
+c3_blur_jpeg_moderate: confidence analysis PASSED
+c3_blur_jpeg_severe: confidence analysis PASSED
+c4_resize_blur_light: confidence analysis PASSED
+c4_resize_blur_moderate: confidence analysis PASSED
+c4_resize_blur_severe: confidence analysis PASSED
+c5_crop_resize_jpeg_light: confidence analysis PASSED
+c5_crop_resize_jpeg_moderate: confidence analysis PASSED
+c5_crop_resize_jpeg_severe: confidence analysis PASSED
+c6_blur_resize_jpeg_light: confidence analysis PASSED
+c6_blur_resize_jpeg_moderate: confidence analysis PASSED
+c6_blur_resize_jpeg_severe: confidence analysis PASSED
+c7_resize_webp_light: confidence analysis PASSED
+c7_resize_webp_moderate: confidence analysis PASSED
+c7_resize_webp_severe: confidence analysis PASSED
+c8_crop_webp_light: confidence analysis PASSED
+c8_crop_webp_moderate: confidence analysis PASSED
+c8_crop_webp_severe: confidence analysis PASSED
+c9_blur_webp_light: confidence analysis PASSED
+c9_blur_webp_moderate: confidence analysis PASSED
+c9_blur_webp_severe: confidence analysis PASSED
+t1_jpeg_resize_light: confidence analysis PASSED
+t1_jpeg_resize_moderate: confidence analysis PASSED
+t1_jpeg_resize_severe: confidence analysis PASSED
+t2_jpeg_crop_light: confidence analysis PASSED
+t2_jpeg_crop_moderate: confidence analysis PASSED
+t2_jpeg_crop_severe: confidence analysis PASSED
+t3_jpeg_blur_light: confidence analysis PASSED
+t3_jpeg_blur_moderate: confidence analysis PASSED
+t3_jpeg_blur_severe: confidence analysis PASSED
+t4_blur_resize_light: confidence analysis PASSED
+t4_blur_resize_moderate: confidence analysis PASSED
+t4_blur_resize_severe: confidence analysis PASSED
+t5_webp_resize_light: confidence analysis PASSED
+t5_webp_resize_moderate: confidence analysis PASSED
+t5_webp_resize_severe: confidence analysis PASSED
+t6_webp_crop_light: confidence analysis PASSED
+t6_webp_crop_moderate: confidence analysis PASSED
+t6_webp_crop_severe: confidence analysis PASSED
+t7_webp_blur_light: confidence analysis PASSED
+t7_webp_blur_moderate: confidence analysis PASSED
+t7_webp_blur_severe: confidence analysis PASSED
+Eligible quality conditions: 59
+Excluded nonfinite quality conditions: 0
+
+SELECTED CONFIDENCE DISTRIBUTIONS
+                 condition class_name  mean_ai_probability  median_ai_probability  mean_probability_change  fraction_above_threshold
+                  baseline       Real             0.070683               0.000388                 0.000000                  0.031603
+                  baseline         AI             0.989291               0.999956                 0.000000                  0.985333
+                  jpeg_q30       Real             0.000815               0.000000                -0.069869                  0.000000
+                  jpeg_q30         AI             0.073018               0.000424                -0.916273                  0.028000
+         resize_25_nearest       Real             0.005321               0.000024                -0.065362                  0.000000
+         resize_25_nearest         AI             0.035128               0.000103                -0.954163                  0.021333
+                  webp_q30       Real             0.010248               0.000012                -0.060436                  0.001129
+                  webp_q30         AI             0.389251               0.228406                -0.600039                  0.248000
+     c3_blur_jpeg_moderate       Real             0.009777               0.000023                -0.060906                  0.002257
+     c3_blur_jpeg_moderate         AI             0.339381               0.164776                -0.649910                  0.188000
+c6_blur_resize_jpeg_severe       Real             0.000494               0.000000                -0.070189                  0.000000
+c6_blur_resize_jpeg_severe         AI             0.016247               0.000074                -0.973044                  0.001333
+     t3_jpeg_blur_moderate       Real             0.064551               0.002965                -0.006133                  0.019187
+     t3_jpeg_blur_moderate         AI             0.831615               0.972776                -0.157676                  0.730667
+
+IMAGE QUALITY CORRELATIONS
+experiment_group   quality_metric performance_metric  conditions  pearson_r  spearman_rho              interpretation
+all_degradations mean_finite_psnr            roc_auc          59   0.657102      0.852425 descriptive_condition_level
+all_degradations mean_finite_psnr           accuracy          59   0.759830      0.778466 descriptive_condition_level
+all_degradations mean_finite_psnr             recall          59   0.762255      0.772715 descriptive_condition_level
+all_degradations mean_finite_psnr                 f1          59   0.741320      0.777994 descriptive_condition_level
+all_degradations        mean_ssim            roc_auc          59   0.717836      0.870251 descriptive_condition_level
+all_degradations        mean_ssim           accuracy          59   0.776022      0.804010 descriptive_condition_level
+all_degradations        mean_ssim             recall          59   0.774778      0.801911 descriptive_condition_level
+all_degradations        mean_ssim                 f1          59   0.775840      0.803916 descriptive_condition_level
+confidence_distribution_summary.csv: 156 rows VERIFIED
+confidence_histograms.csv: 7800 rows VERIFIED
+quality_performance_data.csv: 59 rows VERIFIED
+quality_performance_correlations.csv: 32 rows VERIFIED
+
+=====================================================================================
+CONFIDENCE AND QUALITY ANALYSIS COMPLETED
+=====================================================================================
+Conditions analyzed: 78
+Confidence records: 156
+Histogram records: 7800
+Quality conditions: 59
+Correlation records: 32
+Prediction alignment: PASSED
+Class accuracy verification: PASSED
+CSV read-back verification: PASSED
+No model inference performed.

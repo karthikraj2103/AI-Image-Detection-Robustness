@@ -1,0 +1,613 @@
+Starting numerical debugging script...
+Imports completed.
+GPU: NVIDIA GeForce RTX 2080 Ti
+Loading manifests and DataLoaders...
+Initializing fresh pretrained ResNet-50...
+
+============================================================
+NUMERICAL DEBUGGING CONFIGURATION
+============================================================
+Input resolution: 256
+Batch size: 32
+Learning rate: 0.0001
+Weight decay: 0.01
+Random seed: 42
+Epochs: 1
+Intermediate hooks: False
+Diagnostics only: no checkpoints will be written.
+
+EPOCH 1/1
+
+Batch 1/239: starting
+Epoch 1 | Batch 1/239 | Loss: 0.713518 | Average: 0.713518 | Gradient norm: 2.02417 | Logits: [-0.4452, 0.3391] | Elapsed: 1.1s
+
+Batch 2/239: starting
+Epoch 1 | Batch 2/239 | Loss: 0.698026 | Average: 0.705772 | Gradient norm: 1.78284 | Logits: [-0.2014, 0.5654] | Elapsed: 1.4s
+
+Batch 3/239: starting
+Epoch 1 | Batch 3/239 | Loss: 0.683691 | Average: 0.698412 | Gradient norm: 2.04517 | Logits: [-0.1731, 0.3855] | Elapsed: 1.7s
+
+Batch 4/239: starting
+Epoch 1 | Batch 4/239 | Loss: 0.675443 | Average: 0.692669 | Gradient norm: 1.73773 | Logits: [-0.5010, 0.4766] | Elapsed: 2.1s
+
+Batch 5/239: starting
+Epoch 1 | Batch 5/239 | Loss: 0.674857 | Average: 0.689107 | Gradient norm: 1.75266 | Logits: [-0.3916, 0.4118] | Elapsed: 2.4s
+
+Batch 6/239: starting
+Epoch 1 | Batch 6/239 | Loss: 0.670019 | Average: 0.685926 | Gradient norm: 1.7888 | Logits: [-0.4583, 0.5209] | Elapsed: 2.8s
+
+Batch 7/239: starting
+Epoch 1 | Batch 7/239 | Loss: 0.691025 | Average: 0.686654 | Gradient norm: 1.81019 | Logits: [-0.3151, 0.4209] | Elapsed: 3.1s
+
+Batch 8/239: starting
+Epoch 1 | Batch 8/239 | Loss: 0.653632 | Average: 0.682526 | Gradient norm: 1.675 | Logits: [-0.3073, 0.8373] | Elapsed: 3.5s
+
+Batch 9/239: starting
+Epoch 1 | Batch 9/239 | Loss: 0.658738 | Average: 0.679883 | Gradient norm: 2.07552 | Logits: [-0.4224, 0.8576] | Elapsed: 3.8s
+
+Batch 10/239: starting
+Epoch 1 | Batch 10/239 | Loss: 0.666582 | Average: 0.678553 | Gradient norm: 1.91483 | Logits: [-0.3089, 0.6461] | Elapsed: 4.1s
+
+Batch 11/239: starting
+Epoch 1 | Batch 11/239 | Loss: 0.654872 | Average: 0.676400 | Gradient norm: 1.90095 | Logits: [-0.2631, 0.5491] | Elapsed: 4.4s
+
+Batch 12/239: starting
+Epoch 1 | Batch 12/239 | Loss: 0.636185 | Average: 0.673049 | Gradient norm: 1.7117 | Logits: [-0.5680, 0.5550] | Elapsed: 4.7s
+
+Batch 13/239: starting
+Epoch 1 | Batch 13/239 | Loss: 0.612045 | Average: 0.668356 | Gradient norm: 1.89637 | Logits: [-0.5929, 0.7053] | Elapsed: 5.1s
+
+Batch 14/239: starting
+Epoch 1 | Batch 14/239 | Loss: 0.640162 | Average: 0.666342 | Gradient norm: 1.78388 | Logits: [-0.7033, 0.7341] | Elapsed: 5.4s
+
+Batch 15/239: starting
+Epoch 1 | Batch 15/239 | Loss: 0.615991 | Average: 0.662986 | Gradient norm: 1.83705 | Logits: [-0.4216, 0.7042] | Elapsed: 5.8s
+
+Batch 16/239: starting
+Epoch 1 | Batch 16/239 | Loss: 0.637520 | Average: 0.661394 | Gradient norm: 1.74563 | Logits: [-0.6106, 0.9256] | Elapsed: 6.1s
+
+Batch 17/239: starting
+Epoch 1 | Batch 17/239 | Loss: 0.586142 | Average: 0.656968 | Gradient norm: 1.656 | Logits: [-0.5360, 1.2257] | Elapsed: 6.5s
+
+Batch 18/239: starting
+Epoch 1 | Batch 18/239 | Loss: 0.574062 | Average: 0.652362 | Gradient norm: 1.7434 | Logits: [-0.4361, 0.9715] | Elapsed: 6.8s
+
+Batch 19/239: starting
+Epoch 1 | Batch 19/239 | Loss: 0.604814 | Average: 0.649859 | Gradient norm: 1.83994 | Logits: [-0.6059, 1.0933] | Elapsed: 7.1s
+
+Batch 20/239: starting
+Epoch 1 | Batch 20/239 | Loss: 0.583396 | Average: 0.646536 | Gradient norm: 1.80611 | Logits: [-0.7613, 1.1579] | Elapsed: 7.4s
+
+Batch 21/239: starting
+Epoch 1 | Batch 21/239 | Loss: 0.610239 | Average: 0.644808 | Gradient norm: 1.98061 | Logits: [-0.6282, 0.8815] | Elapsed: 7.7s
+
+Batch 22/239: starting
+Epoch 1 | Batch 22/239 | Loss: 0.563218 | Average: 0.641099 | Gradient norm: 1.92239 | Logits: [-0.5660, 0.8954] | Elapsed: 8.0s
+
+Batch 23/239: starting
+Epoch 1 | Batch 23/239 | Loss: 0.642320 | Average: 0.641152 | Gradient norm: 2.04905 | Logits: [-0.5656, 1.2028] | Elapsed: 8.3s
+
+Batch 24/239: starting
+Epoch 1 | Batch 24/239 | Loss: 0.599802 | Average: 0.639429 | Gradient norm: 2.37624 | Logits: [-0.8504, 1.0395] | Elapsed: 8.6s
+
+Batch 25/239: starting
+Epoch 1 | Batch 25/239 | Loss: 0.635160 | Average: 0.639258 | Gradient norm: 2.40316 | Logits: [-0.6959, 1.0584] | Elapsed: 8.9s
+
+Batch 26/239: starting
+Epoch 1 | Batch 26/239 | Loss: 0.629177 | Average: 0.638871 | Gradient norm: 1.98983 | Logits: [-2.0403, 2.7352] | Elapsed: 9.2s
+
+Batch 27/239: starting
+Epoch 1 | Batch 27/239 | Loss: 0.520739 | Average: 0.634495 | Gradient norm: 1.96646 | Logits: [-0.8505, 1.3812] | Elapsed: 9.5s
+
+Batch 28/239: starting
+Epoch 1 | Batch 28/239 | Loss: 0.509953 | Average: 0.630047 | Gradient norm: 1.83497 | Logits: [-1.1279, 1.9371] | Elapsed: 9.9s
+
+Batch 29/239: starting
+Epoch 1 | Batch 29/239 | Loss: 0.558568 | Average: 0.627583 | Gradient norm: 1.8855 | Logits: [-0.9686, 1.6759] | Elapsed: 10.2s
+
+Batch 30/239: starting
+Epoch 1 | Batch 30/239 | Loss: 0.538489 | Average: 0.624613 | Gradient norm: 2.37773 | Logits: [-2.6935, 3.2097] | Elapsed: 10.5s
+
+Batch 31/239: starting
+Epoch 1 | Batch 31/239 | Loss: 0.487794 | Average: 0.620199 | Gradient norm: 2.20627 | Logits: [-1.3727, 1.7498] | Elapsed: 10.8s
+
+Batch 32/239: starting
+Epoch 1 | Batch 32/239 | Loss: 0.508119 | Average: 0.616697 | Gradient norm: 1.87735 | Logits: [-1.4331, 1.8301] | Elapsed: 11.2s
+
+Batch 33/239: starting
+Epoch 1 | Batch 33/239 | Loss: 0.480186 | Average: 0.612560 | Gradient norm: 1.67902 | Logits: [-1.7354, 3.2916] | Elapsed: 11.5s
+
+Batch 34/239: starting
+Epoch 1 | Batch 34/239 | Loss: 0.487897 | Average: 0.608894 | Gradient norm: 2.0418 | Logits: [-1.2749, 2.1834] | Elapsed: 11.8s
+
+Batch 35/239: starting
+Epoch 1 | Batch 35/239 | Loss: 0.489388 | Average: 0.605479 | Gradient norm: 2.14043 | Logits: [-2.1773, 2.5951] | Elapsed: 12.1s
+
+Batch 36/239: starting
+Epoch 1 | Batch 36/239 | Loss: 0.521769 | Average: 0.603154 | Gradient norm: 2.92603 | Logits: [-1.6814, 2.3083] | Elapsed: 12.4s
+
+Batch 37/239: starting
+Epoch 1 | Batch 37/239 | Loss: 0.521378 | Average: 0.600944 | Gradient norm: 2.18139 | Logits: [-1.5401, 1.8588] | Elapsed: 12.7s
+
+Batch 38/239: starting
+Epoch 1 | Batch 38/239 | Loss: 0.419966 | Average: 0.596181 | Gradient norm: 1.98209 | Logits: [-1.3959, 1.8989] | Elapsed: 13.0s
+
+Batch 39/239: starting
+Epoch 1 | Batch 39/239 | Loss: 0.511634 | Average: 0.594013 | Gradient norm: 2.26026 | Logits: [-1.2221, 1.5614] | Elapsed: 13.3s
+
+Batch 40/239: starting
+Epoch 1 | Batch 40/239 | Loss: 0.422150 | Average: 0.589717 | Gradient norm: 2.07808 | Logits: [-1.8714, 2.0033] | Elapsed: 13.6s
+
+Batch 41/239: starting
+Epoch 1 | Batch 41/239 | Loss: 0.473043 | Average: 0.586871 | Gradient norm: 2.90633 | Logits: [-1.8103, 2.4124] | Elapsed: 14.0s
+
+Batch 42/239: starting
+Epoch 1 | Batch 42/239 | Loss: 0.533020 | Average: 0.585589 | Gradient norm: 3.25075 | Logits: [-1.4948, 1.8247] | Elapsed: 14.3s
+
+Batch 43/239: starting
+Epoch 1 | Batch 43/239 | Loss: 0.419730 | Average: 0.581732 | Gradient norm: 2.81696 | Logits: [-2.0071, 2.2232] | Elapsed: 14.7s
+
+Batch 44/239: starting
+Epoch 1 | Batch 44/239 | Loss: 0.564524 | Average: 0.581340 | Gradient norm: 3.56375 | Logits: [-1.7095, 2.6427] | Elapsed: 15.0s
+
+Batch 45/239: starting
+Epoch 1 | Batch 45/239 | Loss: 0.392472 | Average: 0.577143 | Gradient norm: 2.19488 | Logits: [-2.6247, 3.3763] | Elapsed: 15.4s
+
+Batch 46/239: starting
+Epoch 1 | Batch 46/239 | Loss: 0.430432 | Average: 0.573954 | Gradient norm: 2.26853 | Logits: [-3.0431, 3.2349] | Elapsed: 15.7s
+
+Batch 47/239: starting
+Epoch 1 | Batch 47/239 | Loss: 0.400082 | Average: 0.570255 | Gradient norm: 2.3632 | Logits: [-3.0977, 4.0484] | Elapsed: 16.1s
+
+Batch 48/239: starting
+Epoch 1 | Batch 48/239 | Loss: 0.342859 | Average: 0.565517 | Gradient norm: 1.6696 | Logits: [-2.0691, 2.3312] | Elapsed: 16.4s
+
+Batch 49/239: starting
+Epoch 1 | Batch 49/239 | Loss: 0.320571 | Average: 0.560518 | Gradient norm: 1.85055 | Logits: [-2.0593, 3.4014] | Elapsed: 16.8s
+
+Batch 50/239: starting
+Epoch 1 | Batch 50/239 | Loss: 0.355922 | Average: 0.556426 | Gradient norm: 2.05729 | Logits: [-2.7248, 3.4124] | Elapsed: 17.1s
+
+Batch 51/239: starting
+Epoch 1 | Batch 51/239 | Loss: 0.344728 | Average: 0.552275 | Gradient norm: 1.93812 | Logits: [-3.6576, 4.4662] | Elapsed: 17.4s
+
+Batch 52/239: starting
+Epoch 1 | Batch 52/239 | Loss: 0.351413 | Average: 0.548413 | Gradient norm: 2.27029 | Logits: [-4.3250, 4.4333] | Elapsed: 17.8s
+
+Batch 53/239: starting
+Epoch 1 | Batch 53/239 | Loss: 0.607864 | Average: 0.549534 | Gradient norm: 4.95791 | Logits: [-1.8443, 2.5818] | Elapsed: 18.1s
+
+Batch 54/239: starting
+Epoch 1 | Batch 54/239 | Loss: 0.260858 | Average: 0.544189 | Gradient norm: 2.0139 | Logits: [-3.1467, 3.2662] | Elapsed: 18.5s
+
+Batch 55/239: starting
+Epoch 1 | Batch 55/239 | Loss: 0.349836 | Average: 0.540655 | Gradient norm: 3.64523 | Logits: [-3.8137, 4.2099] | Elapsed: 18.8s
+
+Batch 56/239: starting
+Epoch 1 | Batch 56/239 | Loss: 0.278777 | Average: 0.535978 | Gradient norm: 2.10235 | Logits: [-2.2506, 2.9914] | Elapsed: 19.2s
+
+Batch 57/239: starting
+Epoch 1 | Batch 57/239 | Loss: 0.270077 | Average: 0.531314 | Gradient norm: 2.00638 | Logits: [-2.7373, 3.6440] | Elapsed: 19.5s
+
+Batch 58/239: starting
+Epoch 1 | Batch 58/239 | Loss: 0.329408 | Average: 0.527832 | Gradient norm: 2.28414 | Logits: [-4.0539, 4.8980] | Elapsed: 19.9s
+
+Batch 59/239: starting
+Epoch 1 | Batch 59/239 | Loss: 0.374630 | Average: 0.525236 | Gradient norm: 2.94775 | Logits: [-2.2629, 2.7681] | Elapsed: 20.2s
+
+Batch 60/239: starting
+Epoch 1 | Batch 60/239 | Loss: 0.378473 | Average: 0.522790 | Gradient norm: 2.4415 | Logits: [-6.0039, 7.9594] | Elapsed: 20.6s
+
+Batch 61/239: starting
+Epoch 1 | Batch 61/239 | Loss: 0.207528 | Average: 0.517622 | Gradient norm: 1.79983 | Logits: [-2.9177, 3.4387] | Elapsed: 20.9s
+
+Batch 62/239: starting
+Epoch 1 | Batch 62/239 | Loss: 0.282199 | Average: 0.513824 | Gradient norm: 2.38189 | Logits: [-3.3587, 4.4021] | Elapsed: 21.2s
+
+Batch 63/239: starting
+Epoch 1 | Batch 63/239 | Loss: 0.170146 | Average: 0.508369 | Gradient norm: 1.41813 | Logits: [-4.7665, 5.1938] | Elapsed: 21.5s
+
+Batch 64/239: starting
+Epoch 1 | Batch 64/239 | Loss: 0.223498 | Average: 0.503918 | Gradient norm: 2.31453 | Logits: [-1.8744, 2.4598] | Elapsed: 21.8s
+
+Batch 65/239: starting
+Epoch 1 | Batch 65/239 | Loss: 0.375699 | Average: 0.501945 | Gradient norm: 2.96847 | Logits: [-5.6136, 6.9207] | Elapsed: 22.1s
+
+Batch 66/239: starting
+Epoch 1 | Batch 66/239 | Loss: 0.329918 | Average: 0.499339 | Gradient norm: 3.24051 | Logits: [-4.5855, 5.4751] | Elapsed: 22.4s
+
+Batch 67/239: starting
+Epoch 1 | Batch 67/239 | Loss: 0.240831 | Average: 0.495481 | Gradient norm: 2.39352 | Logits: [-3.2492, 3.7014] | Elapsed: 22.7s
+
+Batch 68/239: starting
+Epoch 1 | Batch 68/239 | Loss: 0.241041 | Average: 0.491739 | Gradient norm: 2.35745 | Logits: [-6.5315, 7.3095] | Elapsed: 23.0s
+
+Batch 69/239: starting
+Epoch 1 | Batch 69/239 | Loss: 0.196622 | Average: 0.487462 | Gradient norm: 2.38244 | Logits: [-4.6276, 4.9810] | Elapsed: 23.3s
+
+Batch 70/239: starting
+Epoch 1 | Batch 70/239 | Loss: 0.206432 | Average: 0.483447 | Gradient norm: 2.10514 | Logits: [-5.7915, 7.2125] | Elapsed: 23.6s
+
+Batch 71/239: starting
+Epoch 1 | Batch 71/239 | Loss: 0.269306 | Average: 0.480431 | Gradient norm: 4.00932 | Logits: [-6.1863, 6.9792] | Elapsed: 23.9s
+
+Batch 72/239: starting
+Epoch 1 | Batch 72/239 | Loss: 0.216418 | Average: 0.476764 | Gradient norm: 2.34161 | Logits: [-4.4214, 5.0887] | Elapsed: 24.2s
+
+Batch 73/239: starting
+Epoch 1 | Batch 73/239 | Loss: 0.238289 | Average: 0.473497 | Gradient norm: 2.58245 | Logits: [-7.2940, 7.6742] | Elapsed: 24.5s
+
+Batch 74/239: starting
+Epoch 1 | Batch 74/239 | Loss: 0.257946 | Average: 0.470585 | Gradient norm: 2.46704 | Logits: [-5.3155, 6.0030] | Elapsed: 24.8s
+
+Batch 75/239: starting
+Epoch 1 | Batch 75/239 | Loss: 0.437053 | Average: 0.470137 | Gradient norm: 3.59573 | Logits: [-4.5706, 6.2528] | Elapsed: 25.1s
+
+Batch 76/239: starting
+Epoch 1 | Batch 76/239 | Loss: 0.158123 | Average: 0.466032 | Gradient norm: 1.40828 | Logits: [-7.5359, 8.5302] | Elapsed: 25.4s
+
+Batch 77/239: starting
+Epoch 1 | Batch 77/239 | Loss: 0.197943 | Average: 0.462550 | Gradient norm: 1.42225 | Logits: [-8.1722, 9.3046] | Elapsed: 25.7s
+
+Batch 78/239: starting
+Epoch 1 | Batch 78/239 | Loss: 0.265219 | Average: 0.460020 | Gradient norm: 2.68622 | Logits: [-7.3875, 8.3825] | Elapsed: 26.0s
+
+Batch 79/239: starting
+Epoch 1 | Batch 79/239 | Loss: 0.268509 | Average: 0.457596 | Gradient norm: 2.70005 | Logits: [-7.6941, 8.6842] | Elapsed: 26.3s
+
+Batch 80/239: starting
+Epoch 1 | Batch 80/239 | Loss: 0.343447 | Average: 0.456169 | Gradient norm: 4.51691 | Logits: [-8.0848, 8.7840] | Elapsed: 26.7s
+
+Batch 81/239: starting
+Epoch 1 | Batch 81/239 | Loss: 0.384039 | Average: 0.455279 | Gradient norm: 4.0129 | Logits: [-7.1892, 7.6771] | Elapsed: 27.0s
+
+Batch 82/239: starting
+Epoch 1 | Batch 82/239 | Loss: 0.293356 | Average: 0.453304 | Gradient norm: 3.80573 | Logits: [-6.9694, 7.3290] | Elapsed: 27.3s
+
+Batch 83/239: starting
+Epoch 1 | Batch 83/239 | Loss: 0.297113 | Average: 0.451422 | Gradient norm: 3.16127 | Logits: [-4.1907, 5.7899] | Elapsed: 27.6s
+
+Batch 84/239: starting
+Epoch 1 | Batch 84/239 | Loss: 0.186010 | Average: 0.448263 | Gradient norm: 2.60053 | Logits: [-8.7777, 9.7198] | Elapsed: 27.9s
+
+Batch 85/239: starting
+Epoch 1 | Batch 85/239 | Loss: 0.256860 | Average: 0.446011 | Gradient norm: 3.12711 | Logits: [-8.9524, 10.7240] | Elapsed: 28.2s
+
+Batch 86/239: starting
+Epoch 1 | Batch 86/239 | Loss: 0.154436 | Average: 0.442621 | Gradient norm: 1.87839 | Logits: [-6.6165, 8.2606] | Elapsed: 28.5s
+
+Batch 87/239: starting
+Epoch 1 | Batch 87/239 | Loss: 0.168912 | Average: 0.439474 | Gradient norm: 1.88466 | Logits: [-7.7725, 8.4218] | Elapsed: 28.8s
+
+Batch 88/239: starting
+Epoch 1 | Batch 88/239 | Loss: 0.257606 | Average: 0.437408 | Gradient norm: 3.00039 | Logits: [-6.1818, 7.4973] | Elapsed: 29.1s
+
+Batch 89/239: starting
+Epoch 1 | Batch 89/239 | Loss: 0.199600 | Average: 0.434736 | Gradient norm: 2.35544 | Logits: [-5.6187, 6.2139] | Elapsed: 29.4s
+
+Batch 90/239: starting
+Epoch 1 | Batch 90/239 | Loss: 0.209972 | Average: 0.432238 | Gradient norm: 2.93659 | Logits: [-8.2197, 9.6779] | Elapsed: 29.7s
+
+Batch 91/239: starting
+Epoch 1 | Batch 91/239 | Loss: 0.262046 | Average: 0.430368 | Gradient norm: 2.85067 | Logits: [-2.9844, 3.4419] | Elapsed: 30.0s
+
+Batch 92/239: starting
+Epoch 1 | Batch 92/239 | Loss: 0.259190 | Average: 0.428508 | Gradient norm: 4.02942 | Logits: [-5.1712, 5.6911] | Elapsed: 30.3s
+
+Batch 93/239: starting
+Epoch 1 | Batch 93/239 | Loss: 0.244597 | Average: 0.426530 | Gradient norm: 2.93582 | Logits: [-4.7262, 5.1012] | Elapsed: 30.6s
+
+Batch 94/239: starting
+Epoch 1 | Batch 94/239 | Loss: 0.174842 | Average: 0.423852 | Gradient norm: 2.46293 | Logits: [-6.2848, 7.1732] | Elapsed: 30.9s
+
+Batch 95/239: starting
+Epoch 1 | Batch 95/239 | Loss: 0.173469 | Average: 0.421217 | Gradient norm: 1.87276 | Logits: [-6.8880, 8.4732] | Elapsed: 31.2s
+
+Batch 96/239: starting
+Epoch 1 | Batch 96/239 | Loss: 0.249330 | Average: 0.419426 | Gradient norm: 4.56471 | Logits: [-7.4135, 9.3030] | Elapsed: 31.6s
+
+Batch 97/239: starting
+Epoch 1 | Batch 97/239 | Loss: 0.315522 | Average: 0.418355 | Gradient norm: 3.15869 | Logits: [-10.0568, 10.8153] | Elapsed: 31.9s
+
+Batch 98/239: starting
+Epoch 1 | Batch 98/239 | Loss: 0.153497 | Average: 0.415653 | Gradient norm: 1.71381 | Logits: [-5.4551, 5.8874] | Elapsed: 32.2s
+
+Batch 99/239: starting
+Epoch 1 | Batch 99/239 | Loss: 0.122678 | Average: 0.412693 | Gradient norm: 1.24017 | Logits: [-7.0632, 8.4751] | Elapsed: 32.5s
+
+Batch 100/239: starting
+Epoch 1 | Batch 100/239 | Loss: 0.163025 | Average: 0.410197 | Gradient norm: 2.4334 | Logits: [-4.2955, 5.2674] | Elapsed: 32.8s
+
+Batch 101/239: starting
+Epoch 1 | Batch 101/239 | Loss: 0.336311 | Average: 0.409465 | Gradient norm: 5.59961 | Logits: [-8.1229, 9.8026] | Elapsed: 33.1s
+
+Batch 102/239: starting
+Epoch 1 | Batch 102/239 | Loss: 0.306335 | Average: 0.408454 | Gradient norm: 3.69284 | Logits: [-6.9243, 7.6243] | Elapsed: 33.4s
+
+Batch 103/239: starting
+Epoch 1 | Batch 103/239 | Loss: 0.223068 | Average: 0.406654 | Gradient norm: 2.83074 | Logits: [-5.9374, 5.8963] | Elapsed: 33.7s
+
+Batch 104/239: starting
+Epoch 1 | Batch 104/239 | Loss: 0.241163 | Average: 0.405063 | Gradient norm: 3.57654 | Logits: [-6.4405, 7.5295] | Elapsed: 34.0s
+
+Batch 105/239: starting
+Epoch 1 | Batch 105/239 | Loss: 0.082794 | Average: 0.401994 | Gradient norm: 1.09865 | Logits: [-6.1755, 7.2358] | Elapsed: 34.3s
+
+Batch 106/239: starting
+Epoch 1 | Batch 106/239 | Loss: 0.144753 | Average: 0.399567 | Gradient norm: 2.1228 | Logits: [-4.1121, 4.9859] | Elapsed: 34.6s
+
+Batch 107/239: starting
+Epoch 1 | Batch 107/239 | Loss: 0.256385 | Average: 0.398229 | Gradient norm: 3.92526 | Logits: [-6.0791, 6.9782] | Elapsed: 34.9s
+
+Batch 108/239: starting
+Epoch 1 | Batch 108/239 | Loss: 0.089990 | Average: 0.395375 | Gradient norm: 1.72104 | Logits: [-3.7966, 4.4555] | Elapsed: 35.2s
+
+Batch 109/239: starting
+Epoch 1 | Batch 109/239 | Loss: 0.135524 | Average: 0.392991 | Gradient norm: 2.70313 | Logits: [-5.7301, 6.9054] | Elapsed: 35.5s
+
+Batch 110/239: starting
+Epoch 1 | Batch 110/239 | Loss: 0.168938 | Average: 0.390954 | Gradient norm: 2.25772 | Logits: [-4.9523, 5.7532] | Elapsed: 35.8s
+
+Batch 111/239: starting
+Epoch 1 | Batch 111/239 | Loss: 0.218034 | Average: 0.389396 | Gradient norm: 2.68069 | Logits: [-6.2556, 7.3763] | Elapsed: 36.1s
+
+Batch 112/239: starting
+Epoch 1 | Batch 112/239 | Loss: 0.138082 | Average: 0.387152 | Gradient norm: 1.39099 | Logits: [-5.3770, 6.5827] | Elapsed: 36.4s
+
+Batch 113/239: starting
+Epoch 1 | Batch 113/239 | Loss: 0.270331 | Average: 0.386118 | Gradient norm: 3.10715 | Logits: [-6.2612, 6.8460] | Elapsed: 36.7s
+
+Batch 114/239: starting
+Epoch 1 | Batch 114/239 | Loss: 0.244886 | Average: 0.384879 | Gradient norm: 3.28153 | Logits: [-10.3255, 11.6983] | Elapsed: 37.0s
+
+Batch 115/239: starting
+Epoch 1 | Batch 115/239 | Loss: 0.266586 | Average: 0.383851 | Gradient norm: 3.29858 | Logits: [-6.4429, 7.2031] | Elapsed: 37.3s
+
+Batch 116/239: starting
+Epoch 1 | Batch 116/239 | Loss: 0.061753 | Average: 0.381074 | Gradient norm: 0.829392 | Logits: [-5.2288, 6.2131] | Elapsed: 37.7s
+
+Batch 117/239: starting
+Epoch 1 | Batch 117/239 | Loss: 0.160908 | Average: 0.379192 | Gradient norm: 2.31969 | Logits: [-4.7830, 5.4439] | Elapsed: 38.0s
+
+Batch 118/239: starting
+Epoch 1 | Batch 118/239 | Loss: 0.121936 | Average: 0.377012 | Gradient norm: 1.4902 | Logits: [-6.6662, 7.9544] | Elapsed: 38.3s
+
+Batch 119/239: starting
+Epoch 1 | Batch 119/239 | Loss: 0.458784 | Average: 0.377699 | Gradient norm: 4.44725 | Logits: [-5.5247, 6.2858] | Elapsed: 38.6s
+
+Batch 120/239: starting
+Epoch 1 | Batch 120/239 | Loss: 0.148406 | Average: 0.375788 | Gradient norm: 3.51933 | Logits: [-4.5945, 5.6605] | Elapsed: 38.9s
+
+Batch 121/239: starting
+Epoch 1 | Batch 121/239 | Loss: 0.113418 | Average: 0.373620 | Gradient norm: 1.65345 | Logits: [-6.0330, 7.0184] | Elapsed: 39.2s
+
+Batch 122/239: starting
+Epoch 1 | Batch 122/239 | Loss: 0.076758 | Average: 0.371187 | Gradient norm: 1.39066 | Logits: [-5.1583, 6.3460] | Elapsed: 39.5s
+
+Batch 123/239: starting
+Epoch 1 | Batch 123/239 | Loss: 0.046946 | Average: 0.368551 | Gradient norm: 0.646844 | Logits: [-7.3215, 8.2531] | Elapsed: 39.8s
+
+Batch 124/239: starting
+Epoch 1 | Batch 124/239 | Loss: 0.082936 | Average: 0.366247 | Gradient norm: 1.18554 | Logits: [-6.9708, 7.4315] | Elapsed: 40.1s
+
+Batch 125/239: starting
+Epoch 1 | Batch 125/239 | Loss: 0.251989 | Average: 0.365333 | Gradient norm: 4.46284 | Logits: [-4.9648, 5.7891] | Elapsed: 40.4s
+
+Batch 126/239: starting
+Epoch 1 | Batch 126/239 | Loss: 0.094171 | Average: 0.363181 | Gradient norm: 2.87888 | Logits: [-5.7983, 6.8128] | Elapsed: 40.7s
+
+Batch 127/239: starting
+Epoch 1 | Batch 127/239 | Loss: 0.221779 | Average: 0.362068 | Gradient norm: 3.97646 | Logits: [-5.4502, 5.9972] | Elapsed: 41.0s
+
+Batch 128/239: starting
+Epoch 1 | Batch 128/239 | Loss: 0.065882 | Average: 0.359754 | Gradient norm: 0.8518 | Logits: [-8.2870, 9.1751] | Elapsed: 41.3s
+
+Batch 129/239: starting
+Epoch 1 | Batch 129/239 | Loss: 0.086059 | Average: 0.357632 | Gradient norm: 1.8348 | Logits: [-8.7907, 9.6098] | Elapsed: 41.6s
+
+Batch 130/239: starting
+Epoch 1 | Batch 130/239 | Loss: 0.071785 | Average: 0.355433 | Gradient norm: 1.61403 | Logits: [-4.3737, 5.5635] | Elapsed: 41.9s
+
+Batch 131/239: starting
+Epoch 1 | Batch 131/239 | Loss: 0.204877 | Average: 0.354284 | Gradient norm: 3.34068 | Logits: [-4.1333, 4.4637] | Elapsed: 42.2s
+
+Batch 132/239: starting
+Epoch 1 | Batch 132/239 | Loss: 0.342904 | Average: 0.354198 | Gradient norm: 4.2987 | Logits: [-8.6343, 10.2950] | Elapsed: 42.6s
+
+Batch 133/239: starting
+Epoch 1 | Batch 133/239 | Loss: 0.162413 | Average: 0.352756 | Gradient norm: 3.72804 | Logits: [-4.5629, 5.2049] | Elapsed: 42.9s
+
+Batch 134/239: starting
+Epoch 1 | Batch 134/239 | Loss: 0.175001 | Average: 0.351429 | Gradient norm: 2.94187 | Logits: [-6.8295, 7.7497] | Elapsed: 43.2s
+
+Batch 135/239: starting
+Epoch 1 | Batch 135/239 | Loss: 0.080835 | Average: 0.349425 | Gradient norm: 1.42767 | Logits: [-6.2289, 7.4455] | Elapsed: 43.5s
+
+Batch 136/239: starting
+Epoch 1 | Batch 136/239 | Loss: 0.138231 | Average: 0.347872 | Gradient norm: 2.64489 | Logits: [-4.8537, 5.1695] | Elapsed: 43.8s
+
+Batch 137/239: starting
+Epoch 1 | Batch 137/239 | Loss: 0.196919 | Average: 0.346770 | Gradient norm: 3.29967 | Logits: [-7.4083, 8.5597] | Elapsed: 44.1s
+
+Batch 138/239: starting
+Epoch 1 | Batch 138/239 | Loss: 0.170422 | Average: 0.345492 | Gradient norm: 2.87286 | Logits: [-5.7770, 6.4407] | Elapsed: 44.4s
+
+Batch 139/239: starting
+Epoch 1 | Batch 139/239 | Loss: 0.097310 | Average: 0.343707 | Gradient norm: 1.77449 | Logits: [-3.6221, 4.4681] | Elapsed: 44.7s
+
+Batch 140/239: starting
+Epoch 1 | Batch 140/239 | Loss: 0.143952 | Average: 0.342280 | Gradient norm: 2.62191 | Logits: [-5.7864, 6.6671] | Elapsed: 45.0s
+
+Batch 141/239: starting
+Epoch 1 | Batch 141/239 | Loss: 0.184096 | Average: 0.341158 | Gradient norm: 3.53442 | Logits: [-5.5850, 6.1468] | Elapsed: 45.3s
+
+Batch 142/239: starting
+Epoch 1 | Batch 142/239 | Loss: 0.079356 | Average: 0.339315 | Gradient norm: 1.10536 | Logits: [-5.3769, 6.3165] | Elapsed: 45.7s
+
+Batch 143/239: starting
+Epoch 1 | Batch 143/239 | Loss: 0.457991 | Average: 0.340144 | Gradient norm: 4.98709 | Logits: [-5.4978, 7.0612] | Elapsed: 46.0s
+
+Batch 144/239: starting
+Epoch 1 | Batch 144/239 | Loss: 0.107275 | Average: 0.338527 | Gradient norm: 3.15834 | Logits: [-4.5740, 5.0455] | Elapsed: 46.4s
+
+Batch 145/239: starting
+Epoch 1 | Batch 145/239 | Loss: 0.276037 | Average: 0.338096 | Gradient norm: 5.10067 | Logits: [-5.2148, 5.7435] | Elapsed: 46.7s
+
+Batch 146/239: starting
+Epoch 1 | Batch 146/239 | Loss: 0.238581 | Average: 0.337415 | Gradient norm: 4.29291 | Logits: [-5.7790, 6.6994] | Elapsed: 47.1s
+
+Batch 147/239: starting
+Epoch 1 | Batch 147/239 | Loss: 0.061524 | Average: 0.335538 | Gradient norm: 1.22968 | Logits: [-5.9059, 6.3263] | Elapsed: 47.4s
+
+Batch 148/239: starting
+Epoch 1 | Batch 148/239 | Loss: 0.175637 | Average: 0.334457 | Gradient norm: 2.73303 | Logits: [-4.9284, 5.3408] | Elapsed: 47.8s
+
+Batch 149/239: starting
+Epoch 1 | Batch 149/239 | Loss: 0.124113 | Average: 0.333046 | Gradient norm: 1.94142 | Logits: [-6.0056, 6.6018] | Elapsed: 48.2s
+
+Batch 150/239: starting
+Epoch 1 | Batch 150/239 | Loss: 0.202773 | Average: 0.332177 | Gradient norm: 4.37775 | Logits: [-5.6239, 6.2772] | Elapsed: 48.5s
+
+Batch 151/239: starting
+Epoch 1 | Batch 151/239 | Loss: 0.100934 | Average: 0.330646 | Gradient norm: 3.86494 | Logits: [-5.0934, 5.9280] | Elapsed: 48.8s
+
+Batch 152/239: starting
+Epoch 1 | Batch 152/239 | Loss: 0.108045 | Average: 0.329181 | Gradient norm: 2.03918 | Logits: [-5.8791, 5.7639] | Elapsed: 49.1s
+
+Batch 153/239: starting
+Epoch 1 | Batch 153/239 | Loss: 0.106061 | Average: 0.327723 | Gradient norm: 1.41554 | Logits: [-7.8967, 8.6394] | Elapsed: 49.4s
+
+Batch 154/239: starting
+Epoch 1 | Batch 154/239 | Loss: 0.166855 | Average: 0.326678 | Gradient norm: 2.40161 | Logits: [-5.1011, 5.8941] | Elapsed: 49.7s
+
+Batch 155/239: starting
+Epoch 1 | Batch 155/239 | Loss: 0.211796 | Average: 0.325937 | Gradient norm: 3.85303 | Logits: [-5.7603, 6.0835] | Elapsed: 50.1s
+
+Batch 156/239: starting
+Epoch 1 | Batch 156/239 | Loss: 0.154216 | Average: 0.324837 | Gradient norm: 3.57483 | Logits: [-6.6483, 6.9844] | Elapsed: 50.4s
+
+Batch 157/239: starting
+Epoch 1 | Batch 157/239 | Loss: 0.154164 | Average: 0.323749 | Gradient norm: 2.74559 | Logits: [-5.2360, 6.2180] | Elapsed: 50.7s
+
+Batch 158/239: starting
+Epoch 1 | Batch 158/239 | Loss: 0.145505 | Average: 0.322621 | Gradient norm: 2.62866 | Logits: [-5.5837, 6.6328] | Elapsed: 51.0s
+
+Batch 159/239: starting
+Epoch 1 | Batch 159/239 | Loss: 0.199365 | Average: 0.321846 | Gradient norm: 2.59791 | Logits: [-7.0212, 8.5158] | Elapsed: 51.3s
+
+Batch 160/239: starting
+Epoch 1 | Batch 160/239 | Loss: 0.236655 | Average: 0.321314 | Gradient norm: 3.10345 | Logits: [-7.1603, 8.6230] | Elapsed: 51.6s
+
+Batch 161/239: starting
+Epoch 1 | Batch 161/239 | Loss: 0.053796 | Average: 0.319652 | Gradient norm: 0.837316 | Logits: [-6.9717, 7.5293] | Elapsed: 51.9s
+
+Batch 162/239: starting
+Epoch 1 | Batch 162/239 | Loss: 0.143675 | Average: 0.318566 | Gradient norm: 2.86404 | Logits: [-5.7595, 6.2136] | Elapsed: 52.2s
+
+Batch 163/239: starting
+Epoch 1 | Batch 163/239 | Loss: 0.291134 | Average: 0.318398 | Gradient norm: 4.02238 | Logits: [-6.2855, 6.5637] | Elapsed: 52.6s
+
+Batch 164/239: starting
+Epoch 1 | Batch 164/239 | Loss: 0.315493 | Average: 0.318380 | Gradient norm: 3.9967 | Logits: [-6.9641, 7.9023] | Elapsed: 52.9s
+
+Batch 165/239: starting
+Epoch 1 | Batch 165/239 | Loss: 0.393902 | Average: 0.318838 | Gradient norm: 4.71079 | Logits: [-5.8861, 7.1080] | Elapsed: 53.2s
+
+Batch 166/239: starting
+Epoch 1 | Batch 166/239 | Loss: 0.099789 | Average: 0.317518 | Gradient norm: 1.93876 | Logits: [-5.4712, 5.8926] | Elapsed: 53.5s
+
+Batch 167/239: starting
+Epoch 1 | Batch 167/239 | Loss: 0.071956 | Average: 0.316048 | Gradient norm: 1.04848 | Logits: [-5.4480, 5.6869] | Elapsed: 53.8s
+
+Batch 168/239: starting
+Epoch 1 | Batch 168/239 | Loss: 0.137878 | Average: 0.314987 | Gradient norm: 2.18028 | Logits: [-6.0864, 6.9119] | Elapsed: 54.1s
+
+Batch 169/239: starting
+Epoch 1 | Batch 169/239 | Loss: 0.102006 | Average: 0.313727 | Gradient norm: 1.74486 | Logits: [-5.6849, 6.2790] | Elapsed: 54.4s
+
+Batch 170/239: starting
+Epoch 1 | Batch 170/239 | Loss: 0.121909 | Average: 0.312598 | Gradient norm: 1.81408 | Logits: [-7.5859, 8.6539] | Elapsed: 54.7s
+
+Batch 171/239: starting
+Epoch 1 | Batch 171/239 | Loss: 0.194178 | Average: 0.311906 | Gradient norm: 3.53379 | Logits: [-7.9537, 8.8370] | Elapsed: 55.1s
+
+Batch 172/239: starting
+Epoch 1 | Batch 172/239 | Loss: 0.075885 | Average: 0.310534 | Gradient norm: 0.98326 | Logits: [-6.1826, 7.0850] | Elapsed: 55.4s
+
+Batch 173/239: starting
+Epoch 1 | Batch 173/239 | Loss: 0.077360 | Average: 0.309186 | Gradient norm: 1.45781 | Logits: [-6.0471, 7.1660] | Elapsed: 55.8s
+
+Batch 174/239: starting
+Epoch 1 | Batch 174/239 | Loss: 0.107162 | Average: 0.308025 | Gradient norm: 2.13101 | Logits: [-6.2316, 7.6805] | Elapsed: 56.2s
+
+Batch 175/239: starting
+Epoch 1 | Batch 175/239 | Loss: 0.088049 | Average: 0.306768 | Gradient norm: 1.69747 | Logits: [-6.5065, 7.0745] | Elapsed: 56.5s
+
+Batch 176/239: starting
+Epoch 1 | Batch 176/239 | Loss: 0.051872 | Average: 0.305320 | Gradient norm: 1.12641 | Logits: [-4.1820, 4.4723] | Elapsed: 56.8s
+
+Batch 177/239: starting
+Epoch 1 | Batch 177/239 | Loss: 0.104577 | Average: 0.304185 | Gradient norm: 1.57404 | Logits: [-7.3533, 7.6838] | Elapsed: 57.2s
+
+Batch 178/239: starting
+Epoch 1 | Batch 178/239 | Loss: 0.164604 | Average: 0.303401 | Gradient norm: 3.08524 | Logits: [-5.4835, 5.5171] | Elapsed: 57.5s
+
+Batch 179/239: starting
+Epoch 1 | Batch 179/239 | Loss: 0.123043 | Average: 0.302394 | Gradient norm: 1.64487 | Logits: [-8.2286, 9.6954] | Elapsed: 57.8s
+
+Batch 180/239: starting
+Epoch 1 | Batch 180/239 | Loss: 0.084742 | Average: 0.301184 | Gradient norm: 2.0873 | Logits: [-6.6674, 7.2726] | Elapsed: 58.1s
+
+Batch 181/239: starting
+Epoch 1 | Batch 181/239 | Loss: 0.073810 | Average: 0.299928 | Gradient norm: 1.83236 | Logits: [-6.0870, 6.8123] | Elapsed: 58.5s
+
+Batch 182/239: starting
+Epoch 1 | Batch 182/239 | Loss: 0.138639 | Average: 0.299042 | Gradient norm: 2.08161 | Logits: [-6.5536, 7.6585] | Elapsed: 58.8s
+
+Batch 183/239: starting
+Epoch 1 | Batch 183/239 | Loss: 0.168293 | Average: 0.298328 | Gradient norm: 2.5451 | Logits: [-6.5111, 7.2729] | Elapsed: 59.1s
+
+Batch 184/239: starting
+Epoch 1 | Batch 184/239 | Loss: 0.195646 | Average: 0.297770 | Gradient norm: 3.10599 | Logits: [-5.6264, 6.4441] | Elapsed: 59.4s
+
+Batch 185/239: starting
+Epoch 1 | Batch 185/239 | Loss: 0.211354 | Average: 0.297302 | Gradient norm: 3.6797 | Logits: [-7.8114, 9.0590] | Elapsed: 59.7s
+
+Batch 186/239: starting
+Epoch 1 | Batch 186/239 | Loss: 0.088115 | Average: 0.296178 | Gradient norm: 1.40962 | Logits: [-5.9995, 7.2945] | Elapsed: 60.1s
+
+Batch 187/239: starting
+Epoch 1 | Batch 187/239 | Loss: 0.118753 | Average: 0.295229 | Gradient norm: 2.08748 | Logits: [-5.9405, 7.3218] | Elapsed: 60.4s
+
+Batch 188/239: starting
+Epoch 1 | Batch 188/239 | Loss: 0.112792 | Average: 0.294259 | Gradient norm: 1.75615 | Logits: [-9.7571, 10.6267] | Elapsed: 60.8s
+
+Batch 189/239: starting
+Epoch 1 | Batch 189/239 | Loss: 0.152989 | Average: 0.293511 | Gradient norm: 3.29241 | Logits: [-6.7545, 7.7674] | Elapsed: 61.2s
+
+Batch 190/239: starting
+Epoch 1 | Batch 190/239 | Loss: 0.061831 | Average: 0.292292 | Gradient norm: 1.38911 | Logits: [-6.1450, 6.6409] | Elapsed: 61.5s
+
+Batch 191/239: starting
+Epoch 1 | Batch 191/239 | Loss: 0.046836 | Average: 0.291007 | Gradient norm: 0.86731 | Logits: [-6.5151, 6.9431] | Elapsed: 61.8s
+
+Batch 192/239: starting
+Epoch 1 | Batch 192/239 | Loss: 0.180135 | Average: 0.290429 | Gradient norm: 2.88503 | Logits: [-6.7936, 7.8056] | Elapsed: 62.1s
+
+Batch 193/239: starting
+Epoch 1 | Batch 193/239 | Loss: 0.374544 | Average: 0.290865 | Gradient norm: 8.14784 | Logits: [-6.8358, 7.3788] | Elapsed: 62.5s
+
+Batch 194/239: starting
+Epoch 1 | Batch 194/239 | Loss: 0.109761 | Average: 0.289931 | Gradient norm: 3.58205 | Logits: [-5.5919, 6.5944] | Elapsed: 62.8s
+
+Batch 195/239: starting
+Traceback (most recent call last):
+  File "/mnt/vstor/courses/csds465/kxd457/Final_project/train_debug.py", line 495, in <module>
+    main()
+  File "/mnt/vstor/courses/csds465/kxd457/Final_project/train_debug.py", line 427, in main
+    check_optimizer(
+  File "/mnt/vstor/courses/csds465/kxd457/Final_project/train_debug.py", line 98, in check_optimizer
+    check_tensor(
+  File "/mnt/vstor/courses/csds465/kxd457/Final_project/train_debug.py", line 46, in check_tensor
+    raise RuntimeError(
+RuntimeError: FIRST NON-FINITE DETECTED: AdamW state conv1.weight.exp_avg_sq | batch 195 | shape=(64, 3, 7, 7) | NaN=0 | Inf=9408

@@ -1,0 +1,1401 @@
+=====================================================================================
+TRANSFORMATION-ORDER EXPERIMENTS
+=====================================================================================
+Resume mode: False
+WebP version: 1.6.0
+=================================================================
+FROZEN EXPERIMENT CONFIGURATION
+=================================================================
+GPU: NVIDIA GeForce RTX 2080 Ti
+Best epoch: 5
+Threshold: 0.8183331490
+Baseline ROC-AUC: 0.9964800601956358
+Baseline accuracy: 0.976161369193154
+Checkpoint identity: VERIFIED
+Manifest identity: VERIFIED
+Model frozen: YES
+/mnt/vstor/courses/csds465/kxd457/Final_project/Run_Order.py:150: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  predictions = pd.read_csv(
+/mnt/vstor/courses/csds465/kxd457/Final_project/Run_Order.py:150: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  predictions = pd.read_csv(
+/mnt/vstor/courses/csds465/kxd457/Final_project/Run_Order.py:150: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  predictions = pd.read_csv(
+/mnt/vstor/courses/csds465/kxd457/Final_project/Run_Order.py:150: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  predictions = pd.read_csv(
+/mnt/vstor/courses/csds465/kxd457/Final_project/Run_Order.py:150: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  predictions = pd.read_csv(
+/mnt/vstor/courses/csds465/kxd457/Final_project/Run_Order.py:150: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  predictions = pd.read_csv(
+/mnt/vstor/courses/csds465/kxd457/Final_project/Run_Order.py:150: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  predictions = pd.read_csv(
+/mnt/vstor/courses/csds465/kxd457/Final_project/Run_Order.py:150: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  predictions = pd.read_csv(
+/mnt/vstor/courses/csds465/kxd457/Final_project/Run_Order.py:150: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  predictions = pd.read_csv(
+/mnt/vstor/courses/csds465/kxd457/Final_project/Run_Order.py:150: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  predictions = pd.read_csv(
+/mnt/vstor/courses/csds465/kxd457/Final_project/Run_Order.py:150: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  predictions = pd.read_csv(
+/mnt/vstor/courses/csds465/kxd457/Final_project/Run_Order.py:150: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  predictions = pd.read_csv(
+/mnt/vstor/courses/csds465/kxd457/Final_project/Run_Order.py:150: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  predictions = pd.read_csv(
+/mnt/vstor/courses/csds465/kxd457/Final_project/Run_Order.py:150: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  predictions = pd.read_csv(
+/mnt/vstor/courses/csds465/kxd457/Final_project/Run_Order.py:150: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  predictions = pd.read_csv(
+/mnt/vstor/courses/csds465/kxd457/Final_project/Run_Order.py:150: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  predictions = pd.read_csv(
+/mnt/vstor/courses/csds465/kxd457/Final_project/Run_Order.py:150: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  predictions = pd.read_csv(
+/mnt/vstor/courses/csds465/kxd457/Final_project/Run_Order.py:150: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  predictions = pd.read_csv(
+/mnt/vstor/courses/csds465/kxd457/Final_project/Run_Order.py:150: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  predictions = pd.read_csv(
+/mnt/vstor/courses/csds465/kxd457/Final_project/Run_Order.py:150: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  predictions = pd.read_csv(
+/mnt/vstor/courses/csds465/kxd457/Final_project/Run_Order.py:150: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  predictions = pd.read_csv(
+
+All 21 forward conditions verified.
+
+=====================================================================================
+Experiment 1/21
+Order ID: T1
+Severity: light
+Forward: resize -> jpeg
+Reverse: jpeg -> resize
+=====================================================================================
+
+=================================================================
+CONDITION: t1_jpeg_resize_light
+=================================================================
+Parameters: {'experiment': 'transformation_order', 'order_id': 'T1', 'combination_id': 'C1', 'severity': 'light', 'forward_condition': 'c1_resize_jpeg_light', 'forward_sequence': 'resize -> jpeg', 'operation_sequence': 'jpeg -> resize', 'forward_operations': [('resize', {'scale': 0.75, 'interpolation': 'bilinear'}), ('jpeg', {'quality': 90})], 'operations': [('jpeg', {'quality': 90}), ('resize', {'scale': 0.75, 'interpolation': 'bilinear'})], 'number_of_operations': 2, 'experimental_scope': 'original_plan', 'quality_metrics_reason': 'Spatially aligned', 'reference_format': 'JPEG', 'reference_quality': 96, 'intermediate_image_size': 256, 'output_image_size': 256, 'webp_library_version': '1.6.0'}
+Test manifest identity verified.
+Batch 10/52 | Elapsed: 6.1s
+Batch 20/52 | Elapsed: 11.9s
+Batch 30/52 | Elapsed: 17.6s
+Batch 40/52 | Elapsed: 23.5s
+Batch 50/52 | Elapsed: 29.2s
+Batch 52/52 | Elapsed: 30.3s
+
+CONDITION RESULTS
+accuracy                    : 0.943154
+precision                   : 0.956885
+recall                      : 0.917333
+f1                          : 0.936692
+roc_auc                     : 0.988533
+specificity                 : 0.965011
+fpr                         : 0.034989
+fnr                         : 0.082667
+roc_auc_drop                : 0.007947
+accuracy_drop               : 0.033007
+f1_drop                     : 0.037600
+
+Image quality:
+Mean finite PSNR: 30.71685484257967
+Mean SSIM: 0.9099288730569542
+
+Prediction flip analysis:
+correct_to_correct          : 1529
+correct_to_incorrect        : 68
+incorrect_to_correct        : 14
+incorrect_to_incorrect      : 25
+
+Saved files:
+/mnt/vstor/courses/csds465/kxd457/Final_project/results/robustness/predictions/t1_jpeg_resize_light.csv
+/mnt/vstor/courses/csds465/kxd457/Final_project/results/robustness/metrics/t1_jpeg_resize_light.json
+
+Condition completed in 30.38s
+Traceback (most recent call last):
+  File "/mnt/vstor/courses/csds465/kxd457/Final_project/Run_Order.py", line 1304, in <module>
+    main()
+  File "/mnt/vstor/courses/csds465/kxd457/Final_project/Run_Order.py", line 875, in main
+    validate_metrics(
+  File "/mnt/vstor/courses/csds465/kxd457/Final_project/Run_Order.py", line 107, in validate_metrics
+    assert metrics["parameters"]["operations"] == (
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
+=====================================================================================
+TRANSFORMATION-ORDER EXPERIMENTS
+=====================================================================================
+Resume mode: True
+WebP version: 1.6.0
+=================================================================
+FROZEN EXPERIMENT CONFIGURATION
+=================================================================
+GPU: NVIDIA GeForce RTX 2080 Ti
+Best epoch: 5
+Threshold: 0.8183331490
+Baseline ROC-AUC: 0.9964800601956358
+Baseline accuracy: 0.976161369193154
+Checkpoint identity: VERIFIED
+Manifest identity: VERIFIED
+Model frozen: YES
+
+All 21 forward conditions verified.
+
+=====================================================================================
+Experiment 1/21
+Order ID: T1
+Severity: light
+Forward: resize -> jpeg
+Reverse: jpeg -> resize
+=====================================================================================
+Previously completed condition verified: t1_jpeg_resize_light
+
+FORWARD VS REVERSE
+Forward ROC-AUC: 0.988649
+Reverse ROC-AUC: 0.988533
+ROC-AUC difference: -0.000116
+Order prediction flips: 114
+Completed conditions: 1/21
+
+=====================================================================================
+Experiment 2/21
+Order ID: T1
+Severity: moderate
+Forward: resize -> jpeg
+Reverse: jpeg -> resize
+=====================================================================================
+
+=================================================================
+CONDITION: t1_jpeg_resize_moderate
+=================================================================
+Parameters: {'experiment': 'transformation_order', 'order_id': 'T1', 'combination_id': 'C1', 'severity': 'moderate', 'forward_condition': 'c1_resize_jpeg_moderate', 'forward_sequence': 'resize -> jpeg', 'operation_sequence': 'jpeg -> resize', 'forward_operations': [('resize', {'scale': 0.5, 'interpolation': 'bilinear'}), ('jpeg', {'quality': 70})], 'operations': [('jpeg', {'quality': 70}), ('resize', {'scale': 0.5, 'interpolation': 'bilinear'})], 'number_of_operations': 2, 'experimental_scope': 'original_plan', 'quality_metrics_reason': 'Spatially aligned', 'reference_format': 'JPEG', 'reference_quality': 96, 'intermediate_image_size': 256, 'output_image_size': 256, 'webp_library_version': '1.6.0'}
+Test manifest identity verified.
+Batch 10/52 | Elapsed: 6.1s
+Batch 20/52 | Elapsed: 11.7s
+Batch 30/52 | Elapsed: 17.4s
+Batch 40/52 | Elapsed: 23.1s
+Batch 50/52 | Elapsed: 28.8s
+Batch 52/52 | Elapsed: 29.7s
+
+CONDITION RESULTS
+accuracy                    : 0.745721
+precision                   : 0.982659
+recall                      : 0.453333
+f1                          : 0.620438
+roc_auc                     : 0.972283
+specificity                 : 0.993228
+fpr                         : 0.006772
+fnr                         : 0.546667
+roc_auc_drop                : 0.024197
+accuracy_drop               : 0.230440
+f1_drop                     : 0.353853
+
+Image quality:
+Mean finite PSNR: 27.196832720254356
+Mean SSIM: 0.8147041276939077
+
+Prediction flip analysis:
+correct_to_correct          : 1196
+correct_to_incorrect        : 401
+incorrect_to_correct        : 24
+incorrect_to_incorrect      : 15
+
+Saved files:
+/mnt/vstor/courses/csds465/kxd457/Final_project/results/robustness/predictions/t1_jpeg_resize_moderate.csv
+/mnt/vstor/courses/csds465/kxd457/Final_project/results/robustness/metrics/t1_jpeg_resize_moderate.json
+
+Condition completed in 29.71s
+
+FORWARD VS REVERSE
+Forward ROC-AUC: 0.943136
+Reverse ROC-AUC: 0.972283
+ROC-AUC difference: +0.029147
+Order prediction flips: 255
+Completed conditions: 2/21
+
+=====================================================================================
+Experiment 3/21
+Order ID: T1
+Severity: severe
+Forward: resize -> jpeg
+Reverse: jpeg -> resize
+=====================================================================================
+
+=================================================================
+CONDITION: t1_jpeg_resize_severe
+=================================================================
+Parameters: {'experiment': 'transformation_order', 'order_id': 'T1', 'combination_id': 'C1', 'severity': 'severe', 'forward_condition': 'c1_resize_jpeg_severe', 'forward_sequence': 'resize -> jpeg', 'operation_sequence': 'jpeg -> resize', 'forward_operations': [('resize', {'scale': 0.25, 'interpolation': 'bilinear'}), ('jpeg', {'quality': 30})], 'operations': [('jpeg', {'quality': 30}), ('resize', {'scale': 0.25, 'interpolation': 'bilinear'})], 'number_of_operations': 2, 'experimental_scope': 'original_plan', 'quality_metrics_reason': 'Spatially aligned', 'reference_format': 'JPEG', 'reference_quality': 96, 'intermediate_image_size': 256, 'output_image_size': 256, 'webp_library_version': '1.6.0'}
+Test manifest identity verified.
+Batch 10/52 | Elapsed: 5.8s
+Batch 20/52 | Elapsed: 11.4s
+Batch 30/52 | Elapsed: 17.0s
+Batch 40/52 | Elapsed: 22.5s
+Batch 50/52 | Elapsed: 28.1s
+Batch 52/52 | Elapsed: 29.1s
+
+CONDITION RESULTS
+accuracy                    : 0.555012
+precision                   : 1.000000
+recall                      : 0.029333
+f1                          : 0.056995
+roc_auc                     : 0.888515
+specificity                 : 1.000000
+fpr                         : 0.000000
+fnr                         : 0.970667
+roc_auc_drop                : 0.107965
+accuracy_drop               : 0.421149
+f1_drop                     : 0.917297
+
+Image quality:
+Mean finite PSNR: 23.49960253452103
+Mean SSIM: 0.6447389859985702
+
+Prediction flip analysis:
+correct_to_correct          : 880
+correct_to_incorrect        : 717
+incorrect_to_correct        : 28
+incorrect_to_incorrect      : 11
+
+Saved files:
+/mnt/vstor/courses/csds465/kxd457/Final_project/results/robustness/predictions/t1_jpeg_resize_severe.csv
+/mnt/vstor/courses/csds465/kxd457/Final_project/results/robustness/metrics/t1_jpeg_resize_severe.json
+
+Condition completed in 29.13s
+
+FORWARD VS REVERSE
+Forward ROC-AUC: 0.791701
+Reverse ROC-AUC: 0.888515
+ROC-AUC difference: +0.096814
+Order prediction flips: 21
+Completed conditions: 3/21
+
+=====================================================================================
+Experiment 4/21
+Order ID: T2
+Severity: light
+Forward: crop -> jpeg
+Reverse: jpeg -> crop
+=====================================================================================
+
+=================================================================
+CONDITION: t2_jpeg_crop_light
+=================================================================
+Parameters: {'experiment': 'transformation_order', 'order_id': 'T2', 'combination_id': 'C2', 'severity': 'light', 'forward_condition': 'c2_crop_jpeg_light', 'forward_sequence': 'crop -> jpeg', 'operation_sequence': 'jpeg -> crop', 'forward_operations': [('crop', {'retained_area': 0.9}), ('jpeg', {'quality': 90})], 'operations': [('jpeg', {'quality': 90}), ('crop', {'retained_area': 0.9})], 'number_of_operations': 2, 'experimental_scope': 'original_plan', 'quality_metrics_reason': 'Disabled due to spatial misalignment', 'reference_format': 'JPEG', 'reference_quality': 96, 'intermediate_image_size': 256, 'output_image_size': 256, 'webp_library_version': '1.6.0'}
+Test manifest identity verified.
+Batch 10/52 | Elapsed: 1.5s
+Batch 20/52 | Elapsed: 2.8s
+Batch 30/52 | Elapsed: 4.1s
+Batch 40/52 | Elapsed: 5.4s
+Batch 50/52 | Elapsed: 6.7s
+Batch 52/52 | Elapsed: 6.9s
+
+CONDITION RESULTS
+accuracy                    : 0.953545
+precision                   : 0.960383
+recall                      : 0.937333
+f1                          : 0.948718
+roc_auc                     : 0.991424
+specificity                 : 0.967269
+fpr                         : 0.032731
+fnr                         : 0.062667
+roc_auc_drop                : 0.005056
+accuracy_drop               : 0.022616
+f1_drop                     : 0.025573
+
+Image quality:
+Mean finite PSNR: None
+Mean SSIM: None
+
+Prediction flip analysis:
+correct_to_correct          : 1551
+correct_to_incorrect        : 46
+incorrect_to_correct        : 9
+incorrect_to_incorrect      : 30
+
+Saved files:
+/mnt/vstor/courses/csds465/kxd457/Final_project/results/robustness/predictions/t2_jpeg_crop_light.csv
+/mnt/vstor/courses/csds465/kxd457/Final_project/results/robustness/metrics/t2_jpeg_crop_light.json
+
+Condition completed in 6.99s
+
+FORWARD VS REVERSE
+Forward ROC-AUC: 0.992272
+Reverse ROC-AUC: 0.991424
+ROC-AUC difference: -0.000849
+Order prediction flips: 29
+Completed conditions: 4/21
+
+=====================================================================================
+Experiment 5/21
+Order ID: T2
+Severity: moderate
+Forward: crop -> jpeg
+Reverse: jpeg -> crop
+=====================================================================================
+
+=================================================================
+CONDITION: t2_jpeg_crop_moderate
+=================================================================
+Parameters: {'experiment': 'transformation_order', 'order_id': 'T2', 'combination_id': 'C2', 'severity': 'moderate', 'forward_condition': 'c2_crop_jpeg_moderate', 'forward_sequence': 'crop -> jpeg', 'operation_sequence': 'jpeg -> crop', 'forward_operations': [('crop', {'retained_area': 0.75}), ('jpeg', {'quality': 70})], 'operations': [('jpeg', {'quality': 70}), ('crop', {'retained_area': 0.75})], 'number_of_operations': 2, 'experimental_scope': 'original_plan', 'quality_metrics_reason': 'Disabled due to spatial misalignment', 'reference_format': 'JPEG', 'reference_quality': 96, 'intermediate_image_size': 256, 'output_image_size': 256, 'webp_library_version': '1.6.0'}
+Test manifest identity verified.
+Batch 10/52 | Elapsed: 1.4s
+Batch 20/52 | Elapsed: 2.7s
+Batch 30/52 | Elapsed: 4.0s
+Batch 40/52 | Elapsed: 5.3s
+Batch 50/52 | Elapsed: 6.6s
+Batch 52/52 | Elapsed: 6.7s
+
+CONDITION RESULTS
+accuracy                    : 0.663814
+precision                   : 0.995050
+recall                      : 0.268000
+f1                          : 0.422269
+roc_auc                     : 0.959383
+specificity                 : 0.998871
+fpr                         : 0.001129
+fnr                         : 0.732000
+roc_auc_drop                : 0.037097
+accuracy_drop               : 0.312347
+f1_drop                     : 0.552022
+
+Image quality:
+Mean finite PSNR: None
+Mean SSIM: None
+
+Prediction flip analysis:
+correct_to_correct          : 1059
+correct_to_incorrect        : 538
+incorrect_to_correct        : 27
+incorrect_to_incorrect      : 12
+
+Saved files:
+/mnt/vstor/courses/csds465/kxd457/Final_project/results/robustness/predictions/t2_jpeg_crop_moderate.csv
+/mnt/vstor/courses/csds465/kxd457/Final_project/results/robustness/metrics/t2_jpeg_crop_moderate.json
+
+Condition completed in 6.79s
+
+FORWARD VS REVERSE
+Forward ROC-AUC: 0.967684
+Reverse ROC-AUC: 0.959383
+ROC-AUC difference: -0.008301
+Order prediction flips: 93
+Completed conditions: 5/21
+
+=====================================================================================
+Experiment 6/21
+Order ID: T2
+Severity: severe
+Forward: crop -> jpeg
+Reverse: jpeg -> crop
+=====================================================================================
+
+=================================================================
+CONDITION: t2_jpeg_crop_severe
+=================================================================
+Parameters: {'experiment': 'transformation_order', 'order_id': 'T2', 'combination_id': 'C2', 'severity': 'severe', 'forward_condition': 'c2_crop_jpeg_severe', 'forward_sequence': 'crop -> jpeg', 'operation_sequence': 'jpeg -> crop', 'forward_operations': [('crop', {'retained_area': 0.6}), ('jpeg', {'quality': 30})], 'operations': [('jpeg', {'quality': 30}), ('crop', {'retained_area': 0.6})], 'number_of_operations': 2, 'experimental_scope': 'original_plan', 'quality_metrics_reason': 'Disabled due to spatial misalignment', 'reference_format': 'JPEG', 'reference_quality': 96, 'intermediate_image_size': 256, 'output_image_size': 256, 'webp_library_version': '1.6.0'}
+Test manifest identity verified.
+Batch 10/52 | Elapsed: 1.4s
+Batch 20/52 | Elapsed: 2.8s
+Batch 30/52 | Elapsed: 4.0s
+Batch 40/52 | Elapsed: 5.3s
+Batch 50/52 | Elapsed: 6.5s
+Batch 52/52 | Elapsed: 6.5s
+
+CONDITION RESULTS
+accuracy                    : 0.548900
+precision                   : 1.000000
+recall                      : 0.016000
+f1                          : 0.031496
+roc_auc                     : 0.851421
+specificity                 : 1.000000
+fpr                         : 0.000000
+fnr                         : 0.984000
+roc_auc_drop                : 0.145059
+accuracy_drop               : 0.427262
+f1_drop                     : 0.942795
+
+Image quality:
+Mean finite PSNR: None
+Mean SSIM: None
+
+Prediction flip analysis:
+correct_to_correct          : 870
+correct_to_incorrect        : 727
+incorrect_to_correct        : 28
+incorrect_to_incorrect      : 11
+
+Saved files:
+/mnt/vstor/courses/csds465/kxd457/Final_project/results/robustness/predictions/t2_jpeg_crop_severe.csv
+/mnt/vstor/courses/csds465/kxd457/Final_project/results/robustness/metrics/t2_jpeg_crop_severe.json
+
+Condition completed in 6.56s
+
+FORWARD VS REVERSE
+Forward ROC-AUC: 0.877928
+Reverse ROC-AUC: 0.851421
+ROC-AUC difference: -0.026507
+Order prediction flips: 9
+Completed conditions: 6/21
+
+=====================================================================================
+Experiment 7/21
+Order ID: T3
+Severity: light
+Forward: blur -> jpeg
+Reverse: jpeg -> blur
+=====================================================================================
+
+=================================================================
+CONDITION: t3_jpeg_blur_light
+=================================================================
+Parameters: {'experiment': 'transformation_order', 'order_id': 'T3', 'combination_id': 'C3', 'severity': 'light', 'forward_condition': 'c3_blur_jpeg_light', 'forward_sequence': 'blur -> jpeg', 'operation_sequence': 'jpeg -> blur', 'forward_operations': [('blur', {'sigma': 0.5}), ('jpeg', {'quality': 90})], 'operations': [('jpeg', {'quality': 90}), ('blur', {'sigma': 0.5})], 'number_of_operations': 2, 'experimental_scope': 'original_plan', 'quality_metrics_reason': 'Spatially aligned', 'reference_format': 'JPEG', 'reference_quality': 96, 'intermediate_image_size': 256, 'output_image_size': 256, 'webp_library_version': '1.6.0'}
+Test manifest identity verified.
+Batch 10/52 | Elapsed: 6.2s
+Batch 20/52 | Elapsed: 12.1s
+Batch 30/52 | Elapsed: 18.1s
+Batch 40/52 | Elapsed: 24.0s
+Batch 50/52 | Elapsed: 29.8s
+Batch 52/52 | Elapsed: 30.6s
+
+CONDITION RESULTS
+accuracy                    : 0.956601
+precision                   : 0.932484
+recall                      : 0.976000
+f1                          : 0.953746
+roc_auc                     : 0.991539
+specificity                 : 0.940181
+fpr                         : 0.059819
+fnr                         : 0.024000
+roc_auc_drop                : 0.004941
+accuracy_drop               : 0.019560
+f1_drop                     : 0.020545
+
+Image quality:
+Mean finite PSNR: 34.78405840303699
+Mean SSIM: 0.9567350104145984
+
+Prediction flip analysis:
+correct_to_correct          : 1557
+correct_to_incorrect        : 40
+incorrect_to_correct        : 8
+incorrect_to_incorrect      : 31
+
+Saved files:
+/mnt/vstor/courses/csds465/kxd457/Final_project/results/robustness/predictions/t3_jpeg_blur_light.csv
+/mnt/vstor/courses/csds465/kxd457/Final_project/results/robustness/metrics/t3_jpeg_blur_light.json
+
+Condition completed in 30.67s
+
+FORWARD VS REVERSE
+Forward ROC-AUC: 0.992310
+Reverse ROC-AUC: 0.991539
+ROC-AUC difference: -0.000771
+Order prediction flips: 62
+Completed conditions: 7/21
+
+=====================================================================================
+Experiment 8/21
+Order ID: T3
+Severity: moderate
+Forward: blur -> jpeg
+Reverse: jpeg -> blur
+=====================================================================================
+
+=================================================================
+CONDITION: t3_jpeg_blur_moderate
+=================================================================
+Parameters: {'experiment': 'transformation_order', 'order_id': 'T3', 'combination_id': 'C3', 'severity': 'moderate', 'forward_condition': 'c3_blur_jpeg_moderate', 'forward_sequence': 'blur -> jpeg', 'operation_sequence': 'jpeg -> blur', 'forward_operations': [('blur', {'sigma': 1.0}), ('jpeg', {'quality': 70})], 'operations': [('jpeg', {'quality': 70}), ('blur', {'sigma': 1.0})], 'number_of_operations': 2, 'experimental_scope': 'original_plan', 'quality_metrics_reason': 'Spatially aligned', 'reference_format': 'JPEG', 'reference_quality': 96, 'intermediate_image_size': 256, 'output_image_size': 256, 'webp_library_version': '1.6.0'}
+Test manifest identity verified.
+Batch 10/52 | Elapsed: 6.0s
+Batch 20/52 | Elapsed: 11.9s
+Batch 30/52 | Elapsed: 17.8s
+Batch 40/52 | Elapsed: 23.7s
+Batch 50/52 | Elapsed: 29.6s
+Batch 52/52 | Elapsed: 30.6s
+
+CONDITION RESULTS
+accuracy                    : 0.866137
+precision                   : 0.969912
+recall                      : 0.730667
+f1                          : 0.833460
+roc_auc                     : 0.979708
+specificity                 : 0.980813
+fpr                         : 0.019187
+fnr                         : 0.269333
+roc_auc_drop                : 0.016772
+accuracy_drop               : 0.110024
+f1_drop                     : 0.140831
+
+Image quality:
+Mean finite PSNR: 27.724640864419353
+Mean SSIM: 0.8353916150541185
+
+Prediction flip analysis:
+correct_to_correct          : 1399
+correct_to_incorrect        : 198
+incorrect_to_correct        : 18
+incorrect_to_incorrect      : 21
+
+Saved files:
+/mnt/vstor/courses/csds465/kxd457/Final_project/results/robustness/predictions/t3_jpeg_blur_moderate.csv
+/mnt/vstor/courses/csds465/kxd457/Final_project/results/robustness/metrics/t3_jpeg_blur_moderate.json
+
+Condition completed in 30.69s
+
+FORWARD VS REVERSE
+Forward ROC-AUC: 0.951809
+Reverse ROC-AUC: 0.979708
+ROC-AUC difference: +0.027899
+Order prediction flips: 422
+Completed conditions: 8/21
+
+=====================================================================================
+Experiment 9/21
+Order ID: T3
+Severity: severe
+Forward: blur -> jpeg
+Reverse: jpeg -> blur
+=====================================================================================
+
+=================================================================
+CONDITION: t3_jpeg_blur_severe
+=================================================================
+Parameters: {'experiment': 'transformation_order', 'order_id': 'T3', 'combination_id': 'C3', 'severity': 'severe', 'forward_condition': 'c3_blur_jpeg_severe', 'forward_sequence': 'blur -> jpeg', 'operation_sequence': 'jpeg -> blur', 'forward_operations': [('blur', {'sigma': 2.0}), ('jpeg', {'quality': 30})], 'operations': [('jpeg', {'quality': 30}), ('blur', {'sigma': 2.0})], 'number_of_operations': 2, 'experimental_scope': 'original_plan', 'quality_metrics_reason': 'Spatially aligned', 'reference_format': 'JPEG', 'reference_quality': 96, 'intermediate_image_size': 256, 'output_image_size': 256, 'webp_library_version': '1.6.0'}
+Test manifest identity verified.
+Batch 10/52 | Elapsed: 6.8s
+Batch 20/52 | Elapsed: 13.2s
+Batch 30/52 | Elapsed: 19.7s
+Batch 40/52 | Elapsed: 26.1s
+Batch 50/52 | Elapsed: 32.6s
+Batch 52/52 | Elapsed: 33.6s
+
+CONDITION RESULTS
+accuracy                    : 0.619804
+precision                   : 1.000000
+recall                      : 0.170667
+f1                          : 0.291572
+roc_auc                     : 0.932700
+specificity                 : 1.000000
+fpr                         : 0.000000
+fnr                         : 0.829333
+roc_auc_drop                : 0.063780
+accuracy_drop               : 0.356357
+f1_drop                     : 0.682720
+
+Image quality:
+Mean finite PSNR: 23.836085534383066
+Mean SSIM: 0.6682155179280219
+
+Prediction flip analysis:
+correct_to_correct          : 986
+correct_to_incorrect        : 611
+incorrect_to_correct        : 28
+incorrect_to_incorrect      : 11
+
+Saved files:
+/mnt/vstor/courses/csds465/kxd457/Final_project/results/robustness/predictions/t3_jpeg_blur_severe.csv
+/mnt/vstor/courses/csds465/kxd457/Final_project/results/robustness/metrics/t3_jpeg_blur_severe.json
+
+Condition completed in 33.68s
+
+FORWARD VS REVERSE
+Forward ROC-AUC: 0.809246
+Reverse ROC-AUC: 0.932700
+ROC-AUC difference: +0.123454
+Order prediction flips: 126
+Completed conditions: 9/21
+
+=====================================================================================
+Experiment 10/21
+Order ID: T4
+Severity: light
+Forward: resize -> blur
+Reverse: blur -> resize
+=====================================================================================
+
+=================================================================
+CONDITION: t4_blur_resize_light
+=================================================================
+Parameters: {'experiment': 'transformation_order', 'order_id': 'T4', 'combination_id': 'C4', 'severity': 'light', 'forward_condition': 'c4_resize_blur_light', 'forward_sequence': 'resize -> blur', 'operation_sequence': 'blur -> resize', 'forward_operations': [('resize', {'scale': 0.75, 'interpolation': 'bilinear'}), ('blur', {'sigma': 0.5})], 'operations': [('blur', {'sigma': 0.5}), ('resize', {'scale': 0.75, 'interpolation': 'bilinear'})], 'number_of_operations': 2, 'experimental_scope': 'original_plan', 'quality_metrics_reason': 'Spatially aligned', 'reference_format': 'JPEG', 'reference_quality': 96, 'intermediate_image_size': 256, 'output_image_size': 256, 'webp_library_version': '1.6.0'}
+Test manifest identity verified.
+Batch 10/52 | Elapsed: 6.2s
+Batch 20/52 | Elapsed: 12.3s
+Batch 30/52 | Elapsed: 18.2s
+Batch 40/52 | Elapsed: 24.3s
+Batch 50/52 | Elapsed: 30.3s
+Batch 52/52 | Elapsed: 31.4s
+
+CONDITION RESULTS
+accuracy                    : 0.940709
+precision                   : 0.950345
+recall                      : 0.918667
+f1                          : 0.934237
+roc_auc                     : 0.987633
+specificity                 : 0.959368
+fpr                         : 0.040632
+fnr                         : 0.081333
+roc_auc_drop                : 0.008847
+accuracy_drop               : 0.035452
+f1_drop                     : 0.040054
+
+Image quality:
+Mean finite PSNR: 29.70703605914509
+Mean SSIM: 0.8948955525215996
+
+Prediction flip analysis:
+correct_to_correct          : 1526
+correct_to_incorrect        : 71
+incorrect_to_correct        : 13
+incorrect_to_incorrect      : 26
+
+Saved files:
+/mnt/vstor/courses/csds465/kxd457/Final_project/results/robustness/predictions/t4_blur_resize_light.csv
+/mnt/vstor/courses/csds465/kxd457/Final_project/results/robustness/metrics/t4_blur_resize_light.json
+
+Condition completed in 31.47s
+
+FORWARD VS REVERSE
+Forward ROC-AUC: 0.987360
+Reverse ROC-AUC: 0.987633
+ROC-AUC difference: +0.000272
+Order prediction flips: 17
+Completed conditions: 10/21
+
+=====================================================================================
+Experiment 11/21
+Order ID: T4
+Severity: moderate
+Forward: resize -> blur
+Reverse: blur -> resize
+=====================================================================================
+
+=================================================================
+CONDITION: t4_blur_resize_moderate
+=================================================================
+Parameters: {'experiment': 'transformation_order', 'order_id': 'T4', 'combination_id': 'C4', 'severity': 'moderate', 'forward_condition': 'c4_resize_blur_moderate', 'forward_sequence': 'resize -> blur', 'operation_sequence': 'blur -> resize', 'forward_operations': [('resize', {'scale': 0.5, 'interpolation': 'bilinear'}), ('blur', {'sigma': 1.0})], 'operations': [('blur', {'sigma': 1.0}), ('resize', {'scale': 0.5, 'interpolation': 'bilinear'})], 'number_of_operations': 2, 'experimental_scope': 'original_plan', 'quality_metrics_reason': 'Spatially aligned', 'reference_format': 'JPEG', 'reference_quality': 96, 'intermediate_image_size': 256, 'output_image_size': 256, 'webp_library_version': '1.6.0'}
+Test manifest identity verified.
+Batch 10/52 | Elapsed: 6.1s
+Batch 20/52 | Elapsed: 12.1s
+Batch 30/52 | Elapsed: 18.1s
+Batch 40/52 | Elapsed: 24.2s
+Batch 50/52 | Elapsed: 30.2s
+Batch 52/52 | Elapsed: 30.8s
+
+CONDITION RESULTS
+accuracy                    : 0.752445
+precision                   : 0.988669
+recall                      : 0.465333
+f1                          : 0.632820
+roc_auc                     : 0.966924
+specificity                 : 0.995485
+fpr                         : 0.004515
+fnr                         : 0.534667
+roc_auc_drop                : 0.029556
+accuracy_drop               : 0.223716
+f1_drop                     : 0.341472
+
+Image quality:
+Mean finite PSNR: 25.69297651819593
+Mean SSIM: 0.7599145745760374
+
+Prediction flip analysis:
+correct_to_correct          : 1205
+correct_to_incorrect        : 392
+incorrect_to_correct        : 26
+incorrect_to_incorrect      : 13
+
+Saved files:
+/mnt/vstor/courses/csds465/kxd457/Final_project/results/robustness/predictions/t4_blur_resize_moderate.csv
+/mnt/vstor/courses/csds465/kxd457/Final_project/results/robustness/metrics/t4_blur_resize_moderate.json
+
+Condition completed in 30.89s
+
+FORWARD VS REVERSE
+Forward ROC-AUC: 0.968370
+Reverse ROC-AUC: 0.966924
+ROC-AUC difference: -0.001446
+Order prediction flips: 60
+Completed conditions: 11/21
+
+=====================================================================================
+Experiment 12/21
+Order ID: T4
+Severity: severe
+Forward: resize -> blur
+Reverse: blur -> resize
+=====================================================================================
+
+=================================================================
+CONDITION: t4_blur_resize_severe
+=================================================================
+Parameters: {'experiment': 'transformation_order', 'order_id': 'T4', 'combination_id': 'C4', 'severity': 'severe', 'forward_condition': 'c4_resize_blur_severe', 'forward_sequence': 'resize -> blur', 'operation_sequence': 'blur -> resize', 'forward_operations': [('resize', {'scale': 0.25, 'interpolation': 'bilinear'}), ('blur', {'sigma': 2.0})], 'operations': [('blur', {'sigma': 2.0}), ('resize', {'scale': 0.25, 'interpolation': 'bilinear'})], 'number_of_operations': 2, 'experimental_scope': 'original_plan', 'quality_metrics_reason': 'Spatially aligned', 'reference_format': 'JPEG', 'reference_quality': 96, 'intermediate_image_size': 256, 'output_image_size': 256, 'webp_library_version': '1.6.0'}
+Test manifest identity verified.
+Batch 10/52 | Elapsed: 6.6s
+Batch 20/52 | Elapsed: 13.0s
+Batch 30/52 | Elapsed: 19.6s
+Batch 40/52 | Elapsed: 26.0s
+Batch 50/52 | Elapsed: 32.5s
+Batch 52/52 | Elapsed: 33.6s
+
+CONDITION RESULTS
+accuracy                    : 0.589853
+precision                   : 0.975904
+recall                      : 0.108000
+f1                          : 0.194478
+roc_auc                     : 0.882886
+specificity                 : 0.997743
+fpr                         : 0.002257
+fnr                         : 0.892000
+roc_auc_drop                : 0.113594
+accuracy_drop               : 0.386308
+f1_drop                     : 0.779814
+
+Image quality:
+Mean finite PSNR: 22.44930257324297
+Mean SSIM: 0.593913410757467
+
+Prediction flip analysis:
+correct_to_correct          : 937
+correct_to_incorrect        : 660
+incorrect_to_correct        : 28
+incorrect_to_incorrect      : 11
+
+Saved files:
+/mnt/vstor/courses/csds465/kxd457/Final_project/results/robustness/predictions/t4_blur_resize_severe.csv
+/mnt/vstor/courses/csds465/kxd457/Final_project/results/robustness/metrics/t4_blur_resize_severe.json
+
+Condition completed in 33.67s
+
+FORWARD VS REVERSE
+Forward ROC-AUC: 0.898650
+Reverse ROC-AUC: 0.882886
+ROC-AUC difference: -0.015764
+Order prediction flips: 76
+Completed conditions: 12/21
+
+=====================================================================================
+Experiment 13/21
+Order ID: T5
+Severity: light
+Forward: resize -> webp
+Reverse: webp -> resize
+=====================================================================================
+
+=================================================================
+CONDITION: t5_webp_resize_light
+=================================================================
+Parameters: {'experiment': 'transformation_order', 'order_id': 'T5', 'combination_id': 'C7', 'severity': 'light', 'forward_condition': 'c7_resize_webp_light', 'forward_sequence': 'resize -> webp', 'operation_sequence': 'webp -> resize', 'forward_operations': [('resize', {'scale': 0.75, 'interpolation': 'bilinear'}), ('webp', {'quality': 90})], 'operations': [('webp', {'quality': 90}), ('resize', {'scale': 0.75, 'interpolation': 'bilinear'})], 'number_of_operations': 2, 'experimental_scope': 'supplementary_exploratory', 'quality_metrics_reason': 'Spatially aligned', 'reference_format': 'JPEG', 'reference_quality': 96, 'intermediate_image_size': 256, 'output_image_size': 256, 'webp_library_version': '1.6.0'}
+Test manifest identity verified.
+Batch 10/52 | Elapsed: 7.7s
+Batch 20/52 | Elapsed: 15.2s
+Batch 30/52 | Elapsed: 22.7s
+Batch 40/52 | Elapsed: 30.2s
+Batch 50/52 | Elapsed: 37.9s
+Batch 52/52 | Elapsed: 39.2s
+
+CONDITION RESULTS
+accuracy                    : 0.919315
+precision                   : 0.962575
+recall                      : 0.857333
+f1                          : 0.906911
+roc_auc                     : 0.984436
+specificity                 : 0.971783
+fpr                         : 0.028217
+fnr                         : 0.142667
+roc_auc_drop                : 0.012044
+accuracy_drop               : 0.056846
+f1_drop                     : 0.067380
+
+Image quality:
+Mean finite PSNR: 30.150708862655435
+Mean SSIM: 0.8996368488252059
+
+Prediction flip analysis:
+correct_to_correct          : 1490
+correct_to_incorrect        : 107
+incorrect_to_correct        : 14
+incorrect_to_incorrect      : 25
+
+Saved files:
+/mnt/vstor/courses/csds465/kxd457/Final_project/results/robustness/predictions/t5_webp_resize_light.csv
+/mnt/vstor/courses/csds465/kxd457/Final_project/results/robustness/metrics/t5_webp_resize_light.json
+
+Condition completed in 39.20s
+
+FORWARD VS REVERSE
+Forward ROC-AUC: 0.980691
+Reverse ROC-AUC: 0.984436
+ROC-AUC difference: +0.003746
+Order prediction flips: 142
+Completed conditions: 13/21
+
+=====================================================================================
+Experiment 14/21
+Order ID: T5
+Severity: moderate
+Forward: resize -> webp
+Reverse: webp -> resize
+=====================================================================================
+
+=================================================================
+CONDITION: t5_webp_resize_moderate
+=================================================================
+Parameters: {'experiment': 'transformation_order', 'order_id': 'T5', 'combination_id': 'C7', 'severity': 'moderate', 'forward_condition': 'c7_resize_webp_moderate', 'forward_sequence': 'resize -> webp', 'operation_sequence': 'webp -> resize', 'forward_operations': [('resize', {'scale': 0.5, 'interpolation': 'bilinear'}), ('webp', {'quality': 70})], 'operations': [('webp', {'quality': 70}), ('resize', {'scale': 0.5, 'interpolation': 'bilinear'})], 'number_of_operations': 2, 'experimental_scope': 'supplementary_exploratory', 'quality_metrics_reason': 'Spatially aligned', 'reference_format': 'JPEG', 'reference_quality': 96, 'intermediate_image_size': 256, 'output_image_size': 256, 'webp_library_version': '1.6.0'}
+Test manifest identity verified.
+Batch 10/52 | Elapsed: 7.2s
+Batch 20/52 | Elapsed: 14.4s
+Batch 30/52 | Elapsed: 21.3s
+Batch 40/52 | Elapsed: 28.5s
+Batch 50/52 | Elapsed: 35.6s
+Batch 52/52 | Elapsed: 36.7s
+
+CONDITION RESULTS
+accuracy                    : 0.687653
+precision                   : 0.987755
+recall                      : 0.322667
+f1                          : 0.486432
+roc_auc                     : 0.954542
+specificity                 : 0.996614
+fpr                         : 0.003386
+fnr                         : 0.677333
+roc_auc_drop                : 0.041938
+accuracy_drop               : 0.288509
+f1_drop                     : 0.487859
+
+Image quality:
+Mean finite PSNR: 26.782108276489534
+Mean SSIM: 0.7991460801781658
+
+Prediction flip analysis:
+correct_to_correct          : 1097
+correct_to_incorrect        : 500
+incorrect_to_correct        : 28
+incorrect_to_incorrect      : 11
+
+Saved files:
+/mnt/vstor/courses/csds465/kxd457/Final_project/results/robustness/predictions/t5_webp_resize_moderate.csv
+/mnt/vstor/courses/csds465/kxd457/Final_project/results/robustness/metrics/t5_webp_resize_moderate.json
+
+Condition completed in 36.76s
+
+FORWARD VS REVERSE
+Forward ROC-AUC: 0.900331
+Reverse ROC-AUC: 0.954542
+ROC-AUC difference: +0.054211
+Order prediction flips: 186
+Completed conditions: 14/21
+
+=====================================================================================
+Experiment 15/21
+Order ID: T5
+Severity: severe
+Forward: resize -> webp
+Reverse: webp -> resize
+=====================================================================================
+
+=================================================================
+CONDITION: t5_webp_resize_severe
+=================================================================
+Parameters: {'experiment': 'transformation_order', 'order_id': 'T5', 'combination_id': 'C7', 'severity': 'severe', 'forward_condition': 'c7_resize_webp_severe', 'forward_sequence': 'resize -> webp', 'operation_sequence': 'webp -> resize', 'forward_operations': [('resize', {'scale': 0.25, 'interpolation': 'bilinear'}), ('webp', {'quality': 30})], 'operations': [('webp', {'quality': 30}), ('resize', {'scale': 0.25, 'interpolation': 'bilinear'})], 'number_of_operations': 2, 'experimental_scope': 'supplementary_exploratory', 'quality_metrics_reason': 'Spatially aligned', 'reference_format': 'JPEG', 'reference_quality': 96, 'intermediate_image_size': 256, 'output_image_size': 256, 'webp_library_version': '1.6.0'}
+Test manifest identity verified.
+Batch 10/52 | Elapsed: 7.0s
+Batch 20/52 | Elapsed: 13.7s
+Batch 30/52 | Elapsed: 20.6s
+Batch 40/52 | Elapsed: 27.3s
+Batch 50/52 | Elapsed: 34.0s
+Batch 52/52 | Elapsed: 34.8s
+
+CONDITION RESULTS
+accuracy                    : 0.559902
+precision                   : 1.000000
+recall                      : 0.040000
+f1                          : 0.076923
+roc_auc                     : 0.873567
+specificity                 : 1.000000
+fpr                         : 0.000000
+fnr                         : 0.960000
+roc_auc_drop                : 0.122913
+accuracy_drop               : 0.416259
+f1_drop                     : 0.897368
+
+Image quality:
+Mean finite PSNR: 23.328412527100898
+Mean SSIM: 0.6359069233618363
+
+Prediction flip analysis:
+correct_to_correct          : 888
+correct_to_incorrect        : 709
+incorrect_to_correct        : 28
+incorrect_to_incorrect      : 11
+
+Saved files:
+/mnt/vstor/courses/csds465/kxd457/Final_project/results/robustness/predictions/t5_webp_resize_severe.csv
+/mnt/vstor/courses/csds465/kxd457/Final_project/results/robustness/metrics/t5_webp_resize_severe.json
+
+Condition completed in 34.85s
+
+FORWARD VS REVERSE
+Forward ROC-AUC: 0.848587
+Reverse ROC-AUC: 0.873567
+ROC-AUC difference: +0.024980
+Order prediction flips: 13
+Completed conditions: 15/21
+
+=====================================================================================
+Experiment 16/21
+Order ID: T6
+Severity: light
+Forward: crop -> webp
+Reverse: webp -> crop
+=====================================================================================
+
+=================================================================
+CONDITION: t6_webp_crop_light
+=================================================================
+Parameters: {'experiment': 'transformation_order', 'order_id': 'T6', 'combination_id': 'C8', 'severity': 'light', 'forward_condition': 'c8_crop_webp_light', 'forward_sequence': 'crop -> webp', 'operation_sequence': 'webp -> crop', 'forward_operations': [('crop', {'retained_area': 0.9}), ('webp', {'quality': 90})], 'operations': [('webp', {'quality': 90}), ('crop', {'retained_area': 0.9})], 'number_of_operations': 2, 'experimental_scope': 'supplementary_exploratory', 'quality_metrics_reason': 'Disabled due to spatial misalignment', 'reference_format': 'JPEG', 'reference_quality': 96, 'intermediate_image_size': 256, 'output_image_size': 256, 'webp_library_version': '1.6.0'}
+Test manifest identity verified.
+Batch 10/52 | Elapsed: 3.3s
+Batch 20/52 | Elapsed: 6.3s
+Batch 30/52 | Elapsed: 9.4s
+Batch 40/52 | Elapsed: 12.5s
+Batch 50/52 | Elapsed: 15.7s
+Batch 52/52 | Elapsed: 16.2s
+
+CONDITION RESULTS
+accuracy                    : 0.935819
+precision                   : 0.956153
+recall                      : 0.901333
+f1                          : 0.927934
+roc_auc                     : 0.988830
+specificity                 : 0.965011
+fpr                         : 0.034989
+fnr                         : 0.098667
+roc_auc_drop                : 0.007650
+accuracy_drop               : 0.040342
+f1_drop                     : 0.046357
+
+Image quality:
+Mean finite PSNR: None
+Mean SSIM: None
+
+Prediction flip analysis:
+correct_to_correct          : 1521
+correct_to_incorrect        : 76
+incorrect_to_correct        : 10
+incorrect_to_incorrect      : 29
+
+Saved files:
+/mnt/vstor/courses/csds465/kxd457/Final_project/results/robustness/predictions/t6_webp_crop_light.csv
+/mnt/vstor/courses/csds465/kxd457/Final_project/results/robustness/metrics/t6_webp_crop_light.json
+
+Condition completed in 16.26s
+
+FORWARD VS REVERSE
+Forward ROC-AUC: 0.988242
+Reverse ROC-AUC: 0.988830
+ROC-AUC difference: +0.000588
+Order prediction flips: 21
+Completed conditions: 16/21
+
+=====================================================================================
+Experiment 17/21
+Order ID: T6
+Severity: moderate
+Forward: crop -> webp
+Reverse: webp -> crop
+=====================================================================================
+
+=================================================================
+CONDITION: t6_webp_crop_moderate
+=================================================================
+Parameters: {'experiment': 'transformation_order', 'order_id': 'T6', 'combination_id': 'C8', 'severity': 'moderate', 'forward_condition': 'c8_crop_webp_moderate', 'forward_sequence': 'crop -> webp', 'operation_sequence': 'webp -> crop', 'forward_operations': [('crop', {'retained_area': 0.75}), ('webp', {'quality': 70})], 'operations': [('webp', {'quality': 70}), ('crop', {'retained_area': 0.75})], 'number_of_operations': 2, 'experimental_scope': 'supplementary_exploratory', 'quality_metrics_reason': 'Disabled due to spatial misalignment', 'reference_format': 'JPEG', 'reference_quality': 96, 'intermediate_image_size': 256, 'output_image_size': 256, 'webp_library_version': '1.6.0'}
+Test manifest identity verified.
+Batch 10/52 | Elapsed: 2.8s
+Batch 20/52 | Elapsed: 5.6s
+Batch 30/52 | Elapsed: 8.3s
+Batch 40/52 | Elapsed: 11.1s
+Batch 50/52 | Elapsed: 13.8s
+Batch 52/52 | Elapsed: 14.2s
+
+CONDITION RESULTS
+accuracy                    : 0.800733
+precision                   : 0.981818
+recall                      : 0.576000
+f1                          : 0.726050
+roc_auc                     : 0.964363
+specificity                 : 0.990971
+fpr                         : 0.009029
+fnr                         : 0.424000
+roc_auc_drop                : 0.032117
+accuracy_drop               : 0.175428
+f1_drop                     : 0.248241
+
+Image quality:
+Mean finite PSNR: None
+Mean SSIM: None
+
+Prediction flip analysis:
+correct_to_correct          : 1288
+correct_to_incorrect        : 309
+incorrect_to_correct        : 22
+incorrect_to_incorrect      : 17
+
+Saved files:
+/mnt/vstor/courses/csds465/kxd457/Final_project/results/robustness/predictions/t6_webp_crop_moderate.csv
+/mnt/vstor/courses/csds465/kxd457/Final_project/results/robustness/metrics/t6_webp_crop_moderate.json
+
+Condition completed in 14.28s
+
+FORWARD VS REVERSE
+Forward ROC-AUC: 0.963708
+Reverse ROC-AUC: 0.964363
+ROC-AUC difference: +0.000655
+Order prediction flips: 61
+Completed conditions: 17/21
+
+=====================================================================================
+Experiment 18/21
+Order ID: T6
+Severity: severe
+Forward: crop -> webp
+Reverse: webp -> crop
+=====================================================================================
+
+=================================================================
+CONDITION: t6_webp_crop_severe
+=================================================================
+Parameters: {'experiment': 'transformation_order', 'order_id': 'T6', 'combination_id': 'C8', 'severity': 'severe', 'forward_condition': 'c8_crop_webp_severe', 'forward_sequence': 'crop -> webp', 'operation_sequence': 'webp -> crop', 'forward_operations': [('crop', {'retained_area': 0.6}), ('webp', {'quality': 30})], 'operations': [('webp', {'quality': 30}), ('crop', {'retained_area': 0.6})], 'number_of_operations': 2, 'experimental_scope': 'supplementary_exploratory', 'quality_metrics_reason': 'Disabled due to spatial misalignment', 'reference_format': 'JPEG', 'reference_quality': 96, 'intermediate_image_size': 256, 'output_image_size': 256, 'webp_library_version': '1.6.0'}
+Test manifest identity verified.
+Batch 10/52 | Elapsed: 2.7s
+Batch 20/52 | Elapsed: 5.2s
+Batch 30/52 | Elapsed: 7.6s
+Batch 40/52 | Elapsed: 10.2s
+Batch 50/52 | Elapsed: 12.6s
+Batch 52/52 | Elapsed: 13.1s
+
+CONDITION RESULTS
+accuracy                    : 0.633863
+precision                   : 0.980892
+recall                      : 0.205333
+f1                          : 0.339581
+roc_auc                     : 0.901904
+specificity                 : 0.996614
+fpr                         : 0.003386
+fnr                         : 0.794667
+roc_auc_drop                : 0.094576
+accuracy_drop               : 0.342298
+f1_drop                     : 0.634710
+
+Image quality:
+Mean finite PSNR: None
+Mean SSIM: None
+
+Prediction flip analysis:
+correct_to_correct          : 1010
+correct_to_incorrect        : 587
+incorrect_to_correct        : 27
+incorrect_to_incorrect      : 12
+
+Saved files:
+/mnt/vstor/courses/csds465/kxd457/Final_project/results/robustness/predictions/t6_webp_crop_severe.csv
+/mnt/vstor/courses/csds465/kxd457/Final_project/results/robustness/metrics/t6_webp_crop_severe.json
+
+Condition completed in 13.11s
+
+FORWARD VS REVERSE
+Forward ROC-AUC: 0.903412
+Reverse ROC-AUC: 0.901904
+ROC-AUC difference: -0.001508
+Order prediction flips: 39
+Completed conditions: 18/21
+
+=====================================================================================
+Experiment 19/21
+Order ID: T7
+Severity: light
+Forward: blur -> webp
+Reverse: webp -> blur
+=====================================================================================
+
+=================================================================
+CONDITION: t7_webp_blur_light
+=================================================================
+Parameters: {'experiment': 'transformation_order', 'order_id': 'T7', 'combination_id': 'C9', 'severity': 'light', 'forward_condition': 'c9_blur_webp_light', 'forward_sequence': 'blur -> webp', 'operation_sequence': 'webp -> blur', 'forward_operations': [('blur', {'sigma': 0.5}), ('webp', {'quality': 90})], 'operations': [('webp', {'quality': 90}), ('blur', {'sigma': 0.5})], 'number_of_operations': 2, 'experimental_scope': 'supplementary_exploratory', 'quality_metrics_reason': 'Spatially aligned', 'reference_format': 'JPEG', 'reference_quality': 96, 'intermediate_image_size': 256, 'output_image_size': 256, 'webp_library_version': '1.6.0'}
+Test manifest identity verified.
+Batch 10/52 | Elapsed: 7.9s
+Batch 20/52 | Elapsed: 15.4s
+Batch 30/52 | Elapsed: 23.1s
+Batch 40/52 | Elapsed: 30.7s
+Batch 50/52 | Elapsed: 38.4s
+Batch 52/52 | Elapsed: 39.5s
+
+CONDITION RESULTS
+accuracy                    : 0.948655
+precision                   : 0.935864
+recall                      : 0.953333
+f1                          : 0.944518
+roc_auc                     : 0.988435
+specificity                 : 0.944695
+fpr                         : 0.055305
+fnr                         : 0.046667
+roc_auc_drop                : 0.008045
+accuracy_drop               : 0.027506
+f1_drop                     : 0.029774
+
+Image quality:
+Mean finite PSNR: 33.81765840132812
+Mean SSIM: 0.9517298725804869
+
+Prediction flip analysis:
+correct_to_correct          : 1542
+correct_to_incorrect        : 55
+incorrect_to_correct        : 10
+incorrect_to_incorrect      : 29
+
+Saved files:
+/mnt/vstor/courses/csds465/kxd457/Final_project/results/robustness/predictions/t7_webp_blur_light.csv
+/mnt/vstor/courses/csds465/kxd457/Final_project/results/robustness/metrics/t7_webp_blur_light.json
+
+Condition completed in 39.51s
+
+FORWARD VS REVERSE
+Forward ROC-AUC: 0.987454
+Reverse ROC-AUC: 0.988435
+ROC-AUC difference: +0.000981
+Order prediction flips: 47
+Completed conditions: 19/21
+
+=====================================================================================
+Experiment 20/21
+Order ID: T7
+Severity: moderate
+Forward: blur -> webp
+Reverse: webp -> blur
+=====================================================================================
+
+=================================================================
+CONDITION: t7_webp_blur_moderate
+=================================================================
+Parameters: {'experiment': 'transformation_order', 'order_id': 'T7', 'combination_id': 'C9', 'severity': 'moderate', 'forward_condition': 'c9_blur_webp_moderate', 'forward_sequence': 'blur -> webp', 'operation_sequence': 'webp -> blur', 'forward_operations': [('blur', {'sigma': 1.0}), ('webp', {'quality': 70})], 'operations': [('webp', {'quality': 70}), ('blur', {'sigma': 1.0})], 'number_of_operations': 2, 'experimental_scope': 'supplementary_exploratory', 'quality_metrics_reason': 'Spatially aligned', 'reference_format': 'JPEG', 'reference_quality': 96, 'intermediate_image_size': 256, 'output_image_size': 256, 'webp_library_version': '1.6.0'}
+Test manifest identity verified.
+Batch 10/52 | Elapsed: 7.7s
+Batch 20/52 | Elapsed: 15.0s
+Batch 30/52 | Elapsed: 22.4s
+Batch 40/52 | Elapsed: 29.7s
+Batch 50/52 | Elapsed: 36.9s
+Batch 52/52 | Elapsed: 38.2s
+
+CONDITION RESULTS
+accuracy                    : 0.799511
+precision                   : 0.966814
+recall                      : 0.582667
+f1                          : 0.727121
+roc_auc                     : 0.966266
+specificity                 : 0.983070
+fpr                         : 0.016930
+fnr                         : 0.417333
+roc_auc_drop                : 0.030214
+accuracy_drop               : 0.176650
+f1_drop                     : 0.247170
+
+Image quality:
+Mean finite PSNR: 27.244949744016374
+Mean SSIM: 0.8191300964563522
+
+Prediction flip analysis:
+correct_to_correct          : 1286
+correct_to_incorrect        : 311
+incorrect_to_correct        : 22
+incorrect_to_incorrect      : 17
+
+Saved files:
+/mnt/vstor/courses/csds465/kxd457/Final_project/results/robustness/predictions/t7_webp_blur_moderate.csv
+/mnt/vstor/courses/csds465/kxd457/Final_project/results/robustness/metrics/t7_webp_blur_moderate.json
+
+Condition completed in 38.23s
+
+FORWARD VS REVERSE
+Forward ROC-AUC: 0.914141
+Reverse ROC-AUC: 0.966266
+ROC-AUC difference: +0.052125
+Order prediction flips: 365
+Completed conditions: 20/21
+
+=====================================================================================
+Experiment 21/21
+Order ID: T7
+Severity: severe
+Forward: blur -> webp
+Reverse: webp -> blur
+=====================================================================================
+
+=================================================================
+CONDITION: t7_webp_blur_severe
+=================================================================
+Parameters: {'experiment': 'transformation_order', 'order_id': 'T7', 'combination_id': 'C9', 'severity': 'severe', 'forward_condition': 'c9_blur_webp_severe', 'forward_sequence': 'blur -> webp', 'operation_sequence': 'webp -> blur', 'forward_operations': [('blur', {'sigma': 2.0}), ('webp', {'quality': 30})], 'operations': [('webp', {'quality': 30}), ('blur', {'sigma': 2.0})], 'number_of_operations': 2, 'experimental_scope': 'supplementary_exploratory', 'quality_metrics_reason': 'Spatially aligned', 'reference_format': 'JPEG', 'reference_quality': 96, 'intermediate_image_size': 256, 'output_image_size': 256, 'webp_library_version': '1.6.0'}
+Test manifest identity verified.
+Batch 10/52 | Elapsed: 7.9s
+Batch 20/52 | Elapsed: 15.6s
+Batch 30/52 | Elapsed: 23.3s
+Batch 40/52 | Elapsed: 30.8s
+Batch 50/52 | Elapsed: 38.4s
+Batch 52/52 | Elapsed: 39.8s
+
+CONDITION RESULTS
+accuracy                    : 0.619804
+precision                   : 1.000000
+recall                      : 0.170667
+f1                          : 0.291572
+roc_auc                     : 0.917717
+specificity                 : 1.000000
+fpr                         : 0.000000
+fnr                         : 0.829333
+roc_auc_drop                : 0.078763
+accuracy_drop               : 0.356357
+f1_drop                     : 0.682720
+
+Image quality:
+Mean finite PSNR: 23.62325104148768
+Mean SSIM: 0.6568330143769942
+
+Prediction flip analysis:
+correct_to_correct          : 986
+correct_to_incorrect        : 611
+incorrect_to_correct        : 28
+incorrect_to_incorrect      : 11
+
+Saved files:
+/mnt/vstor/courses/csds465/kxd457/Final_project/results/robustness/predictions/t7_webp_blur_severe.csv
+/mnt/vstor/courses/csds465/kxd457/Final_project/results/robustness/metrics/t7_webp_blur_severe.json
+
+Condition completed in 39.88s
+
+FORWARD VS REVERSE
+Forward ROC-AUC: 0.849114
+Reverse ROC-AUC: 0.917717
+ROC-AUC difference: +0.068603
+Order prediction flips: 109
+Completed conditions: 21/21
+
+Final summary file verification: PASSED
+
+====================================================================================================
+TRANSFORMATION-ORDER PERFORMANCE SUMMARY
+====================================================================================================
+order_id severity operation_sequence  accuracy  precision   recall       f1  roc_auc      fpr      fnr
+      T1    light     jpeg -> resize  0.943154   0.956885 0.917333 0.936692 0.988533 0.034989 0.082667
+      T1 moderate     jpeg -> resize  0.745721   0.982659 0.453333 0.620438 0.972283 0.006772 0.546667
+      T1   severe     jpeg -> resize  0.555012   1.000000 0.029333 0.056995 0.888515 0.000000 0.970667
+      T2    light       jpeg -> crop  0.953545   0.960383 0.937333 0.948718 0.991424 0.032731 0.062667
+      T2 moderate       jpeg -> crop  0.663814   0.995050 0.268000 0.422269 0.959383 0.001129 0.732000
+      T2   severe       jpeg -> crop  0.548900   1.000000 0.016000 0.031496 0.851421 0.000000 0.984000
+      T3    light       jpeg -> blur  0.956601   0.932484 0.976000 0.953746 0.991539 0.059819 0.024000
+      T3 moderate       jpeg -> blur  0.866137   0.969912 0.730667 0.833460 0.979708 0.019187 0.269333
+      T3   severe       jpeg -> blur  0.619804   1.000000 0.170667 0.291572 0.932700 0.000000 0.829333
+      T4    light     blur -> resize  0.940709   0.950345 0.918667 0.934237 0.987633 0.040632 0.081333
+      T4 moderate     blur -> resize  0.752445   0.988669 0.465333 0.632820 0.966924 0.004515 0.534667
+      T4   severe     blur -> resize  0.589853   0.975904 0.108000 0.194478 0.882886 0.002257 0.892000
+      T5    light     webp -> resize  0.919315   0.962575 0.857333 0.906911 0.984436 0.028217 0.142667
+      T5 moderate     webp -> resize  0.687653   0.987755 0.322667 0.486432 0.954542 0.003386 0.677333
+      T5   severe     webp -> resize  0.559902   1.000000 0.040000 0.076923 0.873567 0.000000 0.960000
+      T6    light       webp -> crop  0.935819   0.956153 0.901333 0.927934 0.988830 0.034989 0.098667
+      T6 moderate       webp -> crop  0.800733   0.981818 0.576000 0.726050 0.964363 0.009029 0.424000
+      T6   severe       webp -> crop  0.633863   0.980892 0.205333 0.339581 0.901904 0.003386 0.794667
+      T7    light       webp -> blur  0.948655   0.935864 0.953333 0.944518 0.988435 0.055305 0.046667
+      T7 moderate       webp -> blur  0.799511   0.966814 0.582667 0.727121 0.966266 0.016930 0.417333
+      T7   severe       webp -> blur  0.619804   1.000000 0.170667 0.291572 0.917717 0.000000 0.829333
+
+FORWARD VS REVERSE ROC-AUC
+order_id severity  forward_roc_auc  reverse_roc_auc  reverse_minus_forward_roc_auc
+      T1    light         0.988649         0.988533                      -0.000116
+      T1 moderate         0.943136         0.972283                       0.029147
+      T1   severe         0.791701         0.888515                       0.096814
+      T2    light         0.992272         0.991424                      -0.000849
+      T2 moderate         0.967684         0.959383                      -0.008301
+      T2   severe         0.877928         0.851421                      -0.026507
+      T3    light         0.992310         0.991539                      -0.000771
+      T3 moderate         0.951809         0.979708                       0.027899
+      T3   severe         0.809246         0.932700                       0.123454
+      T4    light         0.987360         0.987633                       0.000272
+      T4 moderate         0.968370         0.966924                      -0.001446
+      T4   severe         0.898650         0.882886                      -0.015764
+      T5    light         0.980691         0.984436                       0.003746
+      T5 moderate         0.900331         0.954542                       0.054211
+      T5   severe         0.848587         0.873567                       0.024980
+      T6    light         0.988242         0.988830                       0.000588
+      T6 moderate         0.963708         0.964363                       0.000655
+      T6   severe         0.903412         0.901904                      -0.001508
+      T7    light         0.987454         0.988435                       0.000981
+      T7 moderate         0.914141         0.966266                       0.052125
+      T7   severe         0.849114         0.917717                       0.068603
+
+FORWARD VS REVERSE RECALL AND F1
+order_id severity  forward_recall  reverse_recall  reverse_minus_forward_recall  forward_f1  reverse_f1  reverse_minus_forward_f1
+      T1    light        0.793333        0.917333                      0.124000    0.878229    0.936692                  0.058463
+      T1 moderate        0.120000        0.453333                      0.333333    0.214031    0.620438                  0.406407
+      T1   severe        0.001333        0.029333                      0.028000    0.002663    0.056995                  0.054332
+      T2    light        0.922667        0.937333                      0.014667    0.946001    0.948718                  0.002717
+      T2 moderate        0.377333        0.268000                     -0.109333    0.545805    0.422269                 -0.123536
+      T2   severe        0.028000        0.016000                     -0.012000    0.054475    0.031496                 -0.022979
+      T3    light        0.930667        0.976000                      0.045333    0.947726    0.953746                  0.006020
+      T3 moderate        0.188000        0.730667                      0.542667    0.315789    0.833460                  0.517671
+      T3   severe        0.002667        0.170667                      0.168000    0.005319    0.291572                  0.286253
+      T4    light        0.928000        0.918667                     -0.009333    0.932976    0.934237                  0.001261
+      T4 moderate        0.538667        0.465333                     -0.073333    0.695952    0.632820                 -0.063132
+      T4   severe        0.206667        0.108000                     -0.098667    0.341034    0.194478                 -0.146556
+      T5    light        0.688000        0.857333                      0.169333    0.808777    0.906911                  0.098134
+      T5 moderate        0.078667        0.322667                      0.244000    0.145859    0.486432                  0.340573
+      T5   severe        0.030667        0.040000                      0.009333    0.059508    0.076923                  0.017415
+      T6    light        0.916000        0.901333                     -0.014667    0.935967    0.927934                 -0.008033
+      T6 moderate        0.530667        0.576000                      0.045333    0.687986    0.726050                  0.038064
+      T6   severe        0.188000        0.205333                      0.017333    0.316143    0.339581                  0.023438
+      T7    light        0.912000        0.953333                      0.041333    0.932515    0.944518                  0.012002
+      T7 moderate        0.114667        0.582667                      0.468000    0.205496    0.727121                  0.521626
+      T7   severe        0.028000        0.170667                      0.142667    0.054475    0.291572                  0.237097
+
+DIRECT ORDER-RELATED PREDICTION FLIPS
+order_id severity  forward_correct_to_reverse_incorrect  forward_incorrect_to_reverse_correct  order_prediction_flips  order_prediction_flip_rate
+      T1    light                                    21                                    93                     114                    0.069682
+      T1 moderate                                     5                                   250                     255                    0.155868
+      T1   severe                                     0                                    21                      21                    0.012836
+      T2    light                                    13                                    16                      29                    0.017726
+      T2 moderate                                    86                                     7                      93                    0.056846
+      T2   severe                                     9                                     0                       9                    0.005501
+      T3    light                                    28                                    34                      62                    0.037897
+      T3 moderate                                    15                                   407                     422                    0.257946
+      T3   severe                                     0                                   126                     126                    0.077017
+      T4    light                                     7                                    10                      17                    0.010391
+      T4 moderate                                    56                                     4                      60                    0.036675
+      T4   severe                                    74                                     2                      76                    0.046455
+      T5    light                                    15                                   127                     142                    0.086797
+      T5 moderate                                     3                                   183                     186                    0.113692
+      T5   severe                                     3                                    10                      13                    0.007946
+      T6    light                                    16                                     5                      21                    0.012836
+      T6 moderate                                    13                                    48                      61                    0.037286
+      T6   severe                                    14                                    25                      39                    0.023839
+      T7    light                                    16                                    31                      47                    0.028729
+      T7 moderate                                    14                                   351                     365                    0.223105
+      T7   severe                                     1                                   108                     109                    0.066626
+
+MOST ORDER-SENSITIVE CONDITION
+Order ID: T3
+Severity: severe
+Forward: blur -> jpeg
+Reverse: jpeg -> blur
+Forward ROC-AUC: 0.8092460496613996
+Reverse ROC-AUC: 0.9326997742663656
+Absolute ROC-AUC difference: 0.12345372460496606
+
+=====================================================================================
+TRANSFORMATION-ORDER EXPERIMENTS COMPLETED
+=====================================================================================
+Completed conditions: 21
+Newly evaluated conditions: 20
+Resumed conditions: 1
+Forward conditions reused: 21
+Images per condition: 1636
+Total reverse image evaluations represented: 34356
+New image evaluations in this run: 32720
+Total runtime: 9.11 minutes
+Model weights unchanged.
+Classification threshold unchanged.
+Reference dataset unchanged.
+
+Saved files:
+/mnt/vstor/courses/csds465/kxd457/Final_project/results/robustness/transformation_order_summary.csv
+/mnt/vstor/courses/csds465/kxd457/Final_project/results/robustness/forward_vs_reverse_summary.csv
+/mnt/vstor/courses/csds465/kxd457/Final_project/results/robustness/order_comparisons

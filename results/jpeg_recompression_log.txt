@@ -1,0 +1,218 @@
+=================================================================
+D5: JPEG RECOMPRESSION EXPERIMENTS
+=================================================================
+=================================================================
+FROZEN EXPERIMENT CONFIGURATION
+=================================================================
+GPU: NVIDIA GeForce RTX 2080 Ti
+Best epoch: 5
+Threshold: 0.8183331490
+Baseline ROC-AUC: 0.9964800601956358
+Baseline accuracy: 0.976161369193154
+Checkpoint identity: VERIFIED
+Manifest identity: VERIFIED
+Model frozen: YES
+
+Direct JPEG comparison results verified.
+
+Experiment 1/3
+
+=================================================================
+CONDITION: recompress_q90_q70
+=================================================================
+Parameters: {'experiment': 'D5', 'degradation': 'jpeg_recompression', 'reference_quality': 96, 'first_quality': 90, 'second_quality': 70, 'final_quality': 70, 'compression_sequence': [96, 90, 70], 'additional_compressions': 2, 'chroma_subsampling': '4:4:4', 'image_size': 256}
+Test manifest identity verified.
+Batch 10/52 | Elapsed: 6.0s
+Batch 20/52 | Elapsed: 11.7s
+Batch 30/52 | Elapsed: 17.3s
+Batch 40/52 | Elapsed: 22.9s
+Batch 50/52 | Elapsed: 28.7s
+Batch 52/52 | Elapsed: 29.7s
+
+CONDITION RESULTS
+accuracy                    : 0.724939
+precision                   : 0.993421
+recall                      : 0.402667
+f1                          : 0.573055
+roc_auc                     : 0.976886
+specificity                 : 0.997743
+fpr                         : 0.002257
+fnr                         : 0.597333
+roc_auc_drop                : 0.019594
+accuracy_drop               : 0.251222
+f1_drop                     : 0.401236
+
+Image quality:
+Mean finite PSNR: 32.97335606158442
+Mean SSIM: 0.9225950368129023
+
+Prediction flip analysis:
+correct_to_correct          : 1160
+correct_to_incorrect        : 437
+incorrect_to_correct        : 26
+incorrect_to_incorrect      : 13
+
+Saved files:
+/mnt/vstor/courses/csds465/kxd457/Final_project/results/robustness/predictions/recompress_q90_q70.csv
+/mnt/vstor/courses/csds465/kxd457/Final_project/results/robustness/metrics/recompress_q90_q70.json
+
+Condition completed in 29.79s
+
+Experiment 2/3
+
+=================================================================
+CONDITION: recompress_q70_q50
+=================================================================
+Parameters: {'experiment': 'D5', 'degradation': 'jpeg_recompression', 'reference_quality': 96, 'first_quality': 70, 'second_quality': 50, 'final_quality': 50, 'compression_sequence': [96, 70, 50], 'additional_compressions': 2, 'chroma_subsampling': '4:4:4', 'image_size': 256}
+Test manifest identity verified.
+Batch 10/52 | Elapsed: 5.7s
+Batch 20/52 | Elapsed: 11.3s
+Batch 30/52 | Elapsed: 17.0s
+Batch 40/52 | Elapsed: 22.6s
+Batch 50/52 | Elapsed: 28.2s
+Batch 52/52 | Elapsed: 28.9s
+
+CONDITION RESULTS
+accuracy                    : 0.581296
+precision                   : 1.000000
+recall                      : 0.086667
+f1                          : 0.159509
+roc_auc                     : 0.936378
+specificity                 : 1.000000
+fpr                         : 0.000000
+fnr                         : 0.913333
+roc_auc_drop                : 0.060102
+accuracy_drop               : 0.394866
+f1_drop                     : 0.814782
+
+Image quality:
+Mean finite PSNR: 29.42973524700362
+Mean SSIM: 0.8690603997033457
+
+Prediction flip analysis:
+correct_to_correct          : 923
+correct_to_incorrect        : 674
+incorrect_to_correct        : 28
+incorrect_to_incorrect      : 11
+
+Saved files:
+/mnt/vstor/courses/csds465/kxd457/Final_project/results/robustness/predictions/recompress_q70_q50.csv
+/mnt/vstor/courses/csds465/kxd457/Final_project/results/robustness/metrics/recompress_q70_q50.json
+
+Condition completed in 28.94s
+
+Experiment 3/3
+
+=================================================================
+CONDITION: recompress_q50_q30
+=================================================================
+Parameters: {'experiment': 'D5', 'degradation': 'jpeg_recompression', 'reference_quality': 96, 'first_quality': 50, 'second_quality': 30, 'final_quality': 30, 'compression_sequence': [96, 50, 30], 'additional_compressions': 2, 'chroma_subsampling': '4:4:4', 'image_size': 256}
+Test manifest identity verified.
+Batch 10/52 | Elapsed: 5.7s
+Batch 20/52 | Elapsed: 11.3s
+Batch 30/52 | Elapsed: 16.8s
+Batch 40/52 | Elapsed: 22.4s
+Batch 50/52 | Elapsed: 27.9s
+Batch 52/52 | Elapsed: 28.8s
+
+CONDITION RESULTS
+accuracy                    : 0.553790
+precision                   : 1.000000
+recall                      : 0.026667
+f1                          : 0.051948
+roc_auc                     : 0.890393
+specificity                 : 1.000000
+fpr                         : 0.000000
+fnr                         : 0.973333
+roc_auc_drop                : 0.106087
+accuracy_drop               : 0.422372
+f1_drop                     : 0.922343
+
+Image quality:
+Mean finite PSNR: 28.000200504092934
+Mean SSIM: 0.832946516763908
+
+Prediction flip analysis:
+correct_to_correct          : 878
+correct_to_incorrect        : 719
+incorrect_to_correct        : 28
+incorrect_to_incorrect      : 11
+
+Saved files:
+/mnt/vstor/courses/csds465/kxd457/Final_project/results/robustness/predictions/recompress_q50_q30.csv
+/mnt/vstor/courses/csds465/kxd457/Final_project/results/robustness/metrics/recompress_q50_q30.json
+
+Condition completed in 28.87s
+
+=====================================================================================
+JPEG RECOMPRESSION: FINAL PERFORMANCE SUMMARY
+=====================================================================================
+ first_quality  final_quality  accuracy  precision   recall       f1  roc_auc      fpr      fnr
+            90             70  0.724939   0.993421 0.402667 0.573055 0.976886 0.002257 0.597333
+            70             50  0.581296   1.000000 0.086667 0.159509 0.936378 0.000000 0.913333
+            50             30  0.553790   1.000000 0.026667 0.051948 0.890393 0.000000 0.973333
+
+IMAGE QUALITY AND PERFORMANCE DROP
+ first_quality  final_quality  mean_finite_psnr  mean_ssim  roc_auc_drop  accuracy_drop  f1_drop
+            90             70         32.973356   0.922595      0.019594       0.251222 0.401236
+            70             50         29.429735   0.869060      0.060102       0.394866 0.814782
+            50             30         28.000201   0.832947      0.106087       0.422372 0.922343
+
+DIRECT VS REPEATED JPEG COMPRESSION
+
+ROC_AUC COMPARISON
+ first_quality  final_quality  direct_roc_auc  recompressed_roc_auc  additional_roc_auc_drop
+            90             70        0.977681              0.976886                 0.000795
+            70             50        0.944907              0.936378                 0.008530
+            50             30        0.897126              0.890393                 0.006733
+
+ACCURACY COMPARISON
+ first_quality  final_quality  direct_accuracy  recompressed_accuracy  additional_accuracy_drop
+            90             70         0.732274               0.724939                  0.007335
+            70             50         0.603301               0.581296                  0.022005
+            50             30         0.554401               0.553790                  0.000611
+
+RECALL COMPARISON
+ first_quality  final_quality  direct_recall  recompressed_recall  additional_recall_drop
+            90             70       0.418667             0.402667                0.016000
+            70             50       0.134667             0.086667                0.048000
+            50             30       0.028000             0.026667                0.001333
+
+F1 COMPARISON
+ first_quality  final_quality  direct_f1  recompressed_f1  additional_f1_drop
+            90             70   0.589118         0.573055            0.016063
+            70             50   0.237368         0.159509            0.077859
+            50             30   0.054475         0.051948            0.002527
+
+MEAN_FINITE_PSNR COMPARISON
+ first_quality  final_quality  direct_mean_finite_psnr  recompressed_mean_finite_psnr  additional_mean_finite_psnr_drop
+            90             70                33.038669                      32.973356                          0.065313
+            70             50                31.228887                      29.429735                          1.799152
+            50             30                29.557694                      28.000201                          1.557494
+
+MEAN_SSIM COMPARISON
+ first_quality  final_quality  direct_mean_ssim  recompressed_mean_ssim  additional_mean_ssim_drop
+            90             70          0.923750                0.922595                   0.001155
+            70             50          0.895174                0.869060                   0.026113
+            50             30          0.858936                0.832947                   0.025989
+
+PREDICTION FLIP ANALYSIS
+ first_quality  final_quality  correct_to_correct  correct_to_incorrect  incorrect_to_correct  incorrect_to_incorrect  total_prediction_flips
+            90             70                1160                   437                    26                      13                     463
+            70             50                 923                   674                    28                      11                     702
+            50             30                 878                   719                    28                      11                     747
+
+=================================================================
+D5 JPEG RECOMPRESSION EXPERIMENTS COMPLETED
+=================================================================
+Completed conditions: 3
+Images per condition: 1636
+Total image evaluations: 4908
+Total duration: 1.49 minutes
+Model weights unchanged.
+Classification threshold unchanged.
+Reference dataset unchanged.
+
+Saved files:
+/mnt/vstor/courses/csds465/kxd457/Final_project/results/robustness/jpeg_recompression_summary.csv
+/mnt/vstor/courses/csds465/kxd457/Final_project/results/robustness/direct_vs_recompression.csv

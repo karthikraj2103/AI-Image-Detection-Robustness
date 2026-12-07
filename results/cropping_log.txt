@@ -1,0 +1,178 @@
+=================================================================
+D3: CROPPING EXPERIMENTS
+=================================================================
+=================================================================
+FROZEN EXPERIMENT CONFIGURATION
+=================================================================
+GPU: NVIDIA GeForce RTX 2080 Ti
+Best epoch: 5
+Threshold: 0.8183331490
+Baseline ROC-AUC: 0.9964800601956358
+Baseline accuracy: 0.976161369193154
+Checkpoint identity: VERIFIED
+Manifest identity: VERIFIED
+Model frozen: YES
+
+Experiment 1/3
+
+=================================================================
+CONDITION: crop_90
+=================================================================
+Parameters: {'experiment': 'D3', 'degradation': 'center_crop', 'target_retained_area': 0.9, 'actual_retained_area': 0.9010162353515625, 'crop_position': 'center', 'crop_width': 243, 'crop_height': 243, 'reference_size': 256, 'output_size': 256, 'reconstruction_method': 'bicubic', 'additional_jpeg_compression': False, 'quality_metrics_reason': 'Disabled due to spatial misalignment'}
+Test manifest identity verified.
+Batch 10/52 | Elapsed: 1.4s
+Batch 20/52 | Elapsed: 2.5s
+Batch 30/52 | Elapsed: 3.7s
+Batch 40/52 | Elapsed: 4.9s
+Batch 50/52 | Elapsed: 6.0s
+Batch 52/52 | Elapsed: 6.3s
+
+CONDITION RESULTS
+accuracy                    : 0.960269
+precision                   : 0.927591
+recall                      : 0.990667
+f1                          : 0.958092
+roc_auc                     : 0.992526
+specificity                 : 0.934537
+fpr                         : 0.065463
+fnr                         : 0.009333
+roc_auc_drop                : 0.003954
+accuracy_drop               : 0.015892
+f1_drop                     : 0.016200
+
+Image quality:
+Mean finite PSNR: None
+Mean SSIM: None
+
+Prediction flip analysis:
+correct_to_correct          : 1563
+correct_to_incorrect        : 34
+incorrect_to_correct        : 8
+incorrect_to_incorrect      : 31
+
+Saved files:
+/mnt/vstor/courses/csds465/kxd457/Final_project/results/robustness/predictions/crop_90.csv
+/mnt/vstor/courses/csds465/kxd457/Final_project/results/robustness/metrics/crop_90.json
+
+Condition completed in 6.46s
+
+Experiment 2/3
+
+=================================================================
+CONDITION: crop_75
+=================================================================
+Parameters: {'experiment': 'D3', 'degradation': 'center_crop', 'target_retained_area': 0.75, 'actual_retained_area': 0.75201416015625, 'crop_position': 'center', 'crop_width': 222, 'crop_height': 222, 'reference_size': 256, 'output_size': 256, 'reconstruction_method': 'bicubic', 'additional_jpeg_compression': False, 'quality_metrics_reason': 'Disabled due to spatial misalignment'}
+Test manifest identity verified.
+Batch 10/52 | Elapsed: 1.3s
+Batch 20/52 | Elapsed: 2.4s
+Batch 30/52 | Elapsed: 3.6s
+Batch 40/52 | Elapsed: 4.8s
+Batch 50/52 | Elapsed: 6.0s
+Batch 52/52 | Elapsed: 6.1s
+
+CONDITION RESULTS
+accuracy                    : 0.957213
+precision                   : 0.933673
+recall                      : 0.976000
+f1                          : 0.954368
+roc_auc                     : 0.991294
+specificity                 : 0.941309
+fpr                         : 0.058691
+fnr                         : 0.024000
+roc_auc_drop                : 0.005186
+accuracy_drop               : 0.018949
+f1_drop                     : 0.019924
+
+Image quality:
+Mean finite PSNR: None
+Mean SSIM: None
+
+Prediction flip analysis:
+correct_to_correct          : 1557
+correct_to_incorrect        : 40
+incorrect_to_correct        : 9
+incorrect_to_incorrect      : 30
+
+Saved files:
+/mnt/vstor/courses/csds465/kxd457/Final_project/results/robustness/predictions/crop_75.csv
+/mnt/vstor/courses/csds465/kxd457/Final_project/results/robustness/metrics/crop_75.json
+
+Condition completed in 6.18s
+
+Experiment 3/3
+
+=================================================================
+CONDITION: crop_60
+=================================================================
+Parameters: {'experiment': 'D3', 'degradation': 'center_crop', 'target_retained_area': 0.6, 'actual_retained_area': 0.59820556640625, 'crop_position': 'center', 'crop_width': 198, 'crop_height': 198, 'reference_size': 256, 'output_size': 256, 'reconstruction_method': 'bicubic', 'additional_jpeg_compression': False, 'quality_metrics_reason': 'Disabled due to spatial misalignment'}
+Test manifest identity verified.
+Batch 10/52 | Elapsed: 1.2s
+Batch 20/52 | Elapsed: 2.4s
+Batch 30/52 | Elapsed: 3.6s
+Batch 40/52 | Elapsed: 4.8s
+Batch 50/52 | Elapsed: 6.0s
+Batch 52/52 | Elapsed: 6.1s
+
+CONDITION RESULTS
+accuracy                    : 0.948044
+precision                   : 0.933507
+recall                      : 0.954667
+f1                          : 0.943968
+roc_auc                     : 0.989806
+specificity                 : 0.942438
+fpr                         : 0.057562
+fnr                         : 0.045333
+roc_auc_drop                : 0.006674
+accuracy_drop               : 0.028117
+f1_drop                     : 0.030323
+
+Image quality:
+Mean finite PSNR: None
+Mean SSIM: None
+
+Prediction flip analysis:
+correct_to_correct          : 1540
+correct_to_incorrect        : 57
+incorrect_to_correct        : 11
+incorrect_to_incorrect      : 28
+
+Saved files:
+/mnt/vstor/courses/csds465/kxd457/Final_project/results/robustness/predictions/crop_60.csv
+/mnt/vstor/courses/csds465/kxd457/Final_project/results/robustness/metrics/crop_60.json
+
+Condition completed in 6.12s
+
+=====================================================================================
+CROPPING: FINAL PERFORMANCE SUMMARY
+=====================================================================================
+ retained_area_percent  crop_size  accuracy  precision   recall       f1  roc_auc      fpr      fnr
+                    90        243  0.960269   0.927591 0.990667 0.958092 0.992526 0.065463 0.009333
+                    75        222  0.957213   0.933673 0.976000 0.954368 0.991294 0.058691 0.024000
+                    60        198  0.948044   0.933507 0.954667 0.943968 0.989806 0.057562 0.045333
+
+PERFORMANCE DROP
+ retained_area_percent  actual_retained_area_percent  roc_auc_drop  accuracy_drop  f1_drop  mean_true_class_confidence_change
+                    90                     90.101624      0.003954       0.015892 0.016200                          -0.034646
+                    75                     75.201416      0.005186       0.018949 0.019924                          -0.031318
+                    60                     59.820557      0.006674       0.028117 0.030323                          -0.034685
+
+PREDICTION FLIP ANALYSIS
+ retained_area_percent  correct_to_correct  correct_to_incorrect  incorrect_to_correct  incorrect_to_incorrect  total_prediction_flips
+                    90                1563                    34                     8                      31                      42
+                    75                1557                    40                     9                      30                      49
+                    60                1540                    57                    11                      28                      68
+
+=================================================================
+D3 CROPPING EXPERIMENTS COMPLETED
+=================================================================
+Completed conditions: 3
+Images per condition: 1636
+Total image evaluations: 4908
+Total duration: 0.34 minutes
+Model weights unchanged.
+Classification threshold unchanged.
+Reference dataset unchanged.
+PSNR and SSIM disabled for cropping due to spatial misalignment.
+
+Summary saved to:
+/mnt/vstor/courses/csds465/kxd457/Final_project/results/robustness/cropping_summary.csv

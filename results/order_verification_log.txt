@@ -1,0 +1,300 @@
+=====================================================================================
+TRANSFORMATION-ORDER VERIFICATION
+=====================================================================================
+WebP version: 1.6.0
+
+Condition 1/21
+Name: t1_jpeg_resize_light
+Forward condition: c1_resize_jpeg_light
+Forward sequence: resize -> jpeg
+Reverse sequence: jpeg -> resize
+Severity: light
+Forward parameters: [('resize', {'scale': 0.75, 'interpolation': 'bilinear'}), ('jpeg', {'quality': 90})]
+Reverse parameters: [('jpeg', {'quality': 90}), ('resize', {'scale': 0.75, 'interpolation': 'bilinear'})]
+Forward vs reverse changed pixels: 98.60%
+Mean absolute pixel difference: 1.648076
+Quality metrics enabled: True
+Verification: PASSED
+
+Condition 2/21
+Name: t1_jpeg_resize_moderate
+Forward condition: c1_resize_jpeg_moderate
+Forward sequence: resize -> jpeg
+Reverse sequence: jpeg -> resize
+Severity: moderate
+Forward parameters: [('resize', {'scale': 0.5, 'interpolation': 'bilinear'}), ('jpeg', {'quality': 70})]
+Reverse parameters: [('jpeg', {'quality': 70}), ('resize', {'scale': 0.5, 'interpolation': 'bilinear'})]
+Forward vs reverse changed pixels: 99.98%
+Mean absolute pixel difference: 4.010869
+Quality metrics enabled: True
+Verification: PASSED
+
+Condition 3/21
+Name: t1_jpeg_resize_severe
+Forward condition: c1_resize_jpeg_severe
+Forward sequence: resize -> jpeg
+Reverse sequence: jpeg -> resize
+Severity: severe
+Forward parameters: [('resize', {'scale': 0.25, 'interpolation': 'bilinear'}), ('jpeg', {'quality': 30})]
+Reverse parameters: [('jpeg', {'quality': 30}), ('resize', {'scale': 0.25, 'interpolation': 'bilinear'})]
+Forward vs reverse changed pixels: 99.96%
+Mean absolute pixel difference: 6.359161
+Quality metrics enabled: True
+Verification: PASSED
+
+Condition 4/21
+Name: t2_jpeg_crop_light
+Forward condition: c2_crop_jpeg_light
+Forward sequence: crop -> jpeg
+Reverse sequence: jpeg -> crop
+Severity: light
+Forward parameters: [('crop', {'retained_area': 0.9}), ('jpeg', {'quality': 90})]
+Reverse parameters: [('jpeg', {'quality': 90}), ('crop', {'retained_area': 0.9})]
+Forward vs reverse changed pixels: 99.20%
+Mean absolute pixel difference: 3.510595
+Quality metrics enabled: False
+Verification: PASSED
+
+Condition 5/21
+Name: t2_jpeg_crop_moderate
+Forward condition: c2_crop_jpeg_moderate
+Forward sequence: crop -> jpeg
+Reverse sequence: jpeg -> crop
+Severity: moderate
+Forward parameters: [('crop', {'retained_area': 0.75}), ('jpeg', {'quality': 70})]
+Reverse parameters: [('jpeg', {'quality': 70}), ('crop', {'retained_area': 0.75})]
+Forward vs reverse changed pixels: 99.25%
+Mean absolute pixel difference: 5.338913
+Quality metrics enabled: False
+Verification: PASSED
+
+Condition 6/21
+Name: t2_jpeg_crop_severe
+Forward condition: c2_crop_jpeg_severe
+Forward sequence: crop -> jpeg
+Reverse sequence: jpeg -> crop
+Severity: severe
+Forward parameters: [('crop', {'retained_area': 0.6}), ('jpeg', {'quality': 30})]
+Reverse parameters: [('jpeg', {'quality': 30}), ('crop', {'retained_area': 0.6})]
+Forward vs reverse changed pixels: 99.45%
+Mean absolute pixel difference: 9.129812
+Quality metrics enabled: False
+Verification: PASSED
+
+Condition 7/21
+Name: t3_jpeg_blur_light
+Forward condition: c3_blur_jpeg_light
+Forward sequence: blur -> jpeg
+Reverse sequence: jpeg -> blur
+Severity: light
+Forward parameters: [('blur', {'sigma': 0.5}), ('jpeg', {'quality': 90})]
+Reverse parameters: [('jpeg', {'quality': 90}), ('blur', {'sigma': 0.5})]
+Forward vs reverse changed pixels: 95.66%
+Mean absolute pixel difference: 1.295074
+Quality metrics enabled: True
+Verification: PASSED
+
+Condition 8/21
+Name: t3_jpeg_blur_moderate
+Forward condition: c3_blur_jpeg_moderate
+Forward sequence: blur -> jpeg
+Reverse sequence: jpeg -> blur
+Severity: moderate
+Forward parameters: [('blur', {'sigma': 1.0}), ('jpeg', {'quality': 70})]
+Reverse parameters: [('jpeg', {'quality': 70}), ('blur', {'sigma': 1.0})]
+Forward vs reverse changed pixels: 99.97%
+Mean absolute pixel difference: 3.569544
+Quality metrics enabled: True
+Verification: PASSED
+
+Condition 9/21
+Name: t3_jpeg_blur_severe
+Forward condition: c3_blur_jpeg_severe
+Forward sequence: blur -> jpeg
+Reverse sequence: jpeg -> blur
+Severity: severe
+Forward parameters: [('blur', {'sigma': 2.0}), ('jpeg', {'quality': 30})]
+Reverse parameters: [('jpeg', {'quality': 30}), ('blur', {'sigma': 2.0})]
+Forward vs reverse changed pixels: 99.93%
+Mean absolute pixel difference: 5.077723
+Quality metrics enabled: True
+Verification: PASSED
+
+Condition 10/21
+Name: t4_blur_resize_light
+Forward condition: c4_resize_blur_light
+Forward sequence: resize -> blur
+Reverse sequence: blur -> resize
+Severity: light
+Forward parameters: [('resize', {'scale': 0.75, 'interpolation': 'bilinear'}), ('blur', {'sigma': 0.5})]
+Reverse parameters: [('blur', {'sigma': 0.5}), ('resize', {'scale': 0.75, 'interpolation': 'bilinear'})]
+Forward vs reverse changed pixels: 73.41%
+Mean absolute pixel difference: 0.592224
+Quality metrics enabled: True
+Verification: PASSED
+
+Condition 11/21
+Name: t4_blur_resize_moderate
+Forward condition: c4_resize_blur_moderate
+Forward sequence: resize -> blur
+Reverse sequence: blur -> resize
+Severity: moderate
+Forward parameters: [('resize', {'scale': 0.5, 'interpolation': 'bilinear'}), ('blur', {'sigma': 1.0})]
+Reverse parameters: [('blur', {'sigma': 1.0}), ('resize', {'scale': 0.5, 'interpolation': 'bilinear'})]
+Forward vs reverse changed pixels: 91.11%
+Mean absolute pixel difference: 0.782694
+Quality metrics enabled: True
+Verification: PASSED
+
+Condition 12/21
+Name: t4_blur_resize_severe
+Forward condition: c4_resize_blur_severe
+Forward sequence: resize -> blur
+Reverse sequence: blur -> resize
+Severity: severe
+Forward parameters: [('resize', {'scale': 0.25, 'interpolation': 'bilinear'}), ('blur', {'sigma': 2.0})]
+Reverse parameters: [('blur', {'sigma': 2.0}), ('resize', {'scale': 0.25, 'interpolation': 'bilinear'})]
+Forward vs reverse changed pixels: 88.31%
+Mean absolute pixel difference: 1.172139
+Quality metrics enabled: True
+Verification: PASSED
+
+Condition 13/21
+Name: t5_webp_resize_light
+Forward condition: c7_resize_webp_light
+Forward sequence: resize -> webp
+Reverse sequence: webp -> resize
+Severity: light
+Forward parameters: [('resize', {'scale': 0.75, 'interpolation': 'bilinear'}), ('webp', {'quality': 90})]
+Reverse parameters: [('webp', {'quality': 90}), ('resize', {'scale': 0.75, 'interpolation': 'bilinear'})]
+Forward vs reverse changed pixels: 99.86%
+Mean absolute pixel difference: 2.947383
+Quality metrics enabled: True
+Verification: PASSED
+
+Condition 14/21
+Name: t5_webp_resize_moderate
+Forward condition: c7_resize_webp_moderate
+Forward sequence: resize -> webp
+Reverse sequence: webp -> resize
+Severity: moderate
+Forward parameters: [('resize', {'scale': 0.5, 'interpolation': 'bilinear'}), ('webp', {'quality': 70})]
+Reverse parameters: [('webp', {'quality': 70}), ('resize', {'scale': 0.5, 'interpolation': 'bilinear'})]
+Forward vs reverse changed pixels: 99.95%
+Mean absolute pixel difference: 4.255463
+Quality metrics enabled: True
+Verification: PASSED
+
+Condition 15/21
+Name: t5_webp_resize_severe
+Forward condition: c7_resize_webp_severe
+Forward sequence: resize -> webp
+Reverse sequence: webp -> resize
+Severity: severe
+Forward parameters: [('resize', {'scale': 0.25, 'interpolation': 'bilinear'}), ('webp', {'quality': 30})]
+Reverse parameters: [('webp', {'quality': 30}), ('resize', {'scale': 0.25, 'interpolation': 'bilinear'})]
+Forward vs reverse changed pixels: 99.94%
+Mean absolute pixel difference: 5.710185
+Quality metrics enabled: True
+Verification: PASSED
+
+Condition 16/21
+Name: t6_webp_crop_light
+Forward condition: c8_crop_webp_light
+Forward sequence: crop -> webp
+Reverse sequence: webp -> crop
+Severity: light
+Forward parameters: [('crop', {'retained_area': 0.9}), ('webp', {'quality': 90})]
+Reverse parameters: [('webp', {'quality': 90}), ('crop', {'retained_area': 0.9})]
+Forward vs reverse changed pixels: 99.37%
+Mean absolute pixel difference: 6.434184
+Quality metrics enabled: False
+Verification: PASSED
+
+Condition 17/21
+Name: t6_webp_crop_moderate
+Forward condition: c8_crop_webp_moderate
+Forward sequence: crop -> webp
+Reverse sequence: webp -> crop
+Severity: moderate
+Forward parameters: [('crop', {'retained_area': 0.75}), ('webp', {'quality': 70})]
+Reverse parameters: [('webp', {'quality': 70}), ('crop', {'retained_area': 0.75})]
+Forward vs reverse changed pixels: 99.72%
+Mean absolute pixel difference: 6.473333
+Quality metrics enabled: False
+Verification: PASSED
+
+Condition 18/21
+Name: t6_webp_crop_severe
+Forward condition: c8_crop_webp_severe
+Forward sequence: crop -> webp
+Reverse sequence: webp -> crop
+Severity: severe
+Forward parameters: [('crop', {'retained_area': 0.6}), ('webp', {'quality': 30})]
+Reverse parameters: [('webp', {'quality': 30}), ('crop', {'retained_area': 0.6})]
+Forward vs reverse changed pixels: 99.94%
+Mean absolute pixel difference: 8.202296
+Quality metrics enabled: False
+Verification: PASSED
+
+Condition 19/21
+Name: t7_webp_blur_light
+Forward condition: c9_blur_webp_light
+Forward sequence: blur -> webp
+Reverse sequence: webp -> blur
+Severity: light
+Forward parameters: [('blur', {'sigma': 0.5}), ('webp', {'quality': 90})]
+Reverse parameters: [('webp', {'quality': 90}), ('blur', {'sigma': 0.5})]
+Forward vs reverse changed pixels: 99.47%
+Mean absolute pixel difference: 2.643397
+Quality metrics enabled: True
+Verification: PASSED
+
+Condition 20/21
+Name: t7_webp_blur_moderate
+Forward condition: c9_blur_webp_moderate
+Forward sequence: blur -> webp
+Reverse sequence: webp -> blur
+Severity: moderate
+Forward parameters: [('blur', {'sigma': 1.0}), ('webp', {'quality': 70})]
+Reverse parameters: [('webp', {'quality': 70}), ('blur', {'sigma': 1.0})]
+Forward vs reverse changed pixels: 99.90%
+Mean absolute pixel difference: 4.389857
+Quality metrics enabled: True
+Verification: PASSED
+
+Condition 21/21
+Name: t7_webp_blur_severe
+Forward condition: c9_blur_webp_severe
+Forward sequence: blur -> webp
+Reverse sequence: webp -> blur
+Severity: severe
+Forward parameters: [('blur', {'sigma': 2.0}), ('webp', {'quality': 30})]
+Reverse parameters: [('webp', {'quality': 30}), ('blur', {'sigma': 2.0})]
+Forward vs reverse changed pixels: 99.93%
+Mean absolute pixel difference: 5.688975
+Quality metrics enabled: True
+Verification: PASSED
+
+=====================================================================================
+TRANSFORMATION-ORDER VERIFICATION SUMMARY
+=====================================================================================
+Total conditions verified: 21
+Original conditions: 12
+Supplementary WebP conditions: 9
+Quality metrics enabled: 15
+Quality metrics disabled: 6
+Different forward/reverse outputs: 21
+Identical forward/reverse outputs: 0
+Identical transformation parameters: PASSED
+Reverse operation sequence: PASSED
+Deterministic transformations: PASSED
+Sequential composition: PASSED
+Reference image unchanged: PASSED
+Output resolution: 256 x 256
+Output mode: RGB
+ALL TRANSFORMATION-ORDER CHECKS PASSED
+=====================================================================================
+No model inference performed.
+No dataset images modified.
+No degraded images saved.

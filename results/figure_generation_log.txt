@@ -1,0 +1,19 @@
+/mnt/vstor/courses/csds465/kxd457/Final_project/Generate_figures.py:32: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  master = read('master_results.csv',78).set_index('condition',verify_integrity=True)
+/mnt/vstor/courses/csds465/kxd457/Final_project/Generate_figures.py:33: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  ci = read('bootstrap_condition_intervals.csv',78).set_index('condition',verify_integrity=True)
+Saved: /mnt/vstor/courses/csds465/kxd457/Final_project/results/figures/01_jpeg_vs_webp.png
+Saved: /mnt/vstor/courses/csds465/kxd457/Final_project/results/figures/02_resize_interpolation.png
+Saved: /mnt/vstor/courses/csds465/kxd457/Final_project/results/figures/03_crop_and_blur.png
+Saved: /mnt/vstor/courses/csds465/kxd457/Final_project/results/figures/04_jpeg_recompression.png
+Saved: /mnt/vstor/courses/csds465/kxd457/Final_project/results/figures/05_combined_performance.png
+Saved: /mnt/vstor/courses/csds465/kxd457/Final_project/results/figures/06_interaction_heatmap.png
+Saved: /mnt/vstor/courses/csds465/kxd457/Final_project/results/figures/07_order_forest_plot.png
+Saved: /mnt/vstor/courses/csds465/kxd457/Final_project/results/figures/08_order_sensitivity.png
+Saved: /mnt/vstor/courses/csds465/kxd457/Final_project/results/figures/09_probability_distribution.png
+Saved: /mnt/vstor/courses/csds465/kxd457/Final_project/results/figures/10_quality_performance.png
+
+FIGURE GENERATION COMPLETED
+PNG figures generated: 10
+Output directory: /mnt/vstor/courses/csds465/kxd457/Final_project/results/figures
+Resolution: 300 DPI | No model inference performed.

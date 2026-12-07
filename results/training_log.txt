@@ -1,0 +1,20 @@
+=================================================================
+RESNET-50 BASELINE TRAINING
+=================================================================
+Device: cuda:0
+GPU: NVIDIA GeForce RTX 2080 Ti
+
+Configuration:
+Training images: 7632
+Validation images: 1635
+Input resolution: 256
+Batch size: 32
+Total target epochs: 5
+Learning rate: 0.0001
+Weight decay: 0.01
+Random seed: 42
+
+=================================================================
+EPOCH 1/5
+=================================================================
+Epoch 1 | Batch 20/239 | Loss: 0.6466 | Elapsed: 4.2s

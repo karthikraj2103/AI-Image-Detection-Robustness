@@ -1,0 +1,71 @@
+{
+    "threshold": 0.8183331489562988,
+    "accuracy": 0.5427872860635696,
+    "precision": 1.0,
+    "recall": 0.0026666666666666666,
+    "f1": 0.005319148936170213,
+    "roc_auc": 0.8092460496613996,
+    "specificity": 1.0,
+    "fpr": 0.0,
+    "fnr": 0.9973333333333333,
+    "tn": 886,
+    "fp": 0,
+    "fn": 748,
+    "tp": 2,
+    "baseline_roc_auc": 0.9964800601956358,
+    "roc_auc_drop": 0.18723401053423627,
+    "baseline_accuracy": 0.976161369193154,
+    "accuracy_drop": 0.43337408312958436,
+    "baseline_f1": 0.974291364535267,
+    "f1_drop": 0.9689722155990967,
+    "baseline_precision": 0.9634941329856584,
+    "precision_drop": -0.03650586701434155,
+    "baseline_recall": 0.9853333333333333,
+    "recall_drop": 0.9826666666666666,
+    "correct_to_correct": 860,
+    "correct_to_incorrect": 737,
+    "incorrect_to_correct": 28,
+    "incorrect_to_incorrect": 11,
+    "total_prediction_flips": 765,
+    "prediction_flip_rate": 0.4676039119804401,
+    "mean_true_class_confidence_change": -0.40471738295758786,
+    "quality_metrics_enabled": true,
+    "mean_finite_psnr": 23.605876431462566,
+    "identical_image_count": 0,
+    "mean_ssim": 0.6424447728076739,
+    "condition": "c3_blur_jpeg_severe",
+    "parameters": {
+        "experiment": "combined_degradation",
+        "combination_id": "C3",
+        "severity": "severe",
+        "operation_sequence": "blur -> jpeg",
+        "operations": [
+            [
+                "blur",
+                {
+                    "sigma": 2.0
+                }
+            ],
+            [
+                "jpeg",
+                {
+                    "quality": 30
+                }
+            ]
+        ],
+        "number_of_operations": 2,
+        "experimental_scope": "original_plan",
+        "quality_metrics_reason": "Spatially aligned",
+        "reference_format": "JPEG",
+        "reference_quality": 96,
+        "intermediate_image_size": 256,
+        "output_image_size": 256,
+        "webp_library_version": "1.6.0"
+    },
+    "test_images": 1636,
+    "best_epoch": 5,
+    "checkpoint_sha256": "5731cd1a08fe214d445206198737f47a11e4be280b4d457cc07cc61390bab0c2",
+    "manifest_sha256": "efbb770c200646f755c73d7a629323ed43afe93639cce6d0b329d2608014963c",
+    "elapsed_seconds": 35.64075884409249,
+    "peak_gpu_memory_gib": 0.5264191627502441
+}

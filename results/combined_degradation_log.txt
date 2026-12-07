@@ -1,0 +1,2008 @@
+=====================================================================================
+COMBINED DEGRADATION EXPERIMENTS
+=====================================================================================
+Resume mode: False
+WebP library version: 1.6.0
+=================================================================
+FROZEN EXPERIMENT CONFIGURATION
+=================================================================
+GPU: NVIDIA GeForce RTX 2080 Ti
+Best epoch: 5
+Threshold: 0.8183331490
+Baseline ROC-AUC: 0.9964800601956358
+Baseline accuracy: 0.976161369193154
+Checkpoint identity: VERIFIED
+Manifest identity: VERIFIED
+Model frozen: YES
+
+=====================================================================================
+Experiment 1/27
+Combination: C1
+Severity: light
+Sequence: resize -> jpeg
+=====================================================================================
+
+=================================================================
+CONDITION: c1_resize_jpeg_light
+=================================================================
+Parameters: {'experiment': 'combined_degradation', 'combination_id': 'C1', 'severity': 'light', 'operation_sequence': 'resize -> jpeg', 'operations': [('resize', {'scale': 0.75, 'interpolation': 'bilinear'}), ('jpeg', {'quality': 90})], 'number_of_operations': 2, 'experimental_scope': 'original_plan', 'quality_metrics_reason': 'Spatially aligned', 'reference_format': 'JPEG', 'reference_quality': 96, 'intermediate_image_size': 256, 'output_image_size': 256, 'webp_library_version': '1.6.0'}
+Test manifest identity verified.
+Batch 10/52 | Elapsed: 6.2s
+Batch 20/52 | Elapsed: 12.2s
+Batch 30/52 | Elapsed: 18.2s
+Batch 40/52 | Elapsed: 24.1s
+Batch 50/52 | Elapsed: 30.0s
+Batch 52/52 | Elapsed: 31.0s
+
+CONDITION RESULTS
+accuracy                    : 0.899144
+precision                   : 0.983471
+recall                      : 0.793333
+f1                          : 0.878229
+roc_auc                     : 0.988649
+specificity                 : 0.988713
+fpr                         : 0.011287
+fnr                         : 0.206667
+roc_auc_drop                : 0.007831
+accuracy_drop               : 0.077017
+f1_drop                     : 0.096063
+
+Image quality:
+Mean finite PSNR: 30.46057911022998
+Mean SSIM: 0.90176442635977
+
+Prediction flip analysis:
+correct_to_correct          : 1451
+correct_to_incorrect        : 146
+incorrect_to_correct        : 20
+incorrect_to_incorrect      : 19
+
+Saved files:
+/mnt/vstor/courses/csds465/kxd457/Final_project/results/robustness/predictions/c1_resize_jpeg_light.csv
+/mnt/vstor/courses/csds465/kxd457/Final_project/results/robustness/metrics/c1_resize_jpeg_light.json
+
+Condition completed in 31.09s
+
+Completed conditions: 1/27
+Total elapsed time: 0.54 minutes
+
+=====================================================================================
+Experiment 2/27
+Combination: C1
+Severity: moderate
+Sequence: resize -> jpeg
+=====================================================================================
+
+=================================================================
+CONDITION: c1_resize_jpeg_moderate
+=================================================================
+Parameters: {'experiment': 'combined_degradation', 'combination_id': 'C1', 'severity': 'moderate', 'operation_sequence': 'resize -> jpeg', 'operations': [('resize', {'scale': 0.5, 'interpolation': 'bilinear'}), ('jpeg', {'quality': 70})], 'number_of_operations': 2, 'experimental_scope': 'original_plan', 'quality_metrics_reason': 'Spatially aligned', 'reference_format': 'JPEG', 'reference_quality': 96, 'intermediate_image_size': 256, 'output_image_size': 256, 'webp_library_version': '1.6.0'}
+Test manifest identity verified.
+Batch 10/52 | Elapsed: 5.8s
+Batch 20/52 | Elapsed: 11.5s
+Batch 30/52 | Elapsed: 17.3s
+Batch 40/52 | Elapsed: 22.8s
+Batch 50/52 | Elapsed: 28.4s
+Batch 52/52 | Elapsed: 29.4s
+
+CONDITION RESULTS
+accuracy                    : 0.595966
+precision                   : 0.989011
+recall                      : 0.120000
+f1                          : 0.214031
+roc_auc                     : 0.943136
+specificity                 : 0.998871
+fpr                         : 0.001129
+fnr                         : 0.880000
+roc_auc_drop                : 0.053344
+accuracy_drop               : 0.380196
+f1_drop                     : 0.760260
+
+Image quality:
+Mean finite PSNR: 26.968976476377104
+Mean SSIM: 0.8008601124462672
+
+Prediction flip analysis:
+correct_to_correct          : 947
+correct_to_incorrect        : 650
+incorrect_to_correct        : 28
+incorrect_to_incorrect      : 11
+
+Saved files:
+/mnt/vstor/courses/csds465/kxd457/Final_project/results/robustness/predictions/c1_resize_jpeg_moderate.csv
+/mnt/vstor/courses/csds465/kxd457/Final_project/results/robustness/metrics/c1_resize_jpeg_moderate.json
+
+Condition completed in 29.40s
+
+Completed conditions: 2/27
+Total elapsed time: 1.03 minutes
+
+=====================================================================================
+Experiment 3/27
+Combination: C1
+Severity: severe
+Sequence: resize -> jpeg
+=====================================================================================
+
+=================================================================
+CONDITION: c1_resize_jpeg_severe
+=================================================================
+Parameters: {'experiment': 'combined_degradation', 'combination_id': 'C1', 'severity': 'severe', 'operation_sequence': 'resize -> jpeg', 'operations': [('resize', {'scale': 0.25, 'interpolation': 'bilinear'}), ('jpeg', {'quality': 30})], 'number_of_operations': 2, 'experimental_scope': 'original_plan', 'quality_metrics_reason': 'Spatially aligned', 'reference_format': 'JPEG', 'reference_quality': 96, 'intermediate_image_size': 256, 'output_image_size': 256, 'webp_library_version': '1.6.0'}
+Test manifest identity verified.
+Batch 10/52 | Elapsed: 5.8s
+Batch 20/52 | Elapsed: 11.4s
+Batch 30/52 | Elapsed: 16.9s
+Batch 40/52 | Elapsed: 22.4s
+Batch 50/52 | Elapsed: 27.9s
+Batch 52/52 | Elapsed: 28.9s
+
+CONDITION RESULTS
+accuracy                    : 0.542176
+precision                   : 1.000000
+recall                      : 0.001333
+f1                          : 0.002663
+roc_auc                     : 0.791701
+specificity                 : 1.000000
+fpr                         : 0.000000
+fnr                         : 0.998667
+roc_auc_drop                : 0.204780
+accuracy_drop               : 0.433985
+f1_drop                     : 0.971628
+
+Image quality:
+Mean finite PSNR: 23.33368174906839
+Mean SSIM: 0.6246242058244614
+
+Prediction flip analysis:
+correct_to_correct          : 859
+correct_to_incorrect        : 738
+incorrect_to_correct        : 28
+incorrect_to_incorrect      : 11
+
+Saved files:
+/mnt/vstor/courses/csds465/kxd457/Final_project/results/robustness/predictions/c1_resize_jpeg_severe.csv
+/mnt/vstor/courses/csds465/kxd457/Final_project/results/robustness/metrics/c1_resize_jpeg_severe.json
+
+Condition completed in 28.97s
+
+Completed conditions: 3/27
+Total elapsed time: 1.52 minutes
+
+=====================================================================================
+Experiment 4/27
+Combination: C2
+Severity: light
+Sequence: crop -> jpeg
+=====================================================================================
+
+=================================================================
+CONDITION: c2_crop_jpeg_light
+=================================================================
+Parameters: {'experiment': 'combined_degradation', 'combination_id': 'C2', 'severity': 'light', 'operation_sequence': 'crop -> jpeg', 'operations': [('crop', {'retained_area': 0.9}), ('jpeg', {'quality': 90})], 'number_of_operations': 2, 'experimental_scope': 'original_plan', 'quality_metrics_reason': 'Disabled due to spatial misalignment', 'reference_format': 'JPEG', 'reference_quality': 96, 'intermediate_image_size': 256, 'output_image_size': 256, 'webp_library_version': '1.6.0'}
+Test manifest identity verified.
+Batch 10/52 | Elapsed: 1.4s
+Batch 20/52 | Elapsed: 2.9s
+Batch 30/52 | Elapsed: 4.3s
+Batch 40/52 | Elapsed: 5.6s
+Batch 50/52 | Elapsed: 7.0s
+Batch 52/52 | Elapsed: 7.1s
+
+CONDITION RESULTS
+accuracy                    : 0.951711
+precision                   : 0.970547
+recall                      : 0.922667
+f1                          : 0.946001
+roc_auc                     : 0.992272
+specificity                 : 0.976298
+fpr                         : 0.023702
+fnr                         : 0.077333
+roc_auc_drop                : 0.004208
+accuracy_drop               : 0.024450
+f1_drop                     : 0.028290
+
+Image quality:
+Mean finite PSNR: None
+Mean SSIM: None
+
+Prediction flip analysis:
+correct_to_correct          : 1544
+correct_to_incorrect        : 53
+incorrect_to_correct        : 13
+incorrect_to_incorrect      : 26
+
+Saved files:
+/mnt/vstor/courses/csds465/kxd457/Final_project/results/robustness/predictions/c2_crop_jpeg_light.csv
+/mnt/vstor/courses/csds465/kxd457/Final_project/results/robustness/metrics/c2_crop_jpeg_light.json
+
+Condition completed in 7.16s
+
+Completed conditions: 4/27
+Total elapsed time: 1.64 minutes
+
+=====================================================================================
+Experiment 5/27
+Combination: C2
+Severity: moderate
+Sequence: crop -> jpeg
+=====================================================================================
+
+=================================================================
+CONDITION: c2_crop_jpeg_moderate
+=================================================================
+Parameters: {'experiment': 'combined_degradation', 'combination_id': 'C2', 'severity': 'moderate', 'operation_sequence': 'crop -> jpeg', 'operations': [('crop', {'retained_area': 0.75}), ('jpeg', {'quality': 70})], 'number_of_operations': 2, 'experimental_scope': 'original_plan', 'quality_metrics_reason': 'Disabled due to spatial misalignment', 'reference_format': 'JPEG', 'reference_quality': 96, 'intermediate_image_size': 256, 'output_image_size': 256, 'webp_library_version': '1.6.0'}
+Test manifest identity verified.
+Batch 10/52 | Elapsed: 1.4s
+Batch 20/52 | Elapsed: 2.7s
+Batch 30/52 | Elapsed: 3.9s
+Batch 40/52 | Elapsed: 5.2s
+Batch 50/52 | Elapsed: 6.4s
+Batch 52/52 | Elapsed: 6.6s
+
+CONDITION RESULTS
+accuracy                    : 0.712103
+precision                   : 0.986063
+recall                      : 0.377333
+f1                          : 0.545805
+roc_auc                     : 0.967684
+specificity                 : 0.995485
+fpr                         : 0.004515
+fnr                         : 0.622667
+roc_auc_drop                : 0.028796
+accuracy_drop               : 0.264059
+f1_drop                     : 0.428486
+
+Image quality:
+Mean finite PSNR: None
+Mean SSIM: None
+
+Prediction flip analysis:
+correct_to_correct          : 1140
+correct_to_incorrect        : 457
+incorrect_to_correct        : 25
+incorrect_to_incorrect      : 14
+
+Saved files:
+/mnt/vstor/courses/csds465/kxd457/Final_project/results/robustness/predictions/c2_crop_jpeg_moderate.csv
+/mnt/vstor/courses/csds465/kxd457/Final_project/results/robustness/metrics/c2_crop_jpeg_moderate.json
+
+Condition completed in 6.62s
+
+Completed conditions: 5/27
+Total elapsed time: 1.75 minutes
+
+=====================================================================================
+Experiment 6/27
+Combination: C2
+Severity: severe
+Sequence: crop -> jpeg
+=====================================================================================
+
+=================================================================
+CONDITION: c2_crop_jpeg_severe
+=================================================================
+Parameters: {'experiment': 'combined_degradation', 'combination_id': 'C2', 'severity': 'severe', 'operation_sequence': 'crop -> jpeg', 'operations': [('crop', {'retained_area': 0.6}), ('jpeg', {'quality': 30})], 'number_of_operations': 2, 'experimental_scope': 'original_plan', 'quality_metrics_reason': 'Disabled due to spatial misalignment', 'reference_format': 'JPEG', 'reference_quality': 96, 'intermediate_image_size': 256, 'output_image_size': 256, 'webp_library_version': '1.6.0'}
+Test manifest identity verified.
+Batch 10/52 | Elapsed: 1.4s
+Batch 20/52 | Elapsed: 2.6s
+Batch 30/52 | Elapsed: 3.9s
+Batch 40/52 | Elapsed: 5.1s
+Batch 50/52 | Elapsed: 6.3s
+Batch 52/52 | Elapsed: 6.5s
+
+CONDITION RESULTS
+accuracy                    : 0.554401
+precision                   : 1.000000
+recall                      : 0.028000
+f1                          : 0.054475
+roc_auc                     : 0.877928
+specificity                 : 1.000000
+fpr                         : 0.000000
+fnr                         : 0.972000
+roc_auc_drop                : 0.118552
+accuracy_drop               : 0.421760
+f1_drop                     : 0.919817
+
+Image quality:
+Mean finite PSNR: None
+Mean SSIM: None
+
+Prediction flip analysis:
+correct_to_correct          : 879
+correct_to_incorrect        : 718
+incorrect_to_correct        : 28
+incorrect_to_incorrect      : 11
+
+Saved files:
+/mnt/vstor/courses/csds465/kxd457/Final_project/results/robustness/predictions/c2_crop_jpeg_severe.csv
+/mnt/vstor/courses/csds465/kxd457/Final_project/results/robustness/metrics/c2_crop_jpeg_severe.json
+
+Condition completed in 6.50s
+
+Completed conditions: 6/27
+Total elapsed time: 1.86 minutes
+
+=====================================================================================
+Experiment 7/27
+Combination: C3
+Severity: light
+Sequence: blur -> jpeg
+=====================================================================================
+
+=================================================================
+CONDITION: c3_blur_jpeg_light
+=================================================================
+Parameters: {'experiment': 'combined_degradation', 'combination_id': 'C3', 'severity': 'light', 'operation_sequence': 'blur -> jpeg', 'operations': [('blur', {'sigma': 0.5}), ('jpeg', {'quality': 90})], 'number_of_operations': 2, 'experimental_scope': 'original_plan', 'quality_metrics_reason': 'Spatially aligned', 'reference_format': 'JPEG', 'reference_quality': 96, 'intermediate_image_size': 256, 'output_image_size': 256, 'webp_library_version': '1.6.0'}
+Test manifest identity verified.
+Batch 10/52 | Elapsed: 6.1s
+Batch 20/52 | Elapsed: 11.9s
+Batch 30/52 | Elapsed: 17.9s
+Batch 40/52 | Elapsed: 23.8s
+Batch 50/52 | Elapsed: 29.7s
+Batch 52/52 | Elapsed: 30.5s
+
+CONDITION RESULTS
+accuracy                    : 0.952934
+precision                   : 0.965422
+recall                      : 0.930667
+f1                          : 0.947726
+roc_auc                     : 0.992310
+specificity                 : 0.971783
+fpr                         : 0.028217
+fnr                         : 0.069333
+roc_auc_drop                : 0.004170
+accuracy_drop               : 0.023227
+f1_drop                     : 0.026566
+
+Image quality:
+Mean finite PSNR: 34.14151629248026
+Mean SSIM: 0.9479124741954095
+
+Prediction flip analysis:
+correct_to_correct          : 1546
+correct_to_incorrect        : 51
+incorrect_to_correct        : 13
+incorrect_to_incorrect      : 26
+
+Saved files:
+/mnt/vstor/courses/csds465/kxd457/Final_project/results/robustness/predictions/c3_blur_jpeg_light.csv
+/mnt/vstor/courses/csds465/kxd457/Final_project/results/robustness/metrics/c3_blur_jpeg_light.json
+
+Condition completed in 30.58s
+
+Completed conditions: 7/27
+Total elapsed time: 2.37 minutes
+
+=====================================================================================
+Experiment 8/27
+Combination: C3
+Severity: moderate
+Sequence: blur -> jpeg
+=====================================================================================
+
+=================================================================
+CONDITION: c3_blur_jpeg_moderate
+=================================================================
+Parameters: {'experiment': 'combined_degradation', 'combination_id': 'C3', 'severity': 'moderate', 'operation_sequence': 'blur -> jpeg', 'operations': [('blur', {'sigma': 1.0}), ('jpeg', {'quality': 70})], 'number_of_operations': 2, 'experimental_scope': 'original_plan', 'quality_metrics_reason': 'Spatially aligned', 'reference_format': 'JPEG', 'reference_quality': 96, 'intermediate_image_size': 256, 'output_image_size': 256, 'webp_library_version': '1.6.0'}
+Test manifest identity verified.
+Batch 10/52 | Elapsed: 6.2s
+Batch 20/52 | Elapsed: 12.2s
+Batch 30/52 | Elapsed: 18.1s
+Batch 40/52 | Elapsed: 24.0s
+Batch 50/52 | Elapsed: 29.9s
+Batch 52/52 | Elapsed: 30.6s
+
+CONDITION RESULTS
+accuracy                    : 0.626528
+precision                   : 0.986014
+recall                      : 0.188000
+f1                          : 0.315789
+roc_auc                     : 0.951809
+specificity                 : 0.997743
+fpr                         : 0.002257
+fnr                         : 0.812000
+roc_auc_drop                : 0.044671
+accuracy_drop               : 0.349633
+f1_drop                     : 0.658502
+
+Image quality:
+Mean finite PSNR: 27.316975591157004
+Mean SSIM: 0.8135163459807127
+
+Prediction flip analysis:
+correct_to_correct          : 998
+correct_to_incorrect        : 599
+incorrect_to_correct        : 27
+incorrect_to_incorrect      : 12
+
+Saved files:
+/mnt/vstor/courses/csds465/kxd457/Final_project/results/robustness/predictions/c3_blur_jpeg_moderate.csv
+/mnt/vstor/courses/csds465/kxd457/Final_project/results/robustness/metrics/c3_blur_jpeg_moderate.json
+
+Condition completed in 30.63s
+
+Completed conditions: 8/27
+Total elapsed time: 2.88 minutes
+
+=====================================================================================
+Experiment 9/27
+Combination: C3
+Severity: severe
+Sequence: blur -> jpeg
+=====================================================================================
+
+=================================================================
+CONDITION: c3_blur_jpeg_severe
+=================================================================
+Parameters: {'experiment': 'combined_degradation', 'combination_id': 'C3', 'severity': 'severe', 'operation_sequence': 'blur -> jpeg', 'operations': [('blur', {'sigma': 2.0}), ('jpeg', {'quality': 30})], 'number_of_operations': 2, 'experimental_scope': 'original_plan', 'quality_metrics_reason': 'Spatially aligned', 'reference_format': 'JPEG', 'reference_quality': 96, 'intermediate_image_size': 256, 'output_image_size': 256, 'webp_library_version': '1.6.0'}
+Test manifest identity verified.
+Batch 10/52 | Elapsed: 6.8s
+Batch 20/52 | Elapsed: 13.2s
+Batch 30/52 | Elapsed: 19.6s
+Batch 40/52 | Elapsed: 26.1s
+Batch 50/52 | Elapsed: 32.5s
+Batch 52/52 | Elapsed: 33.7s
+
+CONDITION RESULTS
+accuracy                    : 0.542787
+precision                   : 1.000000
+recall                      : 0.002667
+f1                          : 0.005319
+roc_auc                     : 0.809246
+specificity                 : 1.000000
+fpr                         : 0.000000
+fnr                         : 0.997333
+roc_auc_drop                : 0.187234
+accuracy_drop               : 0.433374
+f1_drop                     : 0.968972
+
+Image quality:
+Mean finite PSNR: 23.605876431462566
+Mean SSIM: 0.6424447728076739
+
+Prediction flip analysis:
+correct_to_correct          : 860
+correct_to_incorrect        : 737
+incorrect_to_correct        : 28
+incorrect_to_incorrect      : 11
+
+Saved files:
+/mnt/vstor/courses/csds465/kxd457/Final_project/results/robustness/predictions/c3_blur_jpeg_severe.csv
+/mnt/vstor/courses/csds465/kxd457/Final_project/results/robustness/metrics/c3_blur_jpeg_severe.json
+
+Condition completed in 33.70s
+
+Completed conditions: 9/27
+Total elapsed time: 3.44 minutes
+
+=====================================================================================
+Experiment 10/27
+Combination: C4
+Severity: light
+Sequence: resize -> blur
+=====================================================================================
+
+=================================================================
+CONDITION: c4_resize_blur_light
+=================================================================
+Parameters: {'experiment': 'combined_degradation', 'combination_id': 'C4', 'severity': 'light', 'operation_sequence': 'resize -> blur', 'operations': [('resize', {'scale': 0.75, 'interpolation': 'bilinear'}), ('blur', {'sigma': 0.5})], 'number_of_operations': 2, 'experimental_scope': 'original_plan', 'quality_metrics_reason': 'Spatially aligned', 'reference_format': 'JPEG', 'reference_quality': 96, 'intermediate_image_size': 256, 'output_image_size': 256, 'webp_library_version': '1.6.0'}
+Test manifest identity verified.
+Batch 10/52 | Elapsed: 6.2s
+Batch 20/52 | Elapsed: 12.1s
+Batch 30/52 | Elapsed: 18.2s
+Batch 40/52 | Elapsed: 24.2s
+Batch 50/52 | Elapsed: 30.2s
+Batch 52/52 | Elapsed: 31.1s
+
+CONDITION RESULTS
+accuracy                    : 0.938875
+precision                   : 0.938005
+recall                      : 0.928000
+f1                          : 0.932976
+roc_auc                     : 0.987360
+specificity                 : 0.948081
+fpr                         : 0.051919
+fnr                         : 0.072000
+roc_auc_drop                : 0.009120
+accuracy_drop               : 0.037286
+f1_drop                     : 0.041315
+
+Image quality:
+Mean finite PSNR: 29.72932255520142
+Mean SSIM: 0.8953397840892926
+
+Prediction flip analysis:
+correct_to_correct          : 1526
+correct_to_incorrect        : 71
+incorrect_to_correct        : 10
+incorrect_to_incorrect      : 29
+
+Saved files:
+/mnt/vstor/courses/csds465/kxd457/Final_project/results/robustness/predictions/c4_resize_blur_light.csv
+/mnt/vstor/courses/csds465/kxd457/Final_project/results/robustness/metrics/c4_resize_blur_light.json
+
+Condition completed in 31.19s
+
+Completed conditions: 10/27
+Total elapsed time: 3.96 minutes
+
+=====================================================================================
+Experiment 11/27
+Combination: C4
+Severity: moderate
+Sequence: resize -> blur
+=====================================================================================
+
+=================================================================
+CONDITION: c4_resize_blur_moderate
+=================================================================
+Parameters: {'experiment': 'combined_degradation', 'combination_id': 'C4', 'severity': 'moderate', 'operation_sequence': 'resize -> blur', 'operations': [('resize', {'scale': 0.5, 'interpolation': 'bilinear'}), ('blur', {'sigma': 1.0})], 'number_of_operations': 2, 'experimental_scope': 'original_plan', 'quality_metrics_reason': 'Spatially aligned', 'reference_format': 'JPEG', 'reference_quality': 96, 'intermediate_image_size': 256, 'output_image_size': 256, 'webp_library_version': '1.6.0'}
+Test manifest identity verified.
+Batch 10/52 | Elapsed: 6.1s
+Batch 20/52 | Elapsed: 12.2s
+Batch 30/52 | Elapsed: 18.1s
+Batch 40/52 | Elapsed: 24.1s
+Batch 50/52 | Elapsed: 30.1s
+Batch 52/52 | Elapsed: 30.9s
+
+CONDITION RESULTS
+accuracy                    : 0.784230
+precision                   : 0.982968
+recall                      : 0.538667
+f1                          : 0.695952
+roc_auc                     : 0.968370
+specificity                 : 0.992099
+fpr                         : 0.007901
+fnr                         : 0.461333
+roc_auc_drop                : 0.028110
+accuracy_drop               : 0.191932
+f1_drop                     : 0.278340
+
+Image quality:
+Mean finite PSNR: 25.694227480514844
+Mean SSIM: 0.7601865124011791
+
+Prediction flip analysis:
+correct_to_correct          : 1259
+correct_to_incorrect        : 338
+incorrect_to_correct        : 24
+incorrect_to_incorrect      : 15
+
+Saved files:
+/mnt/vstor/courses/csds465/kxd457/Final_project/results/robustness/predictions/c4_resize_blur_moderate.csv
+/mnt/vstor/courses/csds465/kxd457/Final_project/results/robustness/metrics/c4_resize_blur_moderate.json
+
+Condition completed in 30.90s
+
+Completed conditions: 11/27
+Total elapsed time: 4.48 minutes
+
+=====================================================================================
+Experiment 12/27
+Combination: C4
+Severity: severe
+Sequence: resize -> blur
+=====================================================================================
+
+=================================================================
+CONDITION: c4_resize_blur_severe
+=================================================================
+Parameters: {'experiment': 'combined_degradation', 'combination_id': 'C4', 'severity': 'severe', 'operation_sequence': 'resize -> blur', 'operations': [('resize', {'scale': 0.25, 'interpolation': 'bilinear'}), ('blur', {'sigma': 2.0})], 'number_of_operations': 2, 'experimental_scope': 'original_plan', 'quality_metrics_reason': 'Spatially aligned', 'reference_format': 'JPEG', 'reference_quality': 96, 'intermediate_image_size': 256, 'output_image_size': 256, 'webp_library_version': '1.6.0'}
+Test manifest identity verified.
+Batch 10/52 | Elapsed: 6.7s
+Batch 20/52 | Elapsed: 13.2s
+Batch 30/52 | Elapsed: 19.6s
+Batch 40/52 | Elapsed: 26.1s
+Batch 50/52 | Elapsed: 32.5s
+Batch 52/52 | Elapsed: 33.7s
+
+CONDITION RESULTS
+accuracy                    : 0.633863
+precision                   : 0.974843
+recall                      : 0.206667
+f1                          : 0.341034
+roc_auc                     : 0.898650
+specificity                 : 0.995485
+fpr                         : 0.004515
+fnr                         : 0.793333
+roc_auc_drop                : 0.097830
+accuracy_drop               : 0.342298
+f1_drop                     : 0.633257
+
+Image quality:
+Mean finite PSNR: 22.457021576604415
+Mean SSIM: 0.5948176305125003
+
+Prediction flip analysis:
+correct_to_correct          : 1010
+correct_to_incorrect        : 587
+incorrect_to_correct        : 27
+incorrect_to_incorrect      : 12
+
+Saved files:
+/mnt/vstor/courses/csds465/kxd457/Final_project/results/robustness/predictions/c4_resize_blur_severe.csv
+/mnt/vstor/courses/csds465/kxd457/Final_project/results/robustness/metrics/c4_resize_blur_severe.json
+
+Condition completed in 33.75s
+
+Completed conditions: 12/27
+Total elapsed time: 5.04 minutes
+
+=====================================================================================
+Experiment 13/27
+Combination: C5
+Severity: light
+Sequence: crop -> resize -> jpeg
+=====================================================================================
+
+=================================================================
+CONDITION: c5_crop_resize_jpeg_light
+=================================================================
+Parameters: {'experiment': 'combined_degradation', 'combination_id': 'C5', 'severity': 'light', 'operation_sequence': 'crop -> resize -> jpeg', 'operations': [('crop', {'retained_area': 0.9}), ('resize', {'scale': 0.75, 'interpolation': 'bilinear'}), ('jpeg', {'quality': 90})], 'number_of_operations': 3, 'experimental_scope': 'original_plan', 'quality_metrics_reason': 'Disabled due to spatial misalignment', 'reference_format': 'JPEG', 'reference_quality': 96, 'intermediate_image_size': 256, 'output_image_size': 256, 'webp_library_version': '1.6.0'}
+Test manifest identity verified.
+Batch 10/52 | Elapsed: 1.7s
+Batch 20/52 | Elapsed: 3.3s
+Batch 30/52 | Elapsed: 4.9s
+Batch 40/52 | Elapsed: 6.5s
+Batch 50/52 | Elapsed: 8.1s
+Batch 52/52 | Elapsed: 8.4s
+
+CONDITION RESULTS
+accuracy                    : 0.881418
+precision                   : 0.979310
+recall                      : 0.757333
+f1                          : 0.854135
+roc_auc                     : 0.987035
+specificity                 : 0.986456
+fpr                         : 0.013544
+fnr                         : 0.242667
+roc_auc_drop                : 0.009445
+accuracy_drop               : 0.094743
+f1_drop                     : 0.120156
+
+Image quality:
+Mean finite PSNR: None
+Mean SSIM: None
+
+Prediction flip analysis:
+correct_to_correct          : 1423
+correct_to_incorrect        : 174
+incorrect_to_correct        : 19
+incorrect_to_incorrect      : 20
+
+Saved files:
+/mnt/vstor/courses/csds465/kxd457/Final_project/results/robustness/predictions/c5_crop_resize_jpeg_light.csv
+/mnt/vstor/courses/csds465/kxd457/Final_project/results/robustness/metrics/c5_crop_resize_jpeg_light.json
+
+Condition completed in 8.44s
+
+Completed conditions: 13/27
+Total elapsed time: 5.19 minutes
+
+=====================================================================================
+Experiment 14/27
+Combination: C5
+Severity: moderate
+Sequence: crop -> resize -> jpeg
+=====================================================================================
+
+=================================================================
+CONDITION: c5_crop_resize_jpeg_moderate
+=================================================================
+Parameters: {'experiment': 'combined_degradation', 'combination_id': 'C5', 'severity': 'moderate', 'operation_sequence': 'crop -> resize -> jpeg', 'operations': [('crop', {'retained_area': 0.75}), ('resize', {'scale': 0.5, 'interpolation': 'bilinear'}), ('jpeg', {'quality': 70})], 'number_of_operations': 3, 'experimental_scope': 'original_plan', 'quality_metrics_reason': 'Disabled due to spatial misalignment', 'reference_format': 'JPEG', 'reference_quality': 96, 'intermediate_image_size': 256, 'output_image_size': 256, 'webp_library_version': '1.6.0'}
+Test manifest identity verified.
+Batch 10/52 | Elapsed: 1.6s
+Batch 20/52 | Elapsed: 3.2s
+Batch 30/52 | Elapsed: 4.6s
+Batch 40/52 | Elapsed: 6.1s
+Batch 50/52 | Elapsed: 7.6s
+Batch 52/52 | Elapsed: 7.9s
+
+CONDITION RESULTS
+accuracy                    : 0.592910
+precision                   : 0.988372
+recall                      : 0.113333
+f1                          : 0.203349
+roc_auc                     : 0.933857
+specificity                 : 0.998871
+fpr                         : 0.001129
+fnr                         : 0.886667
+roc_auc_drop                : 0.062623
+accuracy_drop               : 0.383252
+f1_drop                     : 0.770942
+
+Image quality:
+Mean finite PSNR: None
+Mean SSIM: None
+
+Prediction flip analysis:
+correct_to_correct          : 942
+correct_to_incorrect        : 655
+incorrect_to_correct        : 28
+incorrect_to_incorrect      : 11
+
+Saved files:
+/mnt/vstor/courses/csds465/kxd457/Final_project/results/robustness/predictions/c5_crop_resize_jpeg_moderate.csv
+/mnt/vstor/courses/csds465/kxd457/Final_project/results/robustness/metrics/c5_crop_resize_jpeg_moderate.json
+
+Condition completed in 7.90s
+
+Completed conditions: 14/27
+Total elapsed time: 5.32 minutes
+
+=====================================================================================
+Experiment 15/27
+Combination: C5
+Severity: severe
+Sequence: crop -> resize -> jpeg
+=====================================================================================
+
+=================================================================
+CONDITION: c5_crop_resize_jpeg_severe
+=================================================================
+Parameters: {'experiment': 'combined_degradation', 'combination_id': 'C5', 'severity': 'severe', 'operation_sequence': 'crop -> resize -> jpeg', 'operations': [('crop', {'retained_area': 0.6}), ('resize', {'scale': 0.25, 'interpolation': 'bilinear'}), ('jpeg', {'quality': 30})], 'number_of_operations': 3, 'experimental_scope': 'original_plan', 'quality_metrics_reason': 'Disabled due to spatial misalignment', 'reference_format': 'JPEG', 'reference_quality': 96, 'intermediate_image_size': 256, 'output_image_size': 256, 'webp_library_version': '1.6.0'}
+Test manifest identity verified.
+Batch 10/52 | Elapsed: 1.6s
+Batch 20/52 | Elapsed: 3.0s
+Batch 30/52 | Elapsed: 4.4s
+Batch 40/52 | Elapsed: 5.8s
+Batch 50/52 | Elapsed: 7.2s
+Batch 52/52 | Elapsed: 7.4s
+
+CONDITION RESULTS
+accuracy                    : 0.542787
+precision                   : 1.000000
+recall                      : 0.002667
+f1                          : 0.005319
+roc_auc                     : 0.775499
+specificity                 : 1.000000
+fpr                         : 0.000000
+fnr                         : 0.997333
+roc_auc_drop                : 0.220981
+accuracy_drop               : 0.433374
+f1_drop                     : 0.968972
+
+Image quality:
+Mean finite PSNR: None
+Mean SSIM: None
+
+Prediction flip analysis:
+correct_to_correct          : 860
+correct_to_incorrect        : 737
+incorrect_to_correct        : 28
+incorrect_to_incorrect      : 11
+
+Saved files:
+/mnt/vstor/courses/csds465/kxd457/Final_project/results/robustness/predictions/c5_crop_resize_jpeg_severe.csv
+/mnt/vstor/courses/csds465/kxd457/Final_project/results/robustness/metrics/c5_crop_resize_jpeg_severe.json
+
+Condition completed in 7.44s
+
+Completed conditions: 15/27
+Total elapsed time: 5.44 minutes
+
+=====================================================================================
+Experiment 16/27
+Combination: C6
+Severity: light
+Sequence: blur -> resize -> jpeg
+=====================================================================================
+
+=================================================================
+CONDITION: c6_blur_resize_jpeg_light
+=================================================================
+Parameters: {'experiment': 'combined_degradation', 'combination_id': 'C6', 'severity': 'light', 'operation_sequence': 'blur -> resize -> jpeg', 'operations': [('blur', {'sigma': 0.5}), ('resize', {'scale': 0.75, 'interpolation': 'bilinear'}), ('jpeg', {'quality': 90})], 'number_of_operations': 3, 'experimental_scope': 'original_plan', 'quality_metrics_reason': 'Spatially aligned', 'reference_format': 'JPEG', 'reference_quality': 96, 'intermediate_image_size': 256, 'output_image_size': 256, 'webp_library_version': '1.6.0'}
+Test manifest identity verified.
+Batch 10/52 | Elapsed: 6.3s
+Batch 20/52 | Elapsed: 12.6s
+Batch 30/52 | Elapsed: 18.9s
+Batch 40/52 | Elapsed: 25.1s
+Batch 50/52 | Elapsed: 31.3s
+Batch 52/52 | Elapsed: 31.9s
+
+CONDITION RESULTS
+accuracy                    : 0.868582
+precision                   : 0.985481
+recall                      : 0.724000
+f1                          : 0.834743
+roc_auc                     : 0.986167
+specificity                 : 0.990971
+fpr                         : 0.009029
+fnr                         : 0.276000
+roc_auc_drop                : 0.010313
+accuracy_drop               : 0.107579
+f1_drop                     : 0.139549
+
+Image quality:
+Mean finite PSNR: 29.302563955699085
+Mean SSIM: 0.8776122473499509
+
+Prediction flip analysis:
+correct_to_correct          : 1399
+correct_to_incorrect        : 198
+incorrect_to_correct        : 22
+incorrect_to_incorrect      : 17
+
+Saved files:
+/mnt/vstor/courses/csds465/kxd457/Final_project/results/robustness/predictions/c6_blur_resize_jpeg_light.csv
+/mnt/vstor/courses/csds465/kxd457/Final_project/results/robustness/metrics/c6_blur_resize_jpeg_light.json
+
+Condition completed in 31.95s
+
+Completed conditions: 16/27
+Total elapsed time: 5.98 minutes
+
+=====================================================================================
+Experiment 17/27
+Combination: C6
+Severity: moderate
+Sequence: blur -> resize -> jpeg
+=====================================================================================
+
+=================================================================
+CONDITION: c6_blur_resize_jpeg_moderate
+=================================================================
+Parameters: {'experiment': 'combined_degradation', 'combination_id': 'C6', 'severity': 'moderate', 'operation_sequence': 'blur -> resize -> jpeg', 'operations': [('blur', {'sigma': 1.0}), ('resize', {'scale': 0.5, 'interpolation': 'bilinear'}), ('jpeg', {'quality': 70})], 'number_of_operations': 3, 'experimental_scope': 'original_plan', 'quality_metrics_reason': 'Spatially aligned', 'reference_format': 'JPEG', 'reference_quality': 96, 'intermediate_image_size': 256, 'output_image_size': 256, 'webp_library_version': '1.6.0'}
+Test manifest identity verified.
+Batch 10/52 | Elapsed: 6.3s
+Batch 20/52 | Elapsed: 12.4s
+Batch 30/52 | Elapsed: 18.7s
+Batch 40/52 | Elapsed: 24.8s
+Batch 50/52 | Elapsed: 30.9s
+Batch 52/52 | Elapsed: 32.0s
+
+CONDITION RESULTS
+accuracy                    : 0.578240
+precision                   : 0.983871
+recall                      : 0.081333
+f1                          : 0.150246
+roc_auc                     : 0.930163
+specificity                 : 0.998871
+fpr                         : 0.001129
+fnr                         : 0.918667
+roc_auc_drop                : 0.066318
+accuracy_drop               : 0.397922
+f1_drop                     : 0.824045
+
+Image quality:
+Mean finite PSNR: 25.475732112817305
+Mean SSIM: 0.741617075756786
+
+Prediction flip analysis:
+correct_to_correct          : 918
+correct_to_incorrect        : 679
+incorrect_to_correct        : 28
+incorrect_to_incorrect      : 11
+
+Saved files:
+/mnt/vstor/courses/csds465/kxd457/Final_project/results/robustness/predictions/c6_blur_resize_jpeg_moderate.csv
+/mnt/vstor/courses/csds465/kxd457/Final_project/results/robustness/metrics/c6_blur_resize_jpeg_moderate.json
+
+Condition completed in 32.05s
+
+Completed conditions: 17/27
+Total elapsed time: 6.51 minutes
+
+=====================================================================================
+Experiment 18/27
+Combination: C6
+Severity: severe
+Sequence: blur -> resize -> jpeg
+=====================================================================================
+
+=================================================================
+CONDITION: c6_blur_resize_jpeg_severe
+=================================================================
+Parameters: {'experiment': 'combined_degradation', 'combination_id': 'C6', 'severity': 'severe', 'operation_sequence': 'blur -> resize -> jpeg', 'operations': [('blur', {'sigma': 2.0}), ('resize', {'scale': 0.25, 'interpolation': 'bilinear'}), ('jpeg', {'quality': 30})], 'number_of_operations': 3, 'experimental_scope': 'original_plan', 'quality_metrics_reason': 'Spatially aligned', 'reference_format': 'JPEG', 'reference_quality': 96, 'intermediate_image_size': 256, 'output_image_size': 256, 'webp_library_version': '1.6.0'}
+Test manifest identity verified.
+Batch 10/52 | Elapsed: 6.9s
+Batch 20/52 | Elapsed: 13.4s
+Batch 30/52 | Elapsed: 20.1s
+Batch 40/52 | Elapsed: 26.8s
+Batch 50/52 | Elapsed: 33.4s
+Batch 52/52 | Elapsed: 34.6s
+
+CONDITION RESULTS
+accuracy                    : 0.542176
+precision                   : 1.000000
+recall                      : 0.001333
+f1                          : 0.002663
+roc_auc                     : 0.770479
+specificity                 : 1.000000
+fpr                         : 0.000000
+fnr                         : 0.998667
+roc_auc_drop                : 0.226002
+accuracy_drop               : 0.433985
+f1_drop                     : 0.971628
+
+Image quality:
+Mean finite PSNR: 22.26770491892827
+Mean SSIM: 0.5715842478189952
+
+Prediction flip analysis:
+correct_to_correct          : 859
+correct_to_incorrect        : 738
+incorrect_to_correct        : 28
+incorrect_to_incorrect      : 11
+
+Saved files:
+/mnt/vstor/courses/csds465/kxd457/Final_project/results/robustness/predictions/c6_blur_resize_jpeg_severe.csv
+/mnt/vstor/courses/csds465/kxd457/Final_project/results/robustness/metrics/c6_blur_resize_jpeg_severe.json
+
+Condition completed in 34.65s
+
+Completed conditions: 18/27
+Total elapsed time: 7.09 minutes
+
+=====================================================================================
+Experiment 19/27
+Combination: C7
+Severity: light
+Sequence: resize -> webp
+=====================================================================================
+
+=================================================================
+CONDITION: c7_resize_webp_light
+=================================================================
+Parameters: {'experiment': 'combined_degradation', 'combination_id': 'C7', 'severity': 'light', 'operation_sequence': 'resize -> webp', 'operations': [('resize', {'scale': 0.75, 'interpolation': 'bilinear'}), ('webp', {'quality': 90})], 'number_of_operations': 2, 'experimental_scope': 'supplementary_exploratory', 'quality_metrics_reason': 'Spatially aligned', 'reference_format': 'JPEG', 'reference_quality': 96, 'intermediate_image_size': 256, 'output_image_size': 256, 'webp_library_version': '1.6.0'}
+Test manifest identity verified.
+Batch 10/52 | Elapsed: 7.4s
+Batch 20/52 | Elapsed: 14.6s
+Batch 30/52 | Elapsed: 21.9s
+Batch 40/52 | Elapsed: 29.1s
+Batch 50/52 | Elapsed: 36.3s
+Batch 52/52 | Elapsed: 37.5s
+
+CONDITION RESULTS
+accuracy                    : 0.850856
+precision                   : 0.980989
+recall                      : 0.688000
+f1                          : 0.808777
+roc_auc                     : 0.980691
+specificity                 : 0.988713
+fpr                         : 0.011287
+fnr                         : 0.312000
+roc_auc_drop                : 0.015789
+accuracy_drop               : 0.125306
+f1_drop                     : 0.165514
+
+Image quality:
+Mean finite PSNR: 29.918231342832065
+Mean SSIM: 0.8906764645933939
+
+Prediction flip analysis:
+correct_to_correct          : 1371
+correct_to_incorrect        : 226
+incorrect_to_correct        : 21
+incorrect_to_incorrect      : 18
+
+Saved files:
+/mnt/vstor/courses/csds465/kxd457/Final_project/results/robustness/predictions/c7_resize_webp_light.csv
+/mnt/vstor/courses/csds465/kxd457/Final_project/results/robustness/metrics/c7_resize_webp_light.json
+
+Condition completed in 37.58s
+
+Completed conditions: 19/27
+Total elapsed time: 7.72 minutes
+
+=====================================================================================
+Experiment 20/27
+Combination: C7
+Severity: moderate
+Sequence: resize -> webp
+=====================================================================================
+
+=================================================================
+CONDITION: c7_resize_webp_moderate
+=================================================================
+Parameters: {'experiment': 'combined_degradation', 'combination_id': 'C7', 'severity': 'moderate', 'operation_sequence': 'resize -> webp', 'operations': [('resize', {'scale': 0.5, 'interpolation': 'bilinear'}), ('webp', {'quality': 70})], 'number_of_operations': 2, 'experimental_scope': 'supplementary_exploratory', 'quality_metrics_reason': 'Spatially aligned', 'reference_format': 'JPEG', 'reference_quality': 96, 'intermediate_image_size': 256, 'output_image_size': 256, 'webp_library_version': '1.6.0'}
+Test manifest identity verified.
+Batch 10/52 | Elapsed: 7.1s
+Batch 20/52 | Elapsed: 14.0s
+Batch 30/52 | Elapsed: 20.8s
+Batch 40/52 | Elapsed: 27.6s
+Batch 50/52 | Elapsed: 34.4s
+Batch 52/52 | Elapsed: 35.4s
+
+CONDITION RESULTS
+accuracy                    : 0.577628
+precision                   : 1.000000
+recall                      : 0.078667
+f1                          : 0.145859
+roc_auc                     : 0.900331
+specificity                 : 1.000000
+fpr                         : 0.000000
+fnr                         : 0.921333
+roc_auc_drop                : 0.096149
+accuracy_drop               : 0.398533
+f1_drop                     : 0.828432
+
+Image quality:
+Mean finite PSNR: 26.396058528436573
+Mean SSIM: 0.7742822100167854
+
+Prediction flip analysis:
+correct_to_correct          : 917
+correct_to_incorrect        : 680
+incorrect_to_correct        : 28
+incorrect_to_incorrect      : 11
+
+Saved files:
+/mnt/vstor/courses/csds465/kxd457/Final_project/results/robustness/predictions/c7_resize_webp_moderate.csv
+/mnt/vstor/courses/csds465/kxd457/Final_project/results/robustness/metrics/c7_resize_webp_moderate.json
+
+Condition completed in 35.41s
+
+Completed conditions: 20/27
+Total elapsed time: 8.31 minutes
+
+=====================================================================================
+Experiment 21/27
+Combination: C7
+Severity: severe
+Sequence: resize -> webp
+=====================================================================================
+
+=================================================================
+CONDITION: c7_resize_webp_severe
+=================================================================
+Parameters: {'experiment': 'combined_degradation', 'combination_id': 'C7', 'severity': 'severe', 'operation_sequence': 'resize -> webp', 'operations': [('resize', {'scale': 0.25, 'interpolation': 'bilinear'}), ('webp', {'quality': 30})], 'number_of_operations': 2, 'experimental_scope': 'supplementary_exploratory', 'quality_metrics_reason': 'Spatially aligned', 'reference_format': 'JPEG', 'reference_quality': 96, 'intermediate_image_size': 256, 'output_image_size': 256, 'webp_library_version': '1.6.0'}
+Test manifest identity verified.
+Batch 10/52 | Elapsed: 6.8s
+Batch 20/52 | Elapsed: 13.4s
+Batch 30/52 | Elapsed: 20.0s
+Batch 40/52 | Elapsed: 26.6s
+Batch 50/52 | Elapsed: 33.4s
+Batch 52/52 | Elapsed: 34.2s
+
+CONDITION RESULTS
+accuracy                    : 0.555623
+precision                   : 1.000000
+recall                      : 0.030667
+f1                          : 0.059508
+roc_auc                     : 0.848587
+specificity                 : 1.000000
+fpr                         : 0.000000
+fnr                         : 0.969333
+roc_auc_drop                : 0.147893
+accuracy_drop               : 0.420538
+f1_drop                     : 0.914783
+
+Image quality:
+Mean finite PSNR: 23.02338711241019
+Mean SSIM: 0.6116837190169043
+
+Prediction flip analysis:
+correct_to_correct          : 881
+correct_to_incorrect        : 716
+incorrect_to_correct        : 28
+incorrect_to_incorrect      : 11
+
+Saved files:
+/mnt/vstor/courses/csds465/kxd457/Final_project/results/robustness/predictions/c7_resize_webp_severe.csv
+/mnt/vstor/courses/csds465/kxd457/Final_project/results/robustness/metrics/c7_resize_webp_severe.json
+
+Condition completed in 34.29s
+
+Completed conditions: 21/27
+Total elapsed time: 8.88 minutes
+
+=====================================================================================
+Experiment 22/27
+Combination: C8
+Severity: light
+Sequence: crop -> webp
+=====================================================================================
+
+=================================================================
+CONDITION: c8_crop_webp_light
+=================================================================
+Parameters: {'experiment': 'combined_degradation', 'combination_id': 'C8', 'severity': 'light', 'operation_sequence': 'crop -> webp', 'operations': [('crop', {'retained_area': 0.9}), ('webp', {'quality': 90})], 'number_of_operations': 2, 'experimental_scope': 'supplementary_exploratory', 'quality_metrics_reason': 'Disabled due to spatial misalignment', 'reference_format': 'JPEG', 'reference_quality': 96, 'intermediate_image_size': 256, 'output_image_size': 256, 'webp_library_version': '1.6.0'}
+Test manifest identity verified.
+Batch 10/52 | Elapsed: 3.2s
+Batch 20/52 | Elapsed: 6.1s
+Batch 30/52 | Elapsed: 9.1s
+Batch 40/52 | Elapsed: 12.2s
+Batch 50/52 | Elapsed: 15.1s
+Batch 52/52 | Elapsed: 15.7s
+
+CONDITION RESULTS
+accuracy                    : 0.942543
+precision                   : 0.956825
+recall                      : 0.916000
+f1                          : 0.935967
+roc_auc                     : 0.988242
+specificity                 : 0.965011
+fpr                         : 0.034989
+fnr                         : 0.084000
+roc_auc_drop                : 0.008238
+accuracy_drop               : 0.033619
+f1_drop                     : 0.038324
+
+Image quality:
+Mean finite PSNR: None
+Mean SSIM: None
+
+Prediction flip analysis:
+correct_to_correct          : 1532
+correct_to_incorrect        : 65
+incorrect_to_correct        : 10
+incorrect_to_incorrect      : 29
+
+Saved files:
+/mnt/vstor/courses/csds465/kxd457/Final_project/results/robustness/predictions/c8_crop_webp_light.csv
+/mnt/vstor/courses/csds465/kxd457/Final_project/results/robustness/metrics/c8_crop_webp_light.json
+
+Condition completed in 15.75s
+
+Completed conditions: 22/27
+Total elapsed time: 9.15 minutes
+
+=====================================================================================
+Experiment 23/27
+Combination: C8
+Severity: moderate
+Sequence: crop -> webp
+=====================================================================================
+
+=================================================================
+CONDITION: c8_crop_webp_moderate
+=================================================================
+Parameters: {'experiment': 'combined_degradation', 'combination_id': 'C8', 'severity': 'moderate', 'operation_sequence': 'crop -> webp', 'operations': [('crop', {'retained_area': 0.75}), ('webp', {'quality': 70})], 'number_of_operations': 2, 'experimental_scope': 'supplementary_exploratory', 'quality_metrics_reason': 'Disabled due to spatial misalignment', 'reference_format': 'JPEG', 'reference_quality': 96, 'intermediate_image_size': 256, 'output_image_size': 256, 'webp_library_version': '1.6.0'}
+Test manifest identity verified.
+Batch 10/52 | Elapsed: 2.8s
+Batch 20/52 | Elapsed: 5.5s
+Batch 30/52 | Elapsed: 8.2s
+Batch 40/52 | Elapsed: 10.9s
+Batch 50/52 | Elapsed: 13.6s
+Batch 52/52 | Elapsed: 14.0s
+
+CONDITION RESULTS
+accuracy                    : 0.779340
+precision                   : 0.977887
+recall                      : 0.530667
+f1                          : 0.687986
+roc_auc                     : 0.963708
+specificity                 : 0.989842
+fpr                         : 0.010158
+fnr                         : 0.469333
+roc_auc_drop                : 0.032772
+accuracy_drop               : 0.196822
+f1_drop                     : 0.286305
+
+Image quality:
+Mean finite PSNR: None
+Mean SSIM: None
+
+Prediction flip analysis:
+correct_to_correct          : 1253
+correct_to_incorrect        : 344
+incorrect_to_correct        : 22
+incorrect_to_incorrect      : 17
+
+Saved files:
+/mnt/vstor/courses/csds465/kxd457/Final_project/results/robustness/predictions/c8_crop_webp_moderate.csv
+/mnt/vstor/courses/csds465/kxd457/Final_project/results/robustness/metrics/c8_crop_webp_moderate.json
+
+Condition completed in 14.06s
+
+Completed conditions: 23/27
+Total elapsed time: 9.38 minutes
+
+=====================================================================================
+Experiment 24/27
+Combination: C8
+Severity: severe
+Sequence: crop -> webp
+=====================================================================================
+
+=================================================================
+CONDITION: c8_crop_webp_severe
+=================================================================
+Parameters: {'experiment': 'combined_degradation', 'combination_id': 'C8', 'severity': 'severe', 'operation_sequence': 'crop -> webp', 'operations': [('crop', {'retained_area': 0.6}), ('webp', {'quality': 30})], 'number_of_operations': 2, 'experimental_scope': 'supplementary_exploratory', 'quality_metrics_reason': 'Disabled due to spatial misalignment', 'reference_format': 'JPEG', 'reference_quality': 96, 'intermediate_image_size': 256, 'output_image_size': 256, 'webp_library_version': '1.6.0'}
+Test manifest identity verified.
+Batch 10/52 | Elapsed: 2.7s
+Batch 20/52 | Elapsed: 5.2s
+Batch 30/52 | Elapsed: 7.6s
+Batch 40/52 | Elapsed: 10.0s
+Batch 50/52 | Elapsed: 12.4s
+Batch 52/52 | Elapsed: 12.8s
+
+CONDITION RESULTS
+accuracy                    : 0.627139
+precision                   : 0.992958
+recall                      : 0.188000
+f1                          : 0.316143
+roc_auc                     : 0.903412
+specificity                 : 0.998871
+fpr                         : 0.001129
+fnr                         : 0.812000
+roc_auc_drop                : 0.093068
+accuracy_drop               : 0.349022
+f1_drop                     : 0.658148
+
+Image quality:
+Mean finite PSNR: None
+Mean SSIM: None
+
+Prediction flip analysis:
+correct_to_correct          : 999
+correct_to_incorrect        : 598
+incorrect_to_correct        : 27
+incorrect_to_incorrect      : 12
+
+Saved files:
+/mnt/vstor/courses/csds465/kxd457/Final_project/results/robustness/predictions/c8_crop_webp_severe.csv
+/mnt/vstor/courses/csds465/kxd457/Final_project/results/robustness/metrics/c8_crop_webp_severe.json
+
+Condition completed in 12.84s
+
+Completed conditions: 24/27
+Total elapsed time: 9.60 minutes
+
+=====================================================================================
+Experiment 25/27
+Combination: C9
+Severity: light
+Sequence: blur -> webp
+=====================================================================================
+
+=================================================================
+CONDITION: c9_blur_webp_light
+=================================================================
+Parameters: {'experiment': 'combined_degradation', 'combination_id': 'C9', 'severity': 'light', 'operation_sequence': 'blur -> webp', 'operations': [('blur', {'sigma': 0.5}), ('webp', {'quality': 90})], 'number_of_operations': 2, 'experimental_scope': 'supplementary_exploratory', 'quality_metrics_reason': 'Spatially aligned', 'reference_format': 'JPEG', 'reference_quality': 96, 'intermediate_image_size': 256, 'output_image_size': 256, 'webp_library_version': '1.6.0'}
+Test manifest identity verified.
+Batch 10/52 | Elapsed: 7.8s
+Batch 20/52 | Elapsed: 15.4s
+Batch 30/52 | Elapsed: 23.0s
+Batch 40/52 | Elapsed: 30.6s
+Batch 50/52 | Elapsed: 38.2s
+Batch 52/52 | Elapsed: 39.5s
+
+CONDITION RESULTS
+accuracy                    : 0.939487
+precision                   : 0.953975
+recall                      : 0.912000
+f1                          : 0.932515
+roc_auc                     : 0.987454
+specificity                 : 0.962754
+fpr                         : 0.037246
+fnr                         : 0.088000
+roc_auc_drop                : 0.009026
+accuracy_drop               : 0.036675
+f1_drop                     : 0.041776
+
+Image quality:
+Mean finite PSNR: 33.35491984984944
+Mean SSIM: 0.9433144472742675
+
+Prediction flip analysis:
+correct_to_correct          : 1525
+correct_to_incorrect        : 72
+incorrect_to_correct        : 12
+incorrect_to_incorrect      : 27
+
+Saved files:
+/mnt/vstor/courses/csds465/kxd457/Final_project/results/robustness/predictions/c9_blur_webp_light.csv
+/mnt/vstor/courses/csds465/kxd457/Final_project/results/robustness/metrics/c9_blur_webp_light.json
+
+Condition completed in 39.53s
+
+Completed conditions: 25/27
+Total elapsed time: 10.26 minutes
+
+=====================================================================================
+Experiment 26/27
+Combination: C9
+Severity: moderate
+Sequence: blur -> webp
+=====================================================================================
+
+=================================================================
+CONDITION: c9_blur_webp_moderate
+=================================================================
+Parameters: {'experiment': 'combined_degradation', 'combination_id': 'C9', 'severity': 'moderate', 'operation_sequence': 'blur -> webp', 'operations': [('blur', {'sigma': 1.0}), ('webp', {'quality': 70})], 'number_of_operations': 2, 'experimental_scope': 'supplementary_exploratory', 'quality_metrics_reason': 'Spatially aligned', 'reference_format': 'JPEG', 'reference_quality': 96, 'intermediate_image_size': 256, 'output_image_size': 256, 'webp_library_version': '1.6.0'}
+Test manifest identity verified.
+Batch 10/52 | Elapsed: 7.4s
+Batch 20/52 | Elapsed: 14.7s
+Batch 30/52 | Elapsed: 22.2s
+Batch 40/52 | Elapsed: 29.7s
+Batch 50/52 | Elapsed: 37.2s
+Batch 52/52 | Elapsed: 38.5s
+
+CONDITION RESULTS
+accuracy                    : 0.593521
+precision                   : 0.988506
+recall                      : 0.114667
+f1                          : 0.205496
+roc_auc                     : 0.914141
+specificity                 : 0.998871
+fpr                         : 0.001129
+fnr                         : 0.885333
+roc_auc_drop                : 0.082339
+accuracy_drop               : 0.382641
+f1_drop                     : 0.768796
+
+Image quality:
+Mean finite PSNR: 26.674073349981608
+Mean SSIM: 0.7845750378248629
+
+Prediction flip analysis:
+correct_to_correct          : 944
+correct_to_incorrect        : 653
+incorrect_to_correct        : 27
+incorrect_to_incorrect      : 12
+
+Saved files:
+/mnt/vstor/courses/csds465/kxd457/Final_project/results/robustness/predictions/c9_blur_webp_moderate.csv
+/mnt/vstor/courses/csds465/kxd457/Final_project/results/robustness/metrics/c9_blur_webp_moderate.json
+
+Condition completed in 38.56s
+
+Completed conditions: 26/27
+Total elapsed time: 10.90 minutes
+
+=====================================================================================
+Experiment 27/27
+Combination: C9
+Severity: severe
+Sequence: blur -> webp
+=====================================================================================
+
+=================================================================
+CONDITION: c9_blur_webp_severe
+=================================================================
+Parameters: {'experiment': 'combined_degradation', 'combination_id': 'C9', 'severity': 'severe', 'operation_sequence': 'blur -> webp', 'operations': [('blur', {'sigma': 2.0}), ('webp', {'quality': 30})], 'number_of_operations': 2, 'experimental_scope': 'supplementary_exploratory', 'quality_metrics_reason': 'Spatially aligned', 'reference_format': 'JPEG', 'reference_quality': 96, 'intermediate_image_size': 256, 'output_image_size': 256, 'webp_library_version': '1.6.0'}
+Test manifest identity verified.
+Batch 10/52 | Elapsed: 7.9s
+Batch 20/52 | Elapsed: 15.6s
+Batch 30/52 | Elapsed: 23.3s
+Batch 40/52 | Elapsed: 31.0s
+Batch 50/52 | Elapsed: 38.6s
+Batch 52/52 | Elapsed: 39.9s
+
+CONDITION RESULTS
+accuracy                    : 0.554401
+precision                   : 1.000000
+recall                      : 0.028000
+f1                          : 0.054475
+roc_auc                     : 0.849114
+specificity                 : 1.000000
+fpr                         : 0.000000
+fnr                         : 0.972000
+roc_auc_drop                : 0.147366
+accuracy_drop               : 0.421760
+f1_drop                     : 0.919817
+
+Image quality:
+Mean finite PSNR: 23.20009076202324
+Mean SSIM: 0.6235857493753306
+
+Prediction flip analysis:
+correct_to_correct          : 879
+correct_to_incorrect        : 718
+incorrect_to_correct        : 28
+incorrect_to_incorrect      : 11
+
+Saved files:
+/mnt/vstor/courses/csds465/kxd457/Final_project/results/robustness/predictions/c9_blur_webp_severe.csv
+/mnt/vstor/courses/csds465/kxd457/Final_project/results/robustness/metrics/c9_blur_webp_severe.json
+
+Condition completed in 39.90s
+
+Completed conditions: 27/27
+Total elapsed time: 11.57 minutes
+
+====================================================================================================
+COMBINED DEGRADATION: PERFORMANCE SUMMARY
+====================================================================================================
+combination_id severity     operation_sequence  accuracy  precision   recall       f1  roc_auc      fpr      fnr
+            C1    light         resize -> jpeg  0.899144   0.983471 0.793333 0.878229 0.988649 0.011287 0.206667
+            C1 moderate         resize -> jpeg  0.595966   0.989011 0.120000 0.214031 0.943136 0.001129 0.880000
+            C1   severe         resize -> jpeg  0.542176   1.000000 0.001333 0.002663 0.791701 0.000000 0.998667
+            C2    light           crop -> jpeg  0.951711   0.970547 0.922667 0.946001 0.992272 0.023702 0.077333
+            C2 moderate           crop -> jpeg  0.712103   0.986063 0.377333 0.545805 0.967684 0.004515 0.622667
+            C2   severe           crop -> jpeg  0.554401   1.000000 0.028000 0.054475 0.877928 0.000000 0.972000
+            C3    light           blur -> jpeg  0.952934   0.965422 0.930667 0.947726 0.992310 0.028217 0.069333
+            C3 moderate           blur -> jpeg  0.626528   0.986014 0.188000 0.315789 0.951809 0.002257 0.812000
+            C3   severe           blur -> jpeg  0.542787   1.000000 0.002667 0.005319 0.809246 0.000000 0.997333
+            C4    light         resize -> blur  0.938875   0.938005 0.928000 0.932976 0.987360 0.051919 0.072000
+            C4 moderate         resize -> blur  0.784230   0.982968 0.538667 0.695952 0.968370 0.007901 0.461333
+            C4   severe         resize -> blur  0.633863   0.974843 0.206667 0.341034 0.898650 0.004515 0.793333
+            C5    light crop -> resize -> jpeg  0.881418   0.979310 0.757333 0.854135 0.987035 0.013544 0.242667
+            C5 moderate crop -> resize -> jpeg  0.592910   0.988372 0.113333 0.203349 0.933857 0.001129 0.886667
+            C5   severe crop -> resize -> jpeg  0.542787   1.000000 0.002667 0.005319 0.775499 0.000000 0.997333
+            C6    light blur -> resize -> jpeg  0.868582   0.985481 0.724000 0.834743 0.986167 0.009029 0.276000
+            C6 moderate blur -> resize -> jpeg  0.578240   0.983871 0.081333 0.150246 0.930163 0.001129 0.918667
+            C6   severe blur -> resize -> jpeg  0.542176   1.000000 0.001333 0.002663 0.770479 0.000000 0.998667
+            C7    light         resize -> webp  0.850856   0.980989 0.688000 0.808777 0.980691 0.011287 0.312000
+            C7 moderate         resize -> webp  0.577628   1.000000 0.078667 0.145859 0.900331 0.000000 0.921333
+            C7   severe         resize -> webp  0.555623   1.000000 0.030667 0.059508 0.848587 0.000000 0.969333
+            C8    light           crop -> webp  0.942543   0.956825 0.916000 0.935967 0.988242 0.034989 0.084000
+            C8 moderate           crop -> webp  0.779340   0.977887 0.530667 0.687986 0.963708 0.010158 0.469333
+            C8   severe           crop -> webp  0.627139   0.992958 0.188000 0.316143 0.903412 0.001129 0.812000
+            C9    light           blur -> webp  0.939487   0.953975 0.912000 0.932515 0.987454 0.037246 0.088000
+            C9 moderate           blur -> webp  0.593521   0.988506 0.114667 0.205496 0.914141 0.001129 0.885333
+            C9   severe           blur -> webp  0.554401   1.000000 0.028000 0.054475 0.849114 0.000000 0.972000
+
+PERFORMANCE DROP RELATIVE TO BASELINE
+combination_id severity  roc_auc_drop  accuracy_drop  f1_drop  mean_true_class_confidence_change
+            C1    light      0.007831       0.077017 0.096063                          -0.042873
+            C1 moderate      0.053344       0.380196 0.760260                          -0.301864
+            C1   severe      0.204780       0.433985 0.971628                          -0.407071
+            C2    light      0.004208       0.024450 0.028290                          -0.014936
+            C2 moderate      0.028796       0.264059 0.428486                          -0.173503
+            C2   severe      0.118552       0.421760 0.919817                          -0.380138
+            C3    light      0.004170       0.023227 0.026566                          -0.016641
+            C3 moderate      0.044671       0.349633 0.658502                          -0.264957
+            C3   severe      0.187234       0.433374 0.968972                          -0.404717
+            C4    light      0.009120       0.037286 0.041315                          -0.042041
+            C4 moderate      0.028110       0.191932 0.278340                          -0.123031
+            C4   severe      0.097830       0.342298 0.633257                          -0.267787
+            C5    light      0.009445       0.094743 0.120156                          -0.049802
+            C5 moderate      0.062623       0.383252 0.770942                          -0.301833
+            C5   severe      0.220981       0.433374 0.968972                          -0.406296
+            C6    light      0.010313       0.107579 0.139549                          -0.058914
+            C6 moderate      0.066318       0.397922 0.824045                          -0.315789
+            C6   severe      0.226002       0.433985 0.971628                          -0.408066
+            C7    light      0.015789       0.125306 0.165514                          -0.071885
+            C7 moderate      0.096149       0.398533 0.828432                          -0.329219
+            C7   severe      0.147893       0.420538 0.914783                          -0.371715
+            C8    light      0.008238       0.033619 0.038324                          -0.028965
+            C8 moderate      0.032772       0.196822 0.286305                          -0.128138
+            C8   severe      0.093068       0.349022 0.658148                          -0.278694
+            C9    light      0.009026       0.036675 0.041776                          -0.032459
+            C9 moderate      0.082339       0.382641 0.768796                          -0.305940
+            C9   severe      0.147366       0.421760 0.919817                          -0.368691
+
+IMAGE QUALITY ANALYSIS
+combination_id severity  quality_metrics_enabled  mean_finite_psnr  mean_ssim
+            C1    light                     True         30.460579   0.901764
+            C1 moderate                     True         26.968976   0.800860
+            C1   severe                     True         23.333682   0.624624
+            C2    light                    False               NaN        NaN
+            C2 moderate                    False               NaN        NaN
+            C2   severe                    False               NaN        NaN
+            C3    light                     True         34.141516   0.947912
+            C3 moderate                     True         27.316976   0.813516
+            C3   severe                     True         23.605876   0.642445
+            C4    light                     True         29.729323   0.895340
+            C4 moderate                     True         25.694227   0.760187
+            C4   severe                     True         22.457022   0.594818
+            C5    light                    False               NaN        NaN
+            C5 moderate                    False               NaN        NaN
+            C5   severe                    False               NaN        NaN
+            C6    light                     True         29.302564   0.877612
+            C6 moderate                     True         25.475732   0.741617
+            C6   severe                     True         22.267705   0.571584
+            C7    light                     True         29.918231   0.890676
+            C7 moderate                     True         26.396059   0.774282
+            C7   severe                     True         23.023387   0.611684
+            C8    light                    False               NaN        NaN
+            C8 moderate                    False               NaN        NaN
+            C8   severe                    False               NaN        NaN
+            C9    light                     True         33.354920   0.943314
+            C9 moderate                     True         26.674073   0.784575
+            C9   severe                     True         23.200091   0.623586
+
+PREDICTION FLIP ANALYSIS
+combination_id severity  correct_to_correct  correct_to_incorrect  incorrect_to_correct  incorrect_to_incorrect  total_prediction_flips
+            C1    light                1451                   146                    20                      19                     166
+            C1 moderate                 947                   650                    28                      11                     678
+            C1   severe                 859                   738                    28                      11                     766
+            C2    light                1544                    53                    13                      26                      66
+            C2 moderate                1140                   457                    25                      14                     482
+            C2   severe                 879                   718                    28                      11                     746
+            C3    light                1546                    51                    13                      26                      64
+            C3 moderate                 998                   599                    27                      12                     626
+            C3   severe                 860                   737                    28                      11                     765
+            C4    light                1526                    71                    10                      29                      81
+            C4 moderate                1259                   338                    24                      15                     362
+            C4   severe                1010                   587                    27                      12                     614
+            C5    light                1423                   174                    19                      20                     193
+            C5 moderate                 942                   655                    28                      11                     683
+            C5   severe                 860                   737                    28                      11                     765
+            C6    light                1399                   198                    22                      17                     220
+            C6 moderate                 918                   679                    28                      11                     707
+            C6   severe                 859                   738                    28                      11                     766
+            C7    light                1371                   226                    21                      18                     247
+            C7 moderate                 917                   680                    28                      11                     708
+            C7   severe                 881                   716                    28                      11                     744
+            C8    light                1532                    65                    10                      29                      75
+            C8 moderate                1253                   344                    22                      17                     366
+            C8   severe                 999                   598                    27                      12                     625
+            C9    light                1525                    72                    12                      27                      84
+            C9 moderate                 944                   653                    27                      12                     680
+            C9   severe                 879                   718                    28                      11                     746
+
+BEST COMBINED CONDITION BY ROC-AUC
+Condition: c3_blur_jpeg_light
+ROC-AUC: 0.9923100075244545
+Accuracy: 0.9529339853300733
+F1: 0.9477257298031229
+
+WORST COMBINED CONDITION BY ROC-AUC
+Condition: c6_blur_resize_jpeg_severe
+ROC-AUC: 0.7704785553047405
+Accuracy: 0.5421760391198044
+F1: 0.002663115845539281
+
+=====================================================================================
+COMBINED DEGRADATION EXPERIMENTS COMPLETED
+=====================================================================================
+Completed conditions: 27
+Newly evaluated conditions: 27
+Resumed conditions: 0
+Images per condition: 1636
+Total image evaluations represented: 44172
+New image evaluations in this run: 44172
+Total runtime: 11.57 minutes
+Model weights unchanged.
+Classification threshold unchanged.
+Reference dataset unchanged.
+
+Summary saved to:
+/mnt/vstor/courses/csds465/kxd457/Final_project/results/robustness/combined_degradation_summary.csv
+=====================================================================================
+COMBINED DEGRADATION EXPERIMENTS
+=====================================================================================
+Resume mode: True
+WebP library version: 1.6.0
+=================================================================
+FROZEN EXPERIMENT CONFIGURATION
+=================================================================
+GPU: NVIDIA GeForce RTX 2080 Ti
+Best epoch: 5
+Threshold: 0.8183331490
+Baseline ROC-AUC: 0.9964800601956358
+Baseline accuracy: 0.976161369193154
+Checkpoint identity: VERIFIED
+Manifest identity: VERIFIED
+Model frozen: YES
+
+=====================================================================================
+Experiment 1/27
+Combination: C1
+Severity: light
+Sequence: resize -> jpeg
+=====================================================================================
+Previously completed condition verified: c1_resize_jpeg_light
+
+Completed conditions: 1/27
+Total elapsed time: 0.02 minutes
+
+=====================================================================================
+Experiment 2/27
+Combination: C1
+Severity: moderate
+Sequence: resize -> jpeg
+=====================================================================================
+Previously completed condition verified: c1_resize_jpeg_moderate
+
+Completed conditions: 2/27
+Total elapsed time: 0.02 minutes
+
+=====================================================================================
+Experiment 3/27
+Combination: C1
+Severity: severe
+Sequence: resize -> jpeg
+=====================================================================================
+Previously completed condition verified: c1_resize_jpeg_severe
+
+Completed conditions: 3/27
+Total elapsed time: 0.02 minutes
+
+=====================================================================================
+Experiment 4/27
+Combination: C2
+Severity: light
+Sequence: crop -> jpeg
+=====================================================================================
+Previously completed condition verified: c2_crop_jpeg_light
+
+Completed conditions: 4/27
+Total elapsed time: 0.02 minutes
+
+=====================================================================================
+Experiment 5/27
+Combination: C2
+Severity: moderate
+Sequence: crop -> jpeg
+=====================================================================================
+Previously completed condition verified: c2_crop_jpeg_moderate
+
+Completed conditions: 5/27
+Total elapsed time: 0.02 minutes
+
+=====================================================================================
+Experiment 6/27
+Combination: C2
+Severity: severe
+Sequence: crop -> jpeg
+=====================================================================================
+Previously completed condition verified: c2_crop_jpeg_severe
+
+Completed conditions: 6/27
+Total elapsed time: 0.02 minutes
+
+=====================================================================================
+Experiment 7/27
+Combination: C3
+Severity: light
+Sequence: blur -> jpeg
+=====================================================================================
+Previously completed condition verified: c3_blur_jpeg_light
+
+Completed conditions: 7/27
+Total elapsed time: 0.02 minutes
+
+=====================================================================================
+Experiment 8/27
+Combination: C3
+Severity: moderate
+Sequence: blur -> jpeg
+=====================================================================================
+Previously completed condition verified: c3_blur_jpeg_moderate
+
+Completed conditions: 8/27
+Total elapsed time: 0.02 minutes
+
+=====================================================================================
+Experiment 9/27
+Combination: C3
+Severity: severe
+Sequence: blur -> jpeg
+=====================================================================================
+Previously completed condition verified: c3_blur_jpeg_severe
+
+Completed conditions: 9/27
+Total elapsed time: 0.03 minutes
+
+=====================================================================================
+Experiment 10/27
+Combination: C4
+Severity: light
+Sequence: resize -> blur
+=====================================================================================
+Previously completed condition verified: c4_resize_blur_light
+
+Completed conditions: 10/27
+Total elapsed time: 0.03 minutes
+
+=====================================================================================
+Experiment 11/27
+Combination: C4
+Severity: moderate
+Sequence: resize -> blur
+=====================================================================================
+Previously completed condition verified: c4_resize_blur_moderate
+
+Completed conditions: 11/27
+Total elapsed time: 0.03 minutes
+
+=====================================================================================
+Experiment 12/27
+Combination: C4
+Severity: severe
+Sequence: resize -> blur
+=====================================================================================
+Previously completed condition verified: c4_resize_blur_severe
+
+Completed conditions: 12/27
+Total elapsed time: 0.03 minutes
+
+=====================================================================================
+Experiment 13/27
+Combination: C5
+Severity: light
+Sequence: crop -> resize -> jpeg
+=====================================================================================
+Previously completed condition verified: c5_crop_resize_jpeg_light
+
+Completed conditions: 13/27
+Total elapsed time: 0.03 minutes
+
+=====================================================================================
+Experiment 14/27
+Combination: C5
+Severity: moderate
+Sequence: crop -> resize -> jpeg
+=====================================================================================
+Previously completed condition verified: c5_crop_resize_jpeg_moderate
+
+Completed conditions: 14/27
+Total elapsed time: 0.03 minutes
+
+=====================================================================================
+Experiment 15/27
+Combination: C5
+Severity: severe
+Sequence: crop -> resize -> jpeg
+=====================================================================================
+Previously completed condition verified: c5_crop_resize_jpeg_severe
+
+Completed conditions: 15/27
+Total elapsed time: 0.03 minutes
+
+=====================================================================================
+Experiment 16/27
+Combination: C6
+Severity: light
+Sequence: blur -> resize -> jpeg
+=====================================================================================
+Previously completed condition verified: c6_blur_resize_jpeg_light
+
+Completed conditions: 16/27
+Total elapsed time: 0.03 minutes
+
+=====================================================================================
+Experiment 17/27
+Combination: C6
+Severity: moderate
+Sequence: blur -> resize -> jpeg
+=====================================================================================
+Previously completed condition verified: c6_blur_resize_jpeg_moderate
+
+Completed conditions: 17/27
+Total elapsed time: 0.03 minutes
+
+=====================================================================================
+Experiment 18/27
+Combination: C6
+Severity: severe
+Sequence: blur -> resize -> jpeg
+=====================================================================================
+Previously completed condition verified: c6_blur_resize_jpeg_severe
+
+Completed conditions: 18/27
+Total elapsed time: 0.03 minutes
+
+=====================================================================================
+Experiment 19/27
+Combination: C7
+Severity: light
+Sequence: resize -> webp
+=====================================================================================
+Previously completed condition verified: c7_resize_webp_light
+
+Completed conditions: 19/27
+Total elapsed time: 0.03 minutes
+
+=====================================================================================
+Experiment 20/27
+Combination: C7
+Severity: moderate
+Sequence: resize -> webp
+=====================================================================================
+Previously completed condition verified: c7_resize_webp_moderate
+
+Completed conditions: 20/27
+Total elapsed time: 0.03 minutes
+
+=====================================================================================
+Experiment 21/27
+Combination: C7
+Severity: severe
+Sequence: resize -> webp
+=====================================================================================
+Previously completed condition verified: c7_resize_webp_severe
+
+Completed conditions: 21/27
+Total elapsed time: 0.03 minutes
+
+=====================================================================================
+Experiment 22/27
+Combination: C8
+Severity: light
+Sequence: crop -> webp
+=====================================================================================
+Previously completed condition verified: c8_crop_webp_light
+
+Completed conditions: 22/27
+Total elapsed time: 0.03 minutes
+
+=====================================================================================
+Experiment 23/27
+Combination: C8
+Severity: moderate
+Sequence: crop -> webp
+=====================================================================================
+Previously completed condition verified: c8_crop_webp_moderate
+
+Completed conditions: 23/27
+Total elapsed time: 0.03 minutes
+
+=====================================================================================
+Experiment 24/27
+Combination: C8
+Severity: severe
+Sequence: crop -> webp
+=====================================================================================
+Previously completed condition verified: c8_crop_webp_severe
+
+Completed conditions: 24/27
+Total elapsed time: 0.03 minutes
+
+=====================================================================================
+Experiment 25/27
+Combination: C9
+Severity: light
+Sequence: blur -> webp
+=====================================================================================
+Previously completed condition verified: c9_blur_webp_light
+
+Completed conditions: 25/27
+Total elapsed time: 0.03 minutes
+
+=====================================================================================
+Experiment 26/27
+Combination: C9
+Severity: moderate
+Sequence: blur -> webp
+=====================================================================================
+Previously completed condition verified: c9_blur_webp_moderate
+
+Completed conditions: 26/27
+Total elapsed time: 0.03 minutes
+
+=====================================================================================
+Experiment 27/27
+Combination: C9
+Severity: severe
+Sequence: blur -> webp
+=====================================================================================
+Previously completed condition verified: c9_blur_webp_severe
+
+Completed conditions: 27/27
+Total elapsed time: 0.03 minutes
+
+====================================================================================================
+COMBINED DEGRADATION: PERFORMANCE SUMMARY
+====================================================================================================
+combination_id severity     operation_sequence  accuracy  precision   recall       f1  roc_auc      fpr      fnr
+            C1    light         resize -> jpeg  0.899144   0.983471 0.793333 0.878229 0.988649 0.011287 0.206667
+            C1 moderate         resize -> jpeg  0.595966   0.989011 0.120000 0.214031 0.943136 0.001129 0.880000
+            C1   severe         resize -> jpeg  0.542176   1.000000 0.001333 0.002663 0.791701 0.000000 0.998667
+            C2    light           crop -> jpeg  0.951711   0.970547 0.922667 0.946001 0.992272 0.023702 0.077333
+            C2 moderate           crop -> jpeg  0.712103   0.986063 0.377333 0.545805 0.967684 0.004515 0.622667
+            C2   severe           crop -> jpeg  0.554401   1.000000 0.028000 0.054475 0.877928 0.000000 0.972000
+            C3    light           blur -> jpeg  0.952934   0.965422 0.930667 0.947726 0.992310 0.028217 0.069333
+            C3 moderate           blur -> jpeg  0.626528   0.986014 0.188000 0.315789 0.951809 0.002257 0.812000
+            C3   severe           blur -> jpeg  0.542787   1.000000 0.002667 0.005319 0.809246 0.000000 0.997333
+            C4    light         resize -> blur  0.938875   0.938005 0.928000 0.932976 0.987360 0.051919 0.072000
+            C4 moderate         resize -> blur  0.784230   0.982968 0.538667 0.695952 0.968370 0.007901 0.461333
+            C4   severe         resize -> blur  0.633863   0.974843 0.206667 0.341034 0.898650 0.004515 0.793333
+            C5    light crop -> resize -> jpeg  0.881418   0.979310 0.757333 0.854135 0.987035 0.013544 0.242667
+            C5 moderate crop -> resize -> jpeg  0.592910   0.988372 0.113333 0.203349 0.933857 0.001129 0.886667
+            C5   severe crop -> resize -> jpeg  0.542787   1.000000 0.002667 0.005319 0.775499 0.000000 0.997333
+            C6    light blur -> resize -> jpeg  0.868582   0.985481 0.724000 0.834743 0.986167 0.009029 0.276000
+            C6 moderate blur -> resize -> jpeg  0.578240   0.983871 0.081333 0.150246 0.930163 0.001129 0.918667
+            C6   severe blur -> resize -> jpeg  0.542176   1.000000 0.001333 0.002663 0.770479 0.000000 0.998667
+            C7    light         resize -> webp  0.850856   0.980989 0.688000 0.808777 0.980691 0.011287 0.312000
+            C7 moderate         resize -> webp  0.577628   1.000000 0.078667 0.145859 0.900331 0.000000 0.921333
+            C7   severe         resize -> webp  0.555623   1.000000 0.030667 0.059508 0.848587 0.000000 0.969333
+            C8    light           crop -> webp  0.942543   0.956825 0.916000 0.935967 0.988242 0.034989 0.084000
+            C8 moderate           crop -> webp  0.779340   0.977887 0.530667 0.687986 0.963708 0.010158 0.469333
+            C8   severe           crop -> webp  0.627139   0.992958 0.188000 0.316143 0.903412 0.001129 0.812000
+            C9    light           blur -> webp  0.939487   0.953975 0.912000 0.932515 0.987454 0.037246 0.088000
+            C9 moderate           blur -> webp  0.593521   0.988506 0.114667 0.205496 0.914141 0.001129 0.885333
+            C9   severe           blur -> webp  0.554401   1.000000 0.028000 0.054475 0.849114 0.000000 0.972000
+
+PERFORMANCE DROP RELATIVE TO BASELINE
+combination_id severity  roc_auc_drop  accuracy_drop  f1_drop  mean_true_class_confidence_change
+            C1    light      0.007831       0.077017 0.096063                          -0.042873
+            C1 moderate      0.053344       0.380196 0.760260                          -0.301864
+            C1   severe      0.204780       0.433985 0.971628                          -0.407071
+            C2    light      0.004208       0.024450 0.028290                          -0.014936
+            C2 moderate      0.028796       0.264059 0.428486                          -0.173503
+            C2   severe      0.118552       0.421760 0.919817                          -0.380138
+            C3    light      0.004170       0.023227 0.026566                          -0.016641
+            C3 moderate      0.044671       0.349633 0.658502                          -0.264957
+            C3   severe      0.187234       0.433374 0.968972                          -0.404717
+            C4    light      0.009120       0.037286 0.041315                          -0.042041
+            C4 moderate      0.028110       0.191932 0.278340                          -0.123031
+            C4   severe      0.097830       0.342298 0.633257                          -0.267787
+            C5    light      0.009445       0.094743 0.120156                          -0.049802
+            C5 moderate      0.062623       0.383252 0.770942                          -0.301833
+            C5   severe      0.220981       0.433374 0.968972                          -0.406296
+            C6    light      0.010313       0.107579 0.139549                          -0.058914
+            C6 moderate      0.066318       0.397922 0.824045                          -0.315789
+            C6   severe      0.226002       0.433985 0.971628                          -0.408066
+            C7    light      0.015789       0.125306 0.165514                          -0.071885
+            C7 moderate      0.096149       0.398533 0.828432                          -0.329219
+            C7   severe      0.147893       0.420538 0.914783                          -0.371715
+            C8    light      0.008238       0.033619 0.038324                          -0.028965
+            C8 moderate      0.032772       0.196822 0.286305                          -0.128138
+            C8   severe      0.093068       0.349022 0.658148                          -0.278694
+            C9    light      0.009026       0.036675 0.041776                          -0.032459
+            C9 moderate      0.082339       0.382641 0.768796                          -0.305940
+            C9   severe      0.147366       0.421760 0.919817                          -0.368691
+
+IMAGE QUALITY ANALYSIS
+combination_id severity  quality_metrics_enabled  mean_finite_psnr  mean_ssim
+            C1    light                     True         30.460579   0.901764
+            C1 moderate                     True         26.968976   0.800860
+            C1   severe                     True         23.333682   0.624624
+            C2    light                    False               NaN        NaN
+            C2 moderate                    False               NaN        NaN
+            C2   severe                    False               NaN        NaN
+            C3    light                     True         34.141516   0.947912
+            C3 moderate                     True         27.316976   0.813516
+            C3   severe                     True         23.605876   0.642445
+            C4    light                     True         29.729323   0.895340
+            C4 moderate                     True         25.694227   0.760187
+            C4   severe                     True         22.457022   0.594818
+            C5    light                    False               NaN        NaN
+            C5 moderate                    False               NaN        NaN
+            C5   severe                    False               NaN        NaN
+            C6    light                     True         29.302564   0.877612
+            C6 moderate                     True         25.475732   0.741617
+            C6   severe                     True         22.267705   0.571584
+            C7    light                     True         29.918231   0.890676
+            C7 moderate                     True         26.396059   0.774282
+            C7   severe                     True         23.023387   0.611684
+            C8    light                    False               NaN        NaN
+            C8 moderate                    False               NaN        NaN
+            C8   severe                    False               NaN        NaN
+            C9    light                     True         33.354920   0.943314
+            C9 moderate                     True         26.674073   0.784575
+            C9   severe                     True         23.200091   0.623586
+
+PREDICTION FLIP ANALYSIS
+combination_id severity  correct_to_correct  correct_to_incorrect  incorrect_to_correct  incorrect_to_incorrect  total_prediction_flips
+            C1    light                1451                   146                    20                      19                     166
+            C1 moderate                 947                   650                    28                      11                     678
+            C1   severe                 859                   738                    28                      11                     766
+            C2    light                1544                    53                    13                      26                      66
+            C2 moderate                1140                   457                    25                      14                     482
+            C2   severe                 879                   718                    28                      11                     746
+            C3    light                1546                    51                    13                      26                      64
+            C3 moderate                 998                   599                    27                      12                     626
+            C3   severe                 860                   737                    28                      11                     765
+            C4    light                1526                    71                    10                      29                      81
+            C4 moderate                1259                   338                    24                      15                     362
+            C4   severe                1010                   587                    27                      12                     614
+            C5    light                1423                   174                    19                      20                     193
+            C5 moderate                 942                   655                    28                      11                     683
+            C5   severe                 860                   737                    28                      11                     765
+            C6    light                1399                   198                    22                      17                     220
+            C6 moderate                 918                   679                    28                      11                     707
+            C6   severe                 859                   738                    28                      11                     766
+            C7    light                1371                   226                    21                      18                     247
+            C7 moderate                 917                   680                    28                      11                     708
+            C7   severe                 881                   716                    28                      11                     744
+            C8    light                1532                    65                    10                      29                      75
+            C8 moderate                1253                   344                    22                      17                     366
+            C8   severe                 999                   598                    27                      12                     625
+            C9    light                1525                    72                    12                      27                      84
+            C9 moderate                 944                   653                    27                      12                     680
+            C9   severe                 879                   718                    28                      11                     746
+
+BEST COMBINED CONDITION BY ROC-AUC
+Condition: c3_blur_jpeg_light
+ROC-AUC: 0.9923100075244545
+Accuracy: 0.9529339853300733
+F1: 0.9477257298031229
+
+WORST COMBINED CONDITION BY ROC-AUC
+Condition: c6_blur_resize_jpeg_severe
+ROC-AUC: 0.7704785553047405
+Accuracy: 0.5421760391198044
+F1: 0.002663115845539281
+
+=====================================================================================
+COMBINED DEGRADATION EXPERIMENTS COMPLETED
+=====================================================================================
+Completed conditions: 27
+Newly evaluated conditions: 0
+Resumed conditions: 27
+Images per condition: 1636
+Total image evaluations represented: 44172
+New image evaluations in this run: 0
+Total runtime: 0.03 minutes
+Model weights unchanged.
+Classification threshold unchanged.
+Reference dataset unchanged.
+
+Summary saved to:
+/mnt/vstor/courses/csds465/kxd457/Final_project/results/robustness/combined_degradation_summary.csv

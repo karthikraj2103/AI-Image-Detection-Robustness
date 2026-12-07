@@ -1,0 +1,88 @@
+{
+    "threshold": 0.8183331489562988,
+    "accuracy": 0.7995110024449877,
+    "precision": 0.9668141592920354,
+    "recall": 0.5826666666666667,
+    "f1": 0.7271214642262895,
+    "roc_auc": 0.9662663656884876,
+    "specificity": 0.9830699774266366,
+    "fpr": 0.016930022573363433,
+    "fnr": 0.41733333333333333,
+    "tn": 871,
+    "fp": 15,
+    "fn": 313,
+    "tp": 437,
+    "baseline_roc_auc": 0.9964800601956358,
+    "roc_auc_drop": 0.03021369450714828,
+    "baseline_accuracy": 0.976161369193154,
+    "accuracy_drop": 0.17665036674816625,
+    "baseline_f1": 0.974291364535267,
+    "f1_drop": 0.24716990030897745,
+    "baseline_precision": 0.9634941329856584,
+    "precision_drop": -0.0033200263063769553,
+    "baseline_recall": 0.9853333333333333,
+    "recall_drop": 0.4026666666666666,
+    "correct_to_correct": 1286,
+    "correct_to_incorrect": 311,
+    "incorrect_to_correct": 22,
+    "incorrect_to_incorrect": 17,
+    "total_prediction_flips": 333,
+    "prediction_flip_rate": 0.20354523227383864,
+    "mean_true_class_confidence_change": -0.11074964073709066,
+    "quality_metrics_enabled": true,
+    "mean_finite_psnr": 27.244949744016374,
+    "identical_image_count": 0,
+    "mean_ssim": 0.8191300964563522,
+    "condition": "t7_webp_blur_moderate",
+    "parameters": {
+        "experiment": "transformation_order",
+        "order_id": "T7",
+        "combination_id": "C9",
+        "severity": "moderate",
+        "forward_condition": "c9_blur_webp_moderate",
+        "forward_sequence": "blur -> webp",
+        "operation_sequence": "webp -> blur",
+        "forward_operations": [
+            [
+                "blur",
+                {
+                    "sigma": 1.0
+                }
+            ],
+            [
+                "webp",
+                {
+                    "quality": 70
+                }
+            ]
+        ],
+        "operations": [
+            [
+                "webp",
+                {
+                    "quality": 70
+                }
+            ],
+            [
+                "blur",
+                {
+                    "sigma": 1.0
+                }
+            ]
+        ],
+        "number_of_operations": 2,
+        "experimental_scope": "supplementary_exploratory",
+        "quality_metrics_reason": "Spatially aligned",
+        "reference_format": "JPEG",
+        "reference_quality": 96,
+        "intermediate_image_size": 256,
+        "output_image_size": 256,
+        "webp_library_version": "1.6.0"
+    },
+    "test_images": 1636,
+    "best_epoch": 5,
+    "checkpoint_sha256": "5731cd1a08fe214d445206198737f47a11e4be280b4d457cc07cc61390bab0c2",
+    "manifest_sha256": "efbb770c200646f755c73d7a629323ed43afe93639cce6d0b329d2608014963c",
+    "elapsed_seconds": 38.23172818496823,
+    "peak_gpu_memory_gib": 0.5264191627502441
+}

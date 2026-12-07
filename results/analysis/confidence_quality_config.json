@@ -1,0 +1,31 @@
+{
+    "conditions": 78,
+    "test_images": 1636,
+    "real_images": 886,
+    "ai_images": 750,
+    "threshold": 0.8183331489562988,
+    "histogram_bins": 50,
+    "histogram_range": [
+        0,
+        1
+    ],
+    "quality_metrics": [
+        "mean_finite_psnr",
+        "mean_ssim"
+    ],
+    "performance_metrics": [
+        "roc_auc",
+        "accuracy",
+        "recall",
+        "f1"
+    ],
+    "quality_conditions": 59,
+    "baseline_excluded_from_correlations": true,
+    "crop_conditions_excluded": true,
+    "correlation_methods": [
+        "Pearson",
+        "Spearman"
+    ],
+    "correlations_are_descriptive": true,
+    "independent_observations_assumed": false
+}

@@ -1,0 +1,88 @@
+{
+    "threshold": 0.8183331489562988,
+    "accuracy": 0.6638141809290954,
+    "precision": 0.995049504950495,
+    "recall": 0.268,
+    "f1": 0.4222689075630252,
+    "roc_auc": 0.9593829947328819,
+    "specificity": 0.9988713318284425,
+    "fpr": 0.001128668171557562,
+    "fnr": 0.732,
+    "tn": 885,
+    "fp": 1,
+    "fn": 549,
+    "tp": 201,
+    "baseline_roc_auc": 0.9964800601956358,
+    "roc_auc_drop": 0.03709706546275393,
+    "baseline_accuracy": 0.976161369193154,
+    "accuracy_drop": 0.3123471882640586,
+    "baseline_f1": 0.974291364535267,
+    "f1_drop": 0.5520224569722418,
+    "baseline_precision": 0.9634941329856584,
+    "precision_drop": -0.0315553719648366,
+    "baseline_recall": 0.9853333333333333,
+    "recall_drop": 0.7173333333333333,
+    "correct_to_correct": 1059,
+    "correct_to_incorrect": 538,
+    "incorrect_to_correct": 27,
+    "incorrect_to_incorrect": 12,
+    "total_prediction_flips": 565,
+    "prediction_flip_rate": 0.34535452322738386,
+    "mean_true_class_confidence_change": -0.22532451856167532,
+    "quality_metrics_enabled": false,
+    "mean_finite_psnr": null,
+    "mean_ssim": null,
+    "identical_image_count": null,
+    "condition": "t2_jpeg_crop_moderate",
+    "parameters": {
+        "experiment": "transformation_order",
+        "order_id": "T2",
+        "combination_id": "C2",
+        "severity": "moderate",
+        "forward_condition": "c2_crop_jpeg_moderate",
+        "forward_sequence": "crop -> jpeg",
+        "operation_sequence": "jpeg -> crop",
+        "forward_operations": [
+            [
+                "crop",
+                {
+                    "retained_area": 0.75
+                }
+            ],
+            [
+                "jpeg",
+                {
+                    "quality": 70
+                }
+            ]
+        ],
+        "operations": [
+            [
+                "jpeg",
+                {
+                    "quality": 70
+                }
+            ],
+            [
+                "crop",
+                {
+                    "retained_area": 0.75
+                }
+            ]
+        ],
+        "number_of_operations": 2,
+        "experimental_scope": "original_plan",
+        "quality_metrics_reason": "Disabled due to spatial misalignment",
+        "reference_format": "JPEG",
+        "reference_quality": 96,
+        "intermediate_image_size": 256,
+        "output_image_size": 256,
+        "webp_library_version": "1.6.0"
+    },
+    "test_images": 1636,
+    "best_epoch": 5,
+    "checkpoint_sha256": "5731cd1a08fe214d445206198737f47a11e4be280b4d457cc07cc61390bab0c2",
+    "manifest_sha256": "efbb770c200646f755c73d7a629323ed43afe93639cce6d0b329d2608014963c",
+    "elapsed_seconds": 6.794351123739034,
+    "peak_gpu_memory_gib": 0.5264191627502441
+}

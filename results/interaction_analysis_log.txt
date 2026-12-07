@@ -1,0 +1,121 @@
+=====================================================================================
+DEGRADATION INTERACTION AND ORDER ANALYSIS
+=====================================================================================
+Master results verified: 78 conditions
+Bootstrap distributions verified
+
+COMBINED DEGRADATION INTERACTIONS
+c1_resize_jpeg_light <- ['resize_75_bilinear', 'jpeg_q90']
+c1_resize_jpeg_moderate <- ['resize_50_bilinear', 'jpeg_q70']
+c1_resize_jpeg_severe <- ['resize_25_bilinear', 'jpeg_q30']
+c2_crop_jpeg_light <- ['crop_90', 'jpeg_q90']
+c2_crop_jpeg_moderate <- ['crop_75', 'jpeg_q70']
+c2_crop_jpeg_severe <- ['crop_60', 'jpeg_q30']
+c3_blur_jpeg_light <- ['blur_sigma_0p5', 'jpeg_q90']
+c3_blur_jpeg_moderate <- ['blur_sigma_1p0', 'jpeg_q70']
+c3_blur_jpeg_severe <- ['blur_sigma_2p0', 'jpeg_q30']
+c4_resize_blur_light <- ['resize_75_bilinear', 'blur_sigma_0p5']
+c4_resize_blur_moderate <- ['resize_50_bilinear', 'blur_sigma_1p0']
+c4_resize_blur_severe <- ['resize_25_bilinear', 'blur_sigma_2p0']
+c5_crop_resize_jpeg_light <- ['crop_90', 'resize_75_bilinear', 'jpeg_q90']
+c5_crop_resize_jpeg_moderate <- ['crop_75', 'resize_50_bilinear', 'jpeg_q70']
+c5_crop_resize_jpeg_severe <- ['crop_60', 'resize_25_bilinear', 'jpeg_q30']
+c6_blur_resize_jpeg_light <- ['blur_sigma_0p5', 'resize_75_bilinear', 'jpeg_q90']
+c6_blur_resize_jpeg_moderate <- ['blur_sigma_1p0', 'resize_50_bilinear', 'jpeg_q70']
+c6_blur_resize_jpeg_severe <- ['blur_sigma_2p0', 'resize_25_bilinear', 'jpeg_q30']
+c7_resize_webp_light <- ['resize_75_bilinear', 'webp_q90']
+c7_resize_webp_moderate <- ['resize_50_bilinear', 'webp_q70']
+c7_resize_webp_severe <- ['resize_25_bilinear', 'webp_q30']
+c8_crop_webp_light <- ['crop_90', 'webp_q90']
+c8_crop_webp_moderate <- ['crop_75', 'webp_q70']
+c8_crop_webp_severe <- ['crop_60', 'webp_q30']
+c9_blur_webp_light <- ['blur_sigma_0p5', 'webp_q90']
+c9_blur_webp_moderate <- ['blur_sigma_1p0', 'webp_q70']
+c9_blur_webp_severe <- ['blur_sigma_2p0', 'webp_q30']
+
+ROC-AUC INTERACTION ANALYSIS
+combination_id severity  expected_additive_loss  observed_combined_loss  interaction_score  interaction_ci_lower  interaction_ci_upper interaction_classification
+            C1    light                0.008748                0.007831          -0.000916             -0.002638              0.000811               inconclusive
+            C1 moderate                0.037672                0.053344           0.015672              0.009611              0.021780              amplification
+            C1   severe                0.204251                0.204780           0.000528             -0.015259              0.015641               inconclusive
+            C2    light                0.005319                0.004208          -0.001111             -0.002369              0.000056               inconclusive
+            C2 moderate                0.023985                0.028796           0.004811              0.001530              0.008181              amplification
+            C2   severe                0.106029                0.118552           0.012524              0.003992              0.020886              amplification
+            C3    light                0.005004                0.004170          -0.000834             -0.002087              0.000295               inconclusive
+            C3 moderate                0.031765                0.044671           0.012906              0.007019              0.018899              amplification
+            C3   severe                0.154867                0.187234           0.032367              0.017265              0.047060              amplification
+            C4    light                0.011022                0.009120          -0.001902             -0.003606             -0.000278                attenuation
+            C4 moderate                0.031839                0.028110          -0.003729             -0.008729              0.000622               inconclusive
+            C4   severe                0.160409                0.097830          -0.062579             -0.074491             -0.051115                attenuation
+            C5    light                0.012702                0.009445          -0.003257             -0.006397             -0.000068                attenuation
+            C5 moderate                0.042858                0.062623           0.019765              0.011301              0.027811              amplification
+            C5   severe                0.210926                0.220981           0.010056             -0.009287              0.028282               inconclusive
+            C6    light                0.012387                0.010313          -0.002074             -0.005174              0.001141               inconclusive
+            C6 moderate                0.050638                0.066318           0.015679              0.006314              0.024526              amplification
+            C6   severe                0.259764                0.226002          -0.033762             -0.059036             -0.010514                attenuation
+            C7    light                0.011257                0.015789           0.004533              0.001845              0.007436              amplification
+            C7 moderate                0.037192                0.096149           0.058957              0.048691              0.069271              amplification
+            C7   severe                0.161543                0.147893          -0.013649             -0.025848             -0.002297                attenuation
+            C8    light                0.007828                0.008238           0.000410             -0.001042              0.001727               inconclusive
+            C8 moderate                0.023505                0.032772           0.009267              0.005345              0.013287              amplification
+            C8   severe                0.063320                0.093068           0.029749              0.021621              0.037751              amplification
+            C9    light                0.007512                0.009026           0.001514             -0.000057              0.003199               inconclusive
+            C9 moderate                0.031285                0.082339           0.051053              0.041351              0.060974              amplification
+            C9   severe                0.112158                0.147366           0.035208              0.022870              0.047330              amplification
+
+INTERACTION CLASSIFICATION COUNTS
+  metric interaction_classification  conditions
+accuracy              amplification           8
+accuracy                attenuation          13
+accuracy  bounded_metric_limitation           1
+accuracy               inconclusive           5
+      f1              amplification          12
+      f1                attenuation           4
+      f1  bounded_metric_limitation           7
+      f1               inconclusive           4
+  recall              amplification          13
+  recall                attenuation           3
+  recall  bounded_metric_limitation           9
+  recall               inconclusive           2
+ roc_auc              amplification          13
+ roc_auc                attenuation           5
+ roc_auc               inconclusive           9
+
+LARGEST FEASIBLE ROC-AUC INTERACTION
+Condition: c7_resize_webp_moderate
+Interaction score: 0.058957110609480945
+95% confidence interval: [np.float64(0.04869127163280634), np.float64(0.06927076749435672)]
+Classification: amplification
+
+ROC-AUC ORDER SENSITIVITY BY FAMILY
+ metric order_id  mean_absolute_difference  mean_signed_difference  max_absolute_difference  pointwise_ci_excludes_zero_count  comparisons
+roc_auc       T3                  0.050708                0.050194                 0.123454                                 2            3
+roc_auc       T1                  0.042026                0.041948                 0.096814                                 2            3
+roc_auc       T7                  0.040570                0.040570                 0.068603                                 2            3
+roc_auc       T5                  0.027645                0.027645                 0.054211                                 3            3
+roc_auc       T2                  0.011886               -0.011886                 0.026507                                 3            3
+roc_auc       T4                  0.005827               -0.005646                 0.015764                                 2            3
+roc_auc       T6                  0.000917               -0.000089                 0.001508                                 0            3
+
+ROC-AUC ORDER SENSITIVITY BY SEVERITY
+ metric severity  mean_absolute_difference  mean_signed_difference  max_absolute_difference  pointwise_ci_excludes_zero_count  comparisons
+roc_auc    light                  0.001046                0.000550                 0.003746                                 2            7
+roc_auc moderate                  0.024826                0.022041                 0.054211                                 6            7
+roc_auc   severe                  0.051090                0.038582                 0.123454                                 6            7
+combined_interaction_analysis.csv: 108 rows VERIFIED
+order_sensitivity_analysis.csv: 84 rows VERIFIED
+order_sensitivity_by_family.csv: 28 rows VERIFIED
+order_sensitivity_by_severity.csv: 12 rows VERIFIED
+
+=====================================================================================
+INTERACTION AND ORDER ANALYSIS COMPLETED
+=====================================================================================
+Combined conditions analyzed: 27
+Interaction records: 108
+Order comparisons analyzed: 21
+Order sensitivity records: 84
+Existing bootstrap distributions reused.
+Individual condition mapping: PASSED
+Bounded metric feasibility: CHECKED
+CSV read-back verification: PASSED
+No model inference performed.

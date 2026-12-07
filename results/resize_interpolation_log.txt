@@ -1,0 +1,647 @@
+=================================================================
+D2: RESIZE AND INTERPOLATION EXPERIMENTS
+=================================================================
+=================================================================
+FROZEN EXPERIMENT CONFIGURATION
+=================================================================
+GPU: NVIDIA GeForce RTX 2080 Ti
+Best epoch: 5
+Threshold: 0.8183331490
+Baseline ROC-AUC: 0.9964800601956358
+Baseline accuracy: 0.976161369193154
+Checkpoint identity: VERIFIED
+Manifest identity: VERIFIED
+Model frozen: YES
+
+Experiment 1/12
+
+=================================================================
+CONDITION: resize_75_nearest
+=================================================================
+Parameters: {'experiment': 'D2', 'degradation': 'resize_reconstruct', 'scale': 0.75, 'scale_percent': 75, 'reference_size': 256, 'downsampled_size': 192, 'output_size': 256, 'downsampling_method': 'bicubic', 'reconstruction_method': 'nearest', 'additional_jpeg_compression': False}
+Test manifest identity verified.
+Batch 10/52 | Elapsed: 5.8s
+Batch 20/52 | Elapsed: 11.2s
+Batch 30/52 | Elapsed: 16.7s
+Batch 40/52 | Elapsed: 22.1s
+Batch 50/52 | Elapsed: 27.5s
+Batch 52/52 | Elapsed: 28.5s
+
+CONDITION RESULTS
+accuracy                    : 0.783619
+precision                   : 0.985294
+recall                      : 0.536000
+f1                          : 0.694301
+roc_auc                     : 0.977713
+specificity                 : 0.993228
+fpr                         : 0.006772
+fnr                         : 0.464000
+roc_auc_drop                : 0.018767
+accuracy_drop               : 0.192543
+f1_drop                     : 0.279991
+
+Image quality:
+Mean finite PSNR: 28.891232051293798
+Mean SSIM: 0.9073596670390052
+
+Prediction flip analysis:
+correct_to_correct          : 1258
+correct_to_incorrect        : 339
+incorrect_to_correct        : 24
+incorrect_to_incorrect      : 15
+
+Saved files:
+/mnt/vstor/courses/csds465/kxd457/Final_project/results/robustness/predictions/resize_75_nearest.csv
+/mnt/vstor/courses/csds465/kxd457/Final_project/results/robustness/metrics/resize_75_nearest.json
+
+Condition completed in 28.58s
+
+Experiment 2/12
+
+=================================================================
+CONDITION: resize_75_bilinear
+=================================================================
+Parameters: {'experiment': 'D2', 'degradation': 'resize_reconstruct', 'scale': 0.75, 'scale_percent': 75, 'reference_size': 256, 'downsampled_size': 192, 'output_size': 256, 'downsampling_method': 'bicubic', 'reconstruction_method': 'bilinear', 'additional_jpeg_compression': False}
+Test manifest identity verified.
+Batch 10/52 | Elapsed: 5.7s
+Batch 20/52 | Elapsed: 11.3s
+Batch 30/52 | Elapsed: 16.7s
+Batch 40/52 | Elapsed: 22.2s
+Batch 50/52 | Elapsed: 27.5s
+Batch 52/52 | Elapsed: 28.4s
+
+CONDITION RESULTS
+accuracy                    : 0.949878
+precision                   : 0.937173
+recall                      : 0.954667
+f1                          : 0.945839
+roc_auc                     : 0.989097
+specificity                 : 0.945824
+fpr                         : 0.054176
+fnr                         : 0.045333
+roc_auc_drop                : 0.007383
+accuracy_drop               : 0.026284
+f1_drop                     : 0.028453
+
+Image quality:
+Mean finite PSNR: 31.037996042389228
+Mean SSIM: 0.9207399571970906
+
+Prediction flip analysis:
+correct_to_correct          : 1545
+correct_to_incorrect        : 52
+incorrect_to_correct        : 9
+incorrect_to_incorrect      : 30
+
+Saved files:
+/mnt/vstor/courses/csds465/kxd457/Final_project/results/robustness/predictions/resize_75_bilinear.csv
+/mnt/vstor/courses/csds465/kxd457/Final_project/results/robustness/metrics/resize_75_bilinear.json
+
+Condition completed in 28.45s
+
+Experiment 3/12
+
+=================================================================
+CONDITION: resize_75_bicubic
+=================================================================
+Parameters: {'experiment': 'D2', 'degradation': 'resize_reconstruct', 'scale': 0.75, 'scale_percent': 75, 'reference_size': 256, 'downsampled_size': 192, 'output_size': 256, 'downsampling_method': 'bicubic', 'reconstruction_method': 'bicubic', 'additional_jpeg_compression': False}
+Test manifest identity verified.
+Batch 10/52 | Elapsed: 5.7s
+Batch 20/52 | Elapsed: 11.2s
+Batch 30/52 | Elapsed: 17.0s
+Batch 40/52 | Elapsed: 22.6s
+Batch 50/52 | Elapsed: 28.4s
+Batch 52/52 | Elapsed: 29.0s
+
+CONDITION RESULTS
+accuracy                    : 0.948655
+precision                   : 0.924745
+recall                      : 0.966667
+f1                          : 0.945241
+roc_auc                     : 0.989851
+specificity                 : 0.933409
+fpr                         : 0.066591
+fnr                         : 0.033333
+roc_auc_drop                : 0.006629
+accuracy_drop               : 0.027506
+f1_drop                     : 0.029050
+
+Image quality:
+Mean finite PSNR: 32.66428886659502
+Mean SSIM: 0.9423712954575216
+
+Prediction flip analysis:
+correct_to_correct          : 1545
+correct_to_incorrect        : 52
+incorrect_to_correct        : 7
+incorrect_to_incorrect      : 32
+
+Saved files:
+/mnt/vstor/courses/csds465/kxd457/Final_project/results/robustness/predictions/resize_75_bicubic.csv
+/mnt/vstor/courses/csds465/kxd457/Final_project/results/robustness/metrics/resize_75_bicubic.json
+
+Condition completed in 29.06s
+
+Experiment 4/12
+
+=================================================================
+CONDITION: resize_75_lanczos
+=================================================================
+Parameters: {'experiment': 'D2', 'degradation': 'resize_reconstruct', 'scale': 0.75, 'scale_percent': 75, 'reference_size': 256, 'downsampled_size': 192, 'output_size': 256, 'downsampling_method': 'bicubic', 'reconstruction_method': 'lanczos', 'additional_jpeg_compression': False}
+Test manifest identity verified.
+Batch 10/52 | Elapsed: 5.9s
+Batch 20/52 | Elapsed: 11.6s
+Batch 30/52 | Elapsed: 17.3s
+Batch 40/52 | Elapsed: 23.0s
+Batch 50/52 | Elapsed: 28.7s
+Batch 52/52 | Elapsed: 29.0s
+
+CONDITION RESULTS
+accuracy                    : 0.946210
+precision                   : 0.909653
+recall                      : 0.980000
+f1                          : 0.943517
+roc_auc                     : 0.989682
+specificity                 : 0.917607
+fpr                         : 0.082393
+fnr                         : 0.020000
+roc_auc_drop                : 0.006798
+accuracy_drop               : 0.029951
+f1_drop                     : 0.030774
+
+Image quality:
+Mean finite PSNR: 33.49665893742705
+Mean SSIM: 0.9503492733973832
+
+Prediction flip analysis:
+correct_to_correct          : 1540
+correct_to_incorrect        : 57
+incorrect_to_correct        : 8
+incorrect_to_incorrect      : 31
+
+Saved files:
+/mnt/vstor/courses/csds465/kxd457/Final_project/results/robustness/predictions/resize_75_lanczos.csv
+/mnt/vstor/courses/csds465/kxd457/Final_project/results/robustness/metrics/resize_75_lanczos.json
+
+Condition completed in 29.02s
+
+Experiment 5/12
+
+=================================================================
+CONDITION: resize_50_nearest
+=================================================================
+Parameters: {'experiment': 'D2', 'degradation': 'resize_reconstruct', 'scale': 0.5, 'scale_percent': 50, 'reference_size': 256, 'downsampled_size': 128, 'output_size': 256, 'downsampling_method': 'bicubic', 'reconstruction_method': 'nearest', 'additional_jpeg_compression': False}
+Test manifest identity verified.
+Batch 10/52 | Elapsed: 5.4s
+Batch 20/52 | Elapsed: 10.8s
+Batch 30/52 | Elapsed: 16.2s
+Batch 40/52 | Elapsed: 21.6s
+Batch 50/52 | Elapsed: 27.0s
+Batch 52/52 | Elapsed: 28.0s
+
+CONDITION RESULTS
+accuracy                    : 0.555012
+precision                   : 0.958333
+recall                      : 0.030667
+f1                          : 0.059432
+roc_auc                     : 0.765904
+specificity                 : 0.998871
+fpr                         : 0.001129
+fnr                         : 0.969333
+roc_auc_drop                : 0.230576
+accuracy_drop               : 0.421149
+f1_drop                     : 0.914860
+
+Image quality:
+Mean finite PSNR: 26.717650968852126
+Mean SSIM: 0.8338671300624191
+
+Prediction flip analysis:
+correct_to_correct          : 881
+correct_to_incorrect        : 716
+incorrect_to_correct        : 27
+incorrect_to_incorrect      : 12
+
+Saved files:
+/mnt/vstor/courses/csds465/kxd457/Final_project/results/robustness/predictions/resize_50_nearest.csv
+/mnt/vstor/courses/csds465/kxd457/Final_project/results/robustness/metrics/resize_50_nearest.json
+
+Condition completed in 28.00s
+
+Experiment 6/12
+
+=================================================================
+CONDITION: resize_50_bilinear
+=================================================================
+Parameters: {'experiment': 'D2', 'degradation': 'resize_reconstruct', 'scale': 0.5, 'scale_percent': 50, 'reference_size': 256, 'downsampled_size': 128, 'output_size': 256, 'downsampling_method': 'bicubic', 'reconstruction_method': 'bilinear', 'additional_jpeg_compression': False}
+Test manifest identity verified.
+Batch 10/52 | Elapsed: 5.6s
+Batch 20/52 | Elapsed: 11.1s
+Batch 30/52 | Elapsed: 16.5s
+Batch 40/52 | Elapsed: 21.9s
+Batch 50/52 | Elapsed: 27.5s
+Batch 52/52 | Elapsed: 28.5s
+
+CONDITION RESULTS
+accuracy                    : 0.822127
+precision                   : 0.981132
+recall                      : 0.624000
+f1                          : 0.762836
+roc_auc                     : 0.977607
+specificity                 : 0.989842
+fpr                         : 0.010158
+fnr                         : 0.376000
+roc_auc_drop                : 0.018873
+accuracy_drop               : 0.154034
+f1_drop                     : 0.211455
+
+Image quality:
+Mean finite PSNR: 27.373039477114578
+Mean SSIM: 0.8256495870721476
+
+Prediction flip analysis:
+correct_to_correct          : 1324
+correct_to_incorrect        : 273
+incorrect_to_correct        : 21
+incorrect_to_incorrect      : 18
+
+Saved files:
+/mnt/vstor/courses/csds465/kxd457/Final_project/results/robustness/predictions/resize_50_bilinear.csv
+/mnt/vstor/courses/csds465/kxd457/Final_project/results/robustness/metrics/resize_50_bilinear.json
+
+Condition completed in 28.55s
+
+Experiment 7/12
+
+=================================================================
+CONDITION: resize_50_bicubic
+=================================================================
+Parameters: {'experiment': 'D2', 'degradation': 'resize_reconstruct', 'scale': 0.5, 'scale_percent': 50, 'reference_size': 256, 'downsampled_size': 128, 'output_size': 256, 'downsampling_method': 'bicubic', 'reconstruction_method': 'bicubic', 'additional_jpeg_compression': False}
+Test manifest identity verified.
+Batch 10/52 | Elapsed: 5.7s
+Batch 20/52 | Elapsed: 11.2s
+Batch 30/52 | Elapsed: 16.7s
+Batch 40/52 | Elapsed: 22.1s
+Batch 50/52 | Elapsed: 27.6s
+Batch 52/52 | Elapsed: 28.6s
+
+CONDITION RESULTS
+accuracy                    : 0.835575
+precision                   : 0.983903
+recall                      : 0.652000
+f1                          : 0.784282
+roc_auc                     : 0.980992
+specificity                 : 0.990971
+fpr                         : 0.009029
+fnr                         : 0.348000
+roc_auc_drop                : 0.015488
+accuracy_drop               : 0.140587
+f1_drop                     : 0.190009
+
+Image quality:
+Mean finite PSNR: 28.434473694623378
+Mean SSIM: 0.8572669417439402
+
+Prediction flip analysis:
+correct_to_correct          : 1346
+correct_to_incorrect        : 251
+incorrect_to_correct        : 21
+incorrect_to_incorrect      : 18
+
+Saved files:
+/mnt/vstor/courses/csds465/kxd457/Final_project/results/robustness/predictions/resize_50_bicubic.csv
+/mnt/vstor/courses/csds465/kxd457/Final_project/results/robustness/metrics/resize_50_bicubic.json
+
+Condition completed in 28.64s
+
+Experiment 8/12
+
+=================================================================
+CONDITION: resize_50_lanczos
+=================================================================
+Parameters: {'experiment': 'D2', 'degradation': 'resize_reconstruct', 'scale': 0.5, 'scale_percent': 50, 'reference_size': 256, 'downsampled_size': 128, 'output_size': 256, 'downsampling_method': 'bicubic', 'reconstruction_method': 'lanczos', 'additional_jpeg_compression': False}
+Test manifest identity verified.
+Batch 10/52 | Elapsed: 5.8s
+Batch 20/52 | Elapsed: 11.3s
+Batch 30/52 | Elapsed: 16.8s
+Batch 40/52 | Elapsed: 22.4s
+Batch 50/52 | Elapsed: 27.8s
+Batch 52/52 | Elapsed: 28.8s
+
+CONDITION RESULTS
+accuracy                    : 0.888142
+precision                   : 0.979695
+recall                      : 0.772000
+f1                          : 0.863535
+roc_auc                     : 0.984710
+specificity                 : 0.986456
+fpr                         : 0.013544
+fnr                         : 0.228000
+roc_auc_drop                : 0.011770
+accuracy_drop               : 0.088020
+f1_drop                     : 0.110757
+
+Image quality:
+Mean finite PSNR: 28.891378277647117
+Mean SSIM: 0.8677445959341171
+
+Prediction flip analysis:
+correct_to_correct          : 1432
+correct_to_incorrect        : 165
+incorrect_to_correct        : 21
+incorrect_to_incorrect      : 18
+
+Saved files:
+/mnt/vstor/courses/csds465/kxd457/Final_project/results/robustness/predictions/resize_50_lanczos.csv
+/mnt/vstor/courses/csds465/kxd457/Final_project/results/robustness/metrics/resize_50_lanczos.json
+
+Condition completed in 28.81s
+
+Experiment 9/12
+
+=================================================================
+CONDITION: resize_25_nearest
+=================================================================
+Parameters: {'experiment': 'D2', 'degradation': 'resize_reconstruct', 'scale': 0.25, 'scale_percent': 25, 'reference_size': 256, 'downsampled_size': 64, 'output_size': 256, 'downsampling_method': 'bicubic', 'reconstruction_method': 'nearest', 'additional_jpeg_compression': False}
+Test manifest identity verified.
+Batch 10/52 | Elapsed: 5.4s
+Batch 20/52 | Elapsed: 10.8s
+Batch 30/52 | Elapsed: 16.1s
+Batch 40/52 | Elapsed: 21.3s
+Batch 50/52 | Elapsed: 26.5s
+Batch 52/52 | Elapsed: 27.3s
+
+CONDITION RESULTS
+accuracy                    : 0.551345
+precision                   : 1.000000
+recall                      : 0.021333
+f1                          : 0.041775
+roc_auc                     : 0.615269
+specificity                 : 1.000000
+fpr                         : 0.000000
+fnr                         : 0.978667
+roc_auc_drop                : 0.381211
+accuracy_drop               : 0.424817
+f1_drop                     : 0.932516
+
+Image quality:
+Mean finite PSNR: 22.810291806865692
+Mean SSIM: 0.6273344512719568
+
+Prediction flip analysis:
+correct_to_correct          : 874
+correct_to_incorrect        : 723
+incorrect_to_correct        : 28
+incorrect_to_incorrect      : 11
+
+Saved files:
+/mnt/vstor/courses/csds465/kxd457/Final_project/results/robustness/predictions/resize_25_nearest.csv
+/mnt/vstor/courses/csds465/kxd457/Final_project/results/robustness/metrics/resize_25_nearest.json
+
+Condition completed in 27.37s
+
+Experiment 10/12
+
+=================================================================
+CONDITION: resize_25_bilinear
+=================================================================
+Parameters: {'experiment': 'D2', 'degradation': 'resize_reconstruct', 'scale': 0.25, 'scale_percent': 25, 'reference_size': 256, 'downsampled_size': 64, 'output_size': 256, 'downsampling_method': 'bicubic', 'reconstruction_method': 'bilinear', 'additional_jpeg_compression': False}
+Test manifest identity verified.
+Batch 10/52 | Elapsed: 5.4s
+Batch 20/52 | Elapsed: 11.0s
+Batch 30/52 | Elapsed: 16.3s
+Batch 40/52 | Elapsed: 21.8s
+Batch 50/52 | Elapsed: 27.2s
+Batch 52/52 | Elapsed: 27.9s
+
+CONDITION RESULTS
+accuracy                    : 0.583130
+precision                   : 0.985714
+recall                      : 0.092000
+f1                          : 0.168293
+roc_auc                     : 0.891583
+specificity                 : 0.998871
+fpr                         : 0.001129
+fnr                         : 0.908000
+roc_auc_drop                : 0.104897
+accuracy_drop               : 0.393032
+f1_drop                     : 0.805999
+
+Image quality:
+Mean finite PSNR: 23.601958491245806
+Mean SSIM: 0.6529081786005639
+
+Prediction flip analysis:
+correct_to_correct          : 926
+correct_to_incorrect        : 671
+incorrect_to_correct        : 28
+incorrect_to_incorrect      : 11
+
+Saved files:
+/mnt/vstor/courses/csds465/kxd457/Final_project/results/robustness/predictions/resize_25_bilinear.csv
+/mnt/vstor/courses/csds465/kxd457/Final_project/results/robustness/metrics/resize_25_bilinear.json
+
+Condition completed in 27.91s
+
+Experiment 11/12
+
+=================================================================
+CONDITION: resize_25_bicubic
+=================================================================
+Parameters: {'experiment': 'D2', 'degradation': 'resize_reconstruct', 'scale': 0.25, 'scale_percent': 25, 'reference_size': 256, 'downsampled_size': 64, 'output_size': 256, 'downsampling_method': 'bicubic', 'reconstruction_method': 'bicubic', 'additional_jpeg_compression': False}
+Test manifest identity verified.
+Batch 10/52 | Elapsed: 5.5s
+Batch 20/52 | Elapsed: 11.0s
+Batch 30/52 | Elapsed: 16.4s
+Batch 40/52 | Elapsed: 22.0s
+Batch 50/52 | Elapsed: 27.4s
+Batch 52/52 | Elapsed: 28.3s
+
+CONDITION RESULTS
+accuracy                    : 0.595966
+precision                   : 0.989011
+recall                      : 0.120000
+f1                          : 0.214031
+roc_auc                     : 0.912221
+specificity                 : 0.998871
+fpr                         : 0.001129
+fnr                         : 0.880000
+roc_auc_drop                : 0.084259
+accuracy_drop               : 0.380196
+f1_drop                     : 0.760260
+
+Image quality:
+Mean finite PSNR: 24.16777251772833
+Mean SSIM: 0.6781315506038016
+
+Prediction flip analysis:
+correct_to_correct          : 947
+correct_to_incorrect        : 650
+incorrect_to_correct        : 28
+incorrect_to_incorrect      : 11
+
+Saved files:
+/mnt/vstor/courses/csds465/kxd457/Final_project/results/robustness/predictions/resize_25_bicubic.csv
+/mnt/vstor/courses/csds465/kxd457/Final_project/results/robustness/metrics/resize_25_bicubic.json
+
+Condition completed in 28.39s
+
+Experiment 12/12
+
+=================================================================
+CONDITION: resize_25_lanczos
+=================================================================
+Parameters: {'experiment': 'D2', 'degradation': 'resize_reconstruct', 'scale': 0.25, 'scale_percent': 25, 'reference_size': 256, 'downsampled_size': 64, 'output_size': 256, 'downsampling_method': 'bicubic', 'reconstruction_method': 'lanczos', 'additional_jpeg_compression': False}
+Test manifest identity verified.
+Batch 10/52 | Elapsed: 5.6s
+Batch 20/52 | Elapsed: 11.1s
+Batch 30/52 | Elapsed: 16.5s
+Batch 40/52 | Elapsed: 22.1s
+Batch 50/52 | Elapsed: 27.6s
+Batch 52/52 | Elapsed: 28.3s
+
+CONDITION RESULTS
+accuracy                    : 0.626528
+precision                   : 0.986014
+recall                      : 0.188000
+f1                          : 0.315789
+roc_auc                     : 0.931559
+specificity                 : 0.997743
+fpr                         : 0.002257
+fnr                         : 0.812000
+roc_auc_drop                : 0.064921
+accuracy_drop               : 0.349633
+f1_drop                     : 0.658502
+
+Image quality:
+Mean finite PSNR: 24.401454378555833
+Mean SSIM: 0.6863839704481747
+
+Prediction flip analysis:
+correct_to_correct          : 998
+correct_to_incorrect        : 599
+incorrect_to_correct        : 27
+incorrect_to_incorrect      : 12
+
+Saved files:
+/mnt/vstor/courses/csds465/kxd457/Final_project/results/robustness/predictions/resize_25_lanczos.csv
+/mnt/vstor/courses/csds465/kxd457/Final_project/results/robustness/metrics/resize_25_lanczos.json
+
+Condition completed in 28.33s
+
+==========================================================================================
+RESIZE AND INTERPOLATION: FINAL SUMMARY
+==========================================================================================
+ scale_percent interpolation  accuracy  precision   recall       f1  roc_auc      fpr      fnr
+            75       nearest  0.783619   0.985294 0.536000 0.694301 0.977713 0.006772 0.464000
+            75      bilinear  0.949878   0.937173 0.954667 0.945839 0.989097 0.054176 0.045333
+            75       bicubic  0.948655   0.924745 0.966667 0.945241 0.989851 0.066591 0.033333
+            75       lanczos  0.946210   0.909653 0.980000 0.943517 0.989682 0.082393 0.020000
+            50       nearest  0.555012   0.958333 0.030667 0.059432 0.765904 0.001129 0.969333
+            50      bilinear  0.822127   0.981132 0.624000 0.762836 0.977607 0.010158 0.376000
+            50       bicubic  0.835575   0.983903 0.652000 0.784282 0.980992 0.009029 0.348000
+            50       lanczos  0.888142   0.979695 0.772000 0.863535 0.984710 0.013544 0.228000
+            25       nearest  0.551345   1.000000 0.021333 0.041775 0.615269 0.000000 0.978667
+            25      bilinear  0.583130   0.985714 0.092000 0.168293 0.891583 0.001129 0.908000
+            25       bicubic  0.595966   0.989011 0.120000 0.214031 0.912221 0.001129 0.880000
+            25       lanczos  0.626528   0.986014 0.188000 0.315789 0.931559 0.002257 0.812000
+
+ROC_AUC COMPARISON
+scale_percent       75       50       25
+interpolation                           
+nearest       0.977713 0.765904 0.615269
+bilinear      0.989097 0.977607 0.891583
+bicubic       0.989851 0.980992 0.912221
+lanczos       0.989682 0.984710 0.931559
+
+ACCURACY COMPARISON
+scale_percent       75       50       25
+interpolation                           
+nearest       0.783619 0.555012 0.551345
+bilinear      0.949878 0.822127 0.583130
+bicubic       0.948655 0.835575 0.595966
+lanczos       0.946210 0.888142 0.626528
+
+F1 COMPARISON
+scale_percent       75       50       25
+interpolation                           
+nearest       0.694301 0.059432 0.041775
+bilinear      0.945839 0.762836 0.168293
+bicubic       0.945241 0.784282 0.214031
+lanczos       0.943517 0.863535 0.315789
+
+RECALL COMPARISON
+scale_percent       75       50       25
+interpolation                           
+nearest       0.536000 0.030667 0.021333
+bilinear      0.954667 0.624000 0.092000
+bicubic       0.966667 0.652000 0.120000
+lanczos       0.980000 0.772000 0.188000
+
+MEAN_FINITE_PSNR COMPARISON
+scale_percent        75        50        25
+interpolation                              
+nearest       28.891232 26.717651 22.810292
+bilinear      31.037996 27.373039 23.601958
+bicubic       32.664289 28.434474 24.167773
+lanczos       33.496659 28.891378 24.401454
+
+MEAN_SSIM COMPARISON
+scale_percent       75       50       25
+interpolation                           
+nearest       0.907360 0.833867 0.627334
+bilinear      0.920740 0.825650 0.652908
+bicubic       0.942371 0.857267 0.678132
+lanczos       0.950349 0.867745 0.686384
+
+PERFORMANCE DROP
+ scale_percent interpolation  roc_auc_drop  accuracy_drop  f1_drop  mean_finite_psnr  mean_ssim
+            75       nearest      0.018767       0.192543 0.279991         28.891232   0.907360
+            75      bilinear      0.007383       0.026284 0.028453         31.037996   0.920740
+            75       bicubic      0.006629       0.027506 0.029050         32.664289   0.942371
+            75       lanczos      0.006798       0.029951 0.030774         33.496659   0.950349
+            50       nearest      0.230576       0.421149 0.914860         26.717651   0.833867
+            50      bilinear      0.018873       0.154034 0.211455         27.373039   0.825650
+            50       bicubic      0.015488       0.140587 0.190009         28.434474   0.857267
+            50       lanczos      0.011770       0.088020 0.110757         28.891378   0.867745
+            25       nearest      0.381211       0.424817 0.932516         22.810292   0.627334
+            25      bilinear      0.104897       0.393032 0.805999         23.601958   0.652908
+            25       bicubic      0.084259       0.380196 0.760260         24.167773   0.678132
+            25       lanczos      0.064921       0.349633 0.658502         24.401454   0.686384
+
+PREDICTION FLIP ANALYSIS
+ scale_percent interpolation  correct_to_correct  correct_to_incorrect  incorrect_to_correct  incorrect_to_incorrect  total_prediction_flips
+            75       nearest                1258                   339                    24                      15                     363
+            75      bilinear                1545                    52                     9                      30                      61
+            75       bicubic                1545                    52                     7                      32                      59
+            75       lanczos                1540                    57                     8                      31                      65
+            50       nearest                 881                   716                    27                      12                     743
+            50      bilinear                1324                   273                    21                      18                     294
+            50       bicubic                1346                   251                    21                      18                     272
+            50       lanczos                1432                   165                    21                      18                     186
+            25       nearest                 874                   723                    28                      11                     751
+            25      bilinear                 926                   671                    28                      11                     699
+            25       bicubic                 947                   650                    28                      11                     678
+            25       lanczos                 998                   599                    27                      12                     626
+
+BEST CONDITION BY ROC-AUC
+Condition: resize_75_bicubic
+ROC-AUC: 0.9898510158013544
+
+WORST CONDITION BY ROC-AUC
+Condition: resize_25_nearest
+ROC-AUC: 0.6152686230248308
+
+=================================================================
+D2 RESIZE AND INTERPOLATION COMPLETED
+=================================================================
+Completed conditions: 12
+Images per condition: 1636
+Total image evaluations: 19632
+Total duration: 5.73 minutes
+Model weights unchanged.
+Classification threshold unchanged.
+Reference dataset unchanged.
+
+Summary saved to:
+/mnt/vstor/courses/csds465/kxd457/Final_project/results/robustness/resize_interpolation_summary.csv

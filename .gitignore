@@ -1,0 +1,51 @@
+# Virtual environments
+/.venv/
+/venv/
+
+# Datasets
+/Dataset/
+/Standardized_Dataset/
+
+# Model checkpoints
+/checkpoints/
+*.pth
+*.pt
+*.ckpt
+
+# Preliminary center-cropping analysis
+/analysis/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Logs and temporary files
+/output.txt
+*.log
+*.tmp
+slurm-*.out
+
+# Editor and system files
+.vscode/
+.idea/
+.DS_Store
+
+# Credentials
+.env
+.env.*
+*.pem
+/output.txt
+*.log
+*.tmp
+slurm-*.out
+
+# Editor and system files
+.vscode/
+.idea/
+.DS_Store
+
+# Credentials
+.env
+.env.*
+*.pem
+*.key

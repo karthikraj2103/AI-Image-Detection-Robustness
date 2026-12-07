@@ -1,0 +1,21 @@
+{
+    "bootstrap_iterations": 2000,
+    "seed": 42,
+    "confidence_level": 0.95,
+    "confidence_interval_method": "percentile_pointwise",
+    "resampling": "stratified_paired_bootstrap",
+    "real_images": 886,
+    "ai_images": 750,
+    "alpha": 0.05,
+    "classification_threshold": 0.8183331489562988,
+    "mcnemar_test": "exact_two_sided",
+    "multiple_comparison_correction": "Holm-Bonferroni",
+    "holm_test_family": "all_98_mcnemar_comparisons",
+    "total_comparisons": 98,
+    "metrics": [
+        "roc_auc",
+        "accuracy",
+        "recall",
+        "f1"
+    ]
+}

@@ -1,0 +1,30 @@
+{
+    "architecture": "ResNet-50",
+    "pretrained_weights": "IMAGENET1K_V2",
+    "image_size": 256,
+    "batch_size": 32,
+    "learning_rate": 0.0001,
+    "weight_decay": 0.01,
+    "optimizer": "AdamW",
+    "optimizer_foreach": false,
+    "optimizer_fused": false,
+    "gradient_clipping": true,
+    "gradient_max_norm": 5.0,
+    "cudnn_deterministic": true,
+    "cudnn_benchmark": false,
+    "loss_function": "CrossEntropyLoss",
+    "seed": 42,
+    "num_workers": 2,
+    "precision": "float32",
+    "augmentation": false,
+    "checkpoint_metric": "validation_roc_auc",
+    "train_images": 7632,
+    "val_images": 1635,
+    "torch_version": "2.10.0+cu126",
+    "torchvision_version": "0.25.0+cu126",
+    "cuda_version": "12.6",
+    "class_mapping": {
+        "0": "Real",
+        "1": "AI-generated"
+    }
+}

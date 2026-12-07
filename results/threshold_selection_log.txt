@@ -1,0 +1,39 @@
+=================================================================
+VALIDATION THRESHOLD SELECTION
+=================================================================
+Best epoch: 5
+Saved validation ROC-AUC: 0.9971314500941619
+Validation batch 10/52
+Validation batch 20/52
+Validation batch 30/52
+Validation batch 40/52
+Validation batch 50/52
+Validation batch 52/52
+
+Validation images: 1635
+Real images: 885
+AI images: 750
+
+Reproduced ROC-AUC: 0.9971314500941619
+ROC-AUC difference: 0.0
+
+THRESHOLD COMPARISON
+    method  threshold  accuracy  precision   recall       f1  roc_auc  specificity      fpr      fnr
+   Default   0.500000  0.966972   0.941624 0.989333 0.964889 0.997131     0.948023 0.051977 0.010667
+  Youden_J   0.818333  0.979205   0.977333 0.977333 0.977333 0.997131     0.980791 0.019209 0.022667
+Maximum_F1   0.818333  0.979205   0.977333 0.977333 0.977333 0.997131     0.980791 0.019209 0.022667
+
+=================================================================
+SELECTED THRESHOLD
+=================================================================
+Method: Youden's J
+Threshold: 0.8183331490
+Youden J: 0.958124
+
+Saved files:
+results/threshold_comparison.csv
+results/validation_predictions.csv
+results/selected_threshold.json
+
+THRESHOLD SELECTION COMPLETED
+Test dataset has not been evaluated.

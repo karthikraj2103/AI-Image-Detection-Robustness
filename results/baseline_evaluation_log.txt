@@ -1,0 +1,45 @@
+=================================================================
+BASELINE TEST EVALUATION
+=================================================================
+Checkpoint identity verified.
+Best epoch: 5
+Validation ROC-AUC: 0.9971314500941619
+Frozen threshold: 0.8183331490
+GPU: NVIDIA GeForce RTX 2080 Ti
+
+Test images: 1636
+Validation batch 10/52
+Validation batch 20/52
+Validation batch 30/52
+Validation batch 40/52
+Validation batch 50/52
+Validation batch 52/52
+
+=================================================================
+BASELINE TEST RESULTS
+=================================================================
+accuracy       : 0.976161
+precision      : 0.963494
+recall         : 0.985333
+f1             : 0.974291
+roc_auc        : 0.996480
+specificity    : 0.968397
+fpr            : 0.031603
+fnr            : 0.014667
+
+Confusion matrix:
+                 Predicted
+                 Real       AI
+Actual Real       858        28
+Actual AI          11       739
+
+Correct predictions: 1597
+Incorrect predictions: 39
+
+Saved files:
+results/baseline_metrics.csv
+results/baseline_metrics.json
+results/baseline_predictions.csv
+
+BASELINE TEST EVALUATION COMPLETED
+Model weights and threshold unchanged.

@@ -1,0 +1,71 @@
+{
+    "threshold": 0.8183331489562988,
+    "accuracy": 0.9529339853300733,
+    "precision": 0.9654218533886584,
+    "recall": 0.9306666666666666,
+    "f1": 0.9477257298031229,
+    "roc_auc": 0.9923100075244545,
+    "specificity": 0.9717832957110609,
+    "fpr": 0.028216704288939052,
+    "fnr": 0.06933333333333333,
+    "tn": 861,
+    "fp": 25,
+    "fn": 52,
+    "tp": 698,
+    "baseline_roc_auc": 0.9964800601956358,
+    "roc_auc_drop": 0.004170052671181312,
+    "baseline_accuracy": 0.976161369193154,
+    "accuracy_drop": 0.023227383863080653,
+    "baseline_f1": 0.974291364535267,
+    "f1_drop": 0.026565634732144128,
+    "baseline_precision": 0.9634941329856584,
+    "precision_drop": -0.0019277204029999329,
+    "baseline_recall": 0.9853333333333333,
+    "recall_drop": 0.05466666666666664,
+    "correct_to_correct": 1546,
+    "correct_to_incorrect": 51,
+    "incorrect_to_correct": 13,
+    "incorrect_to_incorrect": 26,
+    "total_prediction_flips": 64,
+    "prediction_flip_rate": 0.039119804400977995,
+    "mean_true_class_confidence_change": -0.01664071297353257,
+    "quality_metrics_enabled": true,
+    "mean_finite_psnr": 34.14151629248026,
+    "identical_image_count": 0,
+    "mean_ssim": 0.9479124741954095,
+    "condition": "c3_blur_jpeg_light",
+    "parameters": {
+        "experiment": "combined_degradation",
+        "combination_id": "C3",
+        "severity": "light",
+        "operation_sequence": "blur -> jpeg",
+        "operations": [
+            [
+                "blur",
+                {
+                    "sigma": 0.5
+                }
+            ],
+            [
+                "jpeg",
+                {
+                    "quality": 90
+                }
+            ]
+        ],
+        "number_of_operations": 2,
+        "experimental_scope": "original_plan",
+        "quality_metrics_reason": "Spatially aligned",
+        "reference_format": "JPEG",
+        "reference_quality": 96,
+        "intermediate_image_size": 256,
+        "output_image_size": 256,
+        "webp_library_version": "1.6.0"
+    },
+    "test_images": 1636,
+    "best_epoch": 5,
+    "checkpoint_sha256": "5731cd1a08fe214d445206198737f47a11e4be280b4d457cc07cc61390bab0c2",
+    "manifest_sha256": "efbb770c200646f755c73d7a629323ed43afe93639cce6d0b329d2608014963c",
+    "elapsed_seconds": 30.169012097176164,
+    "peak_gpu_memory_gib": 0.5264191627502441
+}

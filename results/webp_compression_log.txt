@@ -1,0 +1,287 @@
+=================================================================
+D6: WEBP COMPRESSION EXPERIMENTS
+=================================================================
+WebP library version: 1.6.0
+=================================================================
+FROZEN EXPERIMENT CONFIGURATION
+=================================================================
+GPU: NVIDIA GeForce RTX 2080 Ti
+Best epoch: 5
+Threshold: 0.8183331490
+Baseline ROC-AUC: 0.9964800601956358
+Baseline accuracy: 0.976161369193154
+Checkpoint identity: VERIFIED
+Manifest identity: VERIFIED
+Model frozen: YES
+
+Existing JPEG results verified.
+
+Experiment 1/4
+
+=================================================================
+CONDITION: webp_q90
+=================================================================
+Parameters: {'experiment': 'D6', 'degradation': 'webp_compression', 'experimental_scope': 'supplementary_exploratory', 'reference_format': 'JPEG', 'reference_quality': 96, 'compression_format': 'WebP', 'webp_quality': 90, 'lossless': False, 'encoding_method': 4, 'webp_library_version': '1.6.0', 'chroma_subsampling': '4:2:0', 'image_size': 256, 'additional_compressions': 1}
+Test manifest identity verified.
+Batch 10/52 | Elapsed: 7.6s
+Batch 20/52 | Elapsed: 14.9s
+Batch 30/52 | Elapsed: 22.0s
+Batch 40/52 | Elapsed: 29.4s
+Batch 50/52 | Elapsed: 36.7s
+Batch 52/52 | Elapsed: 38.1s
+
+CONDITION RESULTS
+accuracy                    : 0.951711
+precision                   : 0.973202
+recall                      : 0.920000
+f1                          : 0.945853
+roc_auc                     : 0.992606
+specificity                 : 0.978555
+fpr                         : 0.021445
+fnr                         : 0.080000
+roc_auc_drop                : 0.003874
+accuracy_drop               : 0.024450
+f1_drop                     : 0.028438
+
+Image quality:
+Mean finite PSNR: 36.872346741099086
+Mean SSIM: 0.9661732848968305
+
+Prediction flip analysis:
+correct_to_correct          : 1545
+correct_to_incorrect        : 52
+incorrect_to_correct        : 12
+incorrect_to_incorrect      : 27
+
+Saved files:
+/mnt/vstor/courses/csds465/kxd457/Final_project/results/robustness/predictions/webp_q90.csv
+/mnt/vstor/courses/csds465/kxd457/Final_project/results/robustness/metrics/webp_q90.json
+
+Condition completed in 38.12s
+
+Experiment 2/4
+
+=================================================================
+CONDITION: webp_q70
+=================================================================
+Parameters: {'experiment': 'D6', 'degradation': 'webp_compression', 'experimental_scope': 'supplementary_exploratory', 'reference_format': 'JPEG', 'reference_quality': 96, 'compression_format': 'WebP', 'webp_quality': 70, 'lossless': False, 'encoding_method': 4, 'webp_library_version': '1.6.0', 'chroma_subsampling': '4:2:0', 'image_size': 256, 'additional_compressions': 1}
+Test manifest identity verified.
+Batch 10/52 | Elapsed: 7.1s
+Batch 20/52 | Elapsed: 13.8s
+Batch 30/52 | Elapsed: 20.5s
+Batch 40/52 | Elapsed: 27.4s
+Batch 50/52 | Elapsed: 34.2s
+Batch 52/52 | Elapsed: 35.4s
+
+CONDITION RESULTS
+accuracy                    : 0.816626
+precision                   : 0.982833
+recall                      : 0.610667
+f1                          : 0.753289
+roc_auc                     : 0.978161
+specificity                 : 0.990971
+fpr                         : 0.009029
+fnr                         : 0.389333
+roc_auc_drop                : 0.018319
+accuracy_drop               : 0.159535
+f1_drop                     : 0.221002
+
+Image quality:
+Mean finite PSNR: 32.93020203646259
+Mean SSIM: 0.9269399058236664
+
+Prediction flip analysis:
+correct_to_correct          : 1316
+correct_to_incorrect        : 281
+incorrect_to_correct        : 20
+incorrect_to_incorrect      : 19
+
+Saved files:
+/mnt/vstor/courses/csds465/kxd457/Final_project/results/robustness/predictions/webp_q70.csv
+/mnt/vstor/courses/csds465/kxd457/Final_project/results/robustness/metrics/webp_q70.json
+
+Condition completed in 35.47s
+
+Experiment 3/4
+
+=================================================================
+CONDITION: webp_q50
+=================================================================
+Parameters: {'experiment': 'D6', 'degradation': 'webp_compression', 'experimental_scope': 'supplementary_exploratory', 'reference_format': 'JPEG', 'reference_quality': 96, 'compression_format': 'WebP', 'webp_quality': 50, 'lossless': False, 'encoding_method': 4, 'webp_library_version': '1.6.0', 'chroma_subsampling': '4:2:0', 'image_size': 256, 'additional_compressions': 1}
+Test manifest identity verified.
+Batch 10/52 | Elapsed: 7.2s
+Batch 20/52 | Elapsed: 13.9s
+Batch 30/52 | Elapsed: 20.6s
+Batch 40/52 | Elapsed: 27.4s
+Batch 50/52 | Elapsed: 34.2s
+Batch 52/52 | Elapsed: 35.3s
+
+CONDITION RESULTS
+accuracy                    : 0.743888
+precision                   : 0.982507
+recall                      : 0.449333
+f1                          : 0.616651
+roc_auc                     : 0.967017
+specificity                 : 0.993228
+fpr                         : 0.006772
+fnr                         : 0.550667
+roc_auc_drop                : 0.029463
+accuracy_drop               : 0.232274
+f1_drop                     : 0.357640
+
+Image quality:
+Mean finite PSNR: 31.622160217165465
+Mean SSIM: 0.906589016402864
+
+Prediction flip analysis:
+correct_to_correct          : 1195
+correct_to_incorrect        : 402
+incorrect_to_correct        : 22
+incorrect_to_incorrect      : 17
+
+Saved files:
+/mnt/vstor/courses/csds465/kxd457/Final_project/results/robustness/predictions/webp_q50.csv
+/mnt/vstor/courses/csds465/kxd457/Final_project/results/robustness/metrics/webp_q50.json
+
+Condition completed in 35.33s
+
+Experiment 4/4
+
+=================================================================
+CONDITION: webp_q30
+=================================================================
+Parameters: {'experiment': 'D6', 'degradation': 'webp_compression', 'experimental_scope': 'supplementary_exploratory', 'reference_format': 'JPEG', 'reference_quality': 96, 'compression_format': 'WebP', 'webp_quality': 30, 'lossless': False, 'encoding_method': 4, 'webp_library_version': '1.6.0', 'chroma_subsampling': '4:2:0', 'image_size': 256, 'additional_compressions': 1}
+Test manifest identity verified.
+Batch 10/52 | Elapsed: 6.9s
+Batch 20/52 | Elapsed: 13.5s
+Batch 30/52 | Elapsed: 20.2s
+Batch 40/52 | Elapsed: 26.9s
+Batch 50/52 | Elapsed: 33.6s
+Batch 52/52 | Elapsed: 34.6s
+
+CONDITION RESULTS
+accuracy                    : 0.654645
+precision                   : 0.994652
+recall                      : 0.248000
+f1                          : 0.397012
+roc_auc                     : 0.939834
+specificity                 : 0.998871
+fpr                         : 0.001129
+fnr                         : 0.752000
+roc_auc_drop                : 0.056646
+accuracy_drop               : 0.321516
+f1_drop                     : 0.577280
+
+Image quality:
+Mean finite PSNR: 29.935688714948114
+Mean SSIM: 0.8745730076008088
+
+Prediction flip analysis:
+correct_to_correct          : 1044
+correct_to_incorrect        : 553
+incorrect_to_correct        : 27
+incorrect_to_incorrect      : 12
+
+Saved files:
+/mnt/vstor/courses/csds465/kxd457/Final_project/results/robustness/predictions/webp_q30.csv
+/mnt/vstor/courses/csds465/kxd457/Final_project/results/robustness/metrics/webp_q30.json
+
+Condition completed in 34.60s
+
+=====================================================================================
+WEBP COMPRESSION: FINAL PERFORMANCE SUMMARY
+=====================================================================================
+ webp_quality  accuracy  precision   recall       f1  roc_auc      fpr      fnr
+           90  0.951711   0.973202 0.920000 0.945853 0.992606 0.021445 0.080000
+           70  0.816626   0.982833 0.610667 0.753289 0.978161 0.009029 0.389333
+           50  0.743888   0.982507 0.449333 0.616651 0.967017 0.006772 0.550667
+           30  0.654645   0.994652 0.248000 0.397012 0.939834 0.001129 0.752000
+
+IMAGE QUALITY AND PERFORMANCE DROP
+ webp_quality  mean_finite_psnr  mean_ssim  roc_auc_drop  accuracy_drop  f1_drop  mean_true_class_confidence_change
+           90         36.872347   0.966173      0.003874       0.024450 0.028438                          -0.013608
+           70         32.930202   0.926940      0.018319       0.159535 0.221002                          -0.095295
+           50         31.622160   0.906589      0.029463       0.232274 0.357640                          -0.155753
+           30         29.935689   0.874573      0.056646       0.321516 0.577280                          -0.242349
+
+=====================================================================================
+JPEG VS WEBP COMPRESSION
+=====================================================================================
+
+ROC_AUC COMPARISON
+ quality  jpeg_roc_auc  webp_roc_auc  webp_minus_jpeg_roc_auc
+      90      0.995115      0.992606                -0.002509
+      70      0.977681      0.978161                 0.000480
+      50      0.944907      0.967017                 0.022110
+      30      0.897126      0.939834                 0.042709
+
+ACCURACY COMPARISON
+ quality  jpeg_accuracy  webp_accuracy  webp_minus_jpeg_accuracy
+      90       0.960269       0.951711                 -0.008557
+      70       0.732274       0.816626                  0.084352
+      50       0.603301       0.743888                  0.140587
+      30       0.554401       0.654645                  0.100244
+
+RECALL COMPARISON
+ quality  jpeg_recall  webp_recall  webp_minus_jpeg_recall
+      90     0.938667     0.920000               -0.018667
+      70     0.418667     0.610667                0.192000
+      50     0.134667     0.449333                0.314667
+      30     0.028000     0.248000                0.220000
+
+F1 COMPARISON
+ quality  jpeg_f1  webp_f1  webp_minus_jpeg_f1
+      90 0.955872 0.945853           -0.010019
+      70 0.589118 0.753289            0.164171
+      50 0.237368 0.616651            0.379284
+      30 0.054475 0.397012            0.342537
+
+FPR COMPARISON
+ quality  jpeg_fpr  webp_fpr  webp_minus_jpeg_fpr
+      90  0.021445  0.021445             0.000000
+      70  0.002257  0.009029             0.006772
+      50  0.000000  0.006772             0.006772
+      30  0.000000  0.001129             0.001129
+
+FNR COMPARISON
+ quality  jpeg_fnr  webp_fnr  webp_minus_jpeg_fnr
+      90  0.061333  0.080000             0.018667
+      70  0.581333  0.389333            -0.192000
+      50  0.865333  0.550667            -0.314667
+      30  0.972000  0.752000            -0.220000
+
+MEAN_FINITE_PSNR COMPARISON
+ quality  jpeg_mean_finite_psnr  webp_mean_finite_psnr  webp_minus_jpeg_mean_finite_psnr
+      90              37.712537              36.872347                         -0.840190
+      70              33.038669              32.930202                         -0.108467
+      50              31.228887              31.622160                          0.393273
+      30              29.557694              29.935689                          0.377995
+
+MEAN_SSIM COMPARISON
+ quality  jpeg_mean_ssim  webp_mean_ssim  webp_minus_jpeg_mean_ssim
+      90        0.966824        0.966173                  -0.000651
+      70        0.923750        0.926940                   0.003190
+      50        0.895174        0.906589                   0.011415
+      30        0.858936        0.874573                   0.015637
+
+PREDICTION FLIP ANALYSIS
+ webp_quality  correct_to_correct  correct_to_incorrect  incorrect_to_correct  incorrect_to_incorrect  total_prediction_flips
+           90                1545                    52                    12                      27                      64
+           70                1316                   281                    20                      19                     301
+           50                1195                   402                    22                      17                     424
+           30                1044                   553                    27                      12                     580
+
+=================================================================
+D6 WEBP COMPRESSION EXPERIMENTS COMPLETED
+=================================================================
+Completed conditions: 4
+Images per condition: 1636
+Total image evaluations: 6544
+Total duration: 2.42 minutes
+Model weights unchanged.
+Classification threshold unchanged.
+Reference dataset unchanged.
+
+Saved files:
+/mnt/vstor/courses/csds465/kxd457/Final_project/results/robustness/webp_compression_summary.csv
+/mnt/vstor/courses/csds465/kxd457/Final_project/results/robustness/jpeg_vs_webp.csv

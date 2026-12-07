@@ -1,0 +1,205 @@
+=================================================================
+RESNET-50 BASELINE TRAINING
+=================================================================
+Device: cuda:0
+GPU: NVIDIA GeForce RTX 2080 Ti
+
+Configuration:
+Training images: 7632
+Validation images: 1635
+Input resolution: 256
+Batch size: 32
+Total target epochs: 5
+Learning rate: 0.0001
+Weight decay: 0.01
+Gradient clipping max norm: 5.0
+Random seed: 42
+
+=================================================================
+EPOCH 1/5
+=================================================================
+Epoch 1 | Batch 20/239 | Loss: 0.6466 | Grad norm: 1.7943 | Clipped batches: 0 | Elapsed: 6.5s
+Epoch 1 | Batch 40/239 | Loss: 0.5878 | Grad norm: 1.9474 | Clipped batches: 0 | Elapsed: 12.2s
+Epoch 1 | Batch 60/239 | Loss: 0.5197 | Grad norm: 2.3973 | Clipped batches: 1 | Elapsed: 17.8s
+Epoch 1 | Batch 80/239 | Loss: 0.4531 | Grad norm: 4.3846 | Clipped batches: 2 | Elapsed: 23.5s
+Epoch 1 | Batch 100/239 | Loss: 0.4089 | Grad norm: 2.5288 | Clipped batches: 4 | Elapsed: 29.2s
+Epoch 1 | Batch 120/239 | Loss: 0.3735 | Grad norm: 4.0737 | Clipped batches: 4 | Elapsed: 35.0s
+Epoch 1 | Batch 140/239 | Loss: 0.3407 | Grad norm: 3.1210 | Clipped batches: 4 | Elapsed: 40.7s
+Epoch 1 | Batch 160/239 | Loss: 0.3205 | Grad norm: 2.9634 | Clipped batches: 5 | Elapsed: 46.4s
+Epoch 1 | Batch 180/239 | Loss: 0.3004 | Grad norm: 2.1449 | Clipped batches: 7 | Elapsed: 52.2s
+Epoch 1 | Batch 200/239 | Loss: 0.2833 | Grad norm: 2.5567 | Clipped batches: 8 | Elapsed: 58.0s
+Epoch 1 | Batch 220/239 | Loss: 0.2703 | Grad norm: 1.6830 | Clipped batches: 9 | Elapsed: 63.8s
+Epoch 1 | Batch 239/239 | Loss: 0.2601 | Grad norm: 4.7810 | Clipped batches: 11 | Elapsed: 69.2s
+Clipped batches: 11/239
+Maximum pre-clipping gradient norm: 10.1179
+
+EPOCH SUMMARY
+Metric                Train     Validation
+------------------------------------------
+loss                 0.2601         0.1184
+accuracy             0.8897         0.9554
+precision            0.8920         0.9226
+recall               0.8640         0.9853
+f1                   0.8778         0.9529
+roc_auc              0.9620         0.9949
+
+Epoch duration: 1.23 minutes
+Peak allocated GPU memory: 4.77 GiB
+New best model saved.
+Best validation ROC-AUC: 0.994936
+Best epoch: 1
+Latest checkpoint saved.
+
+=================================================================
+EPOCH 2/5
+=================================================================
+Epoch 2 | Batch 20/239 | Loss: 0.0900 | Grad norm: 0.9040 | Clipped batches: 2 | Elapsed: 6.0s
+Epoch 2 | Batch 40/239 | Loss: 0.0770 | Grad norm: 3.0919 | Clipped batches: 2 | Elapsed: 11.8s
+Epoch 2 | Batch 60/239 | Loss: 0.0745 | Grad norm: 4.6604 | Clipped batches: 2 | Elapsed: 17.6s
+Epoch 2 | Batch 80/239 | Loss: 0.0704 | Grad norm: 0.8791 | Clipped batches: 3 | Elapsed: 23.4s
+Epoch 2 | Batch 100/239 | Loss: 0.0689 | Grad norm: 0.7661 | Clipped batches: 3 | Elapsed: 29.2s
+Epoch 2 | Batch 120/239 | Loss: 0.0663 | Grad norm: 1.4371 | Clipped batches: 4 | Elapsed: 35.0s
+Epoch 2 | Batch 140/239 | Loss: 0.0632 | Grad norm: 0.8549 | Clipped batches: 5 | Elapsed: 40.9s
+Epoch 2 | Batch 160/239 | Loss: 0.0642 | Grad norm: 0.4886 | Clipped batches: 6 | Elapsed: 46.7s
+Epoch 2 | Batch 180/239 | Loss: 0.0640 | Grad norm: 1.2217 | Clipped batches: 6 | Elapsed: 52.5s
+Epoch 2 | Batch 200/239 | Loss: 0.0656 | Grad norm: 3.7514 | Clipped batches: 7 | Elapsed: 58.3s
+Epoch 2 | Batch 220/239 | Loss: 0.0672 | Grad norm: 2.3315 | Clipped batches: 8 | Elapsed: 64.2s
+Epoch 2 | Batch 239/239 | Loss: 0.0675 | Grad norm: 0.2559 | Clipped batches: 9 | Elapsed: 69.6s
+Clipped batches: 9/239
+Maximum pre-clipping gradient norm: 9.22203
+
+EPOCH SUMMARY
+Metric                Train     Validation
+------------------------------------------
+loss                 0.0675         0.0822
+accuracy             0.9786         0.9688
+precision            0.9728         0.9874
+recall               0.9809         0.9440
+f1                   0.9768         0.9652
+roc_auc              0.9970         0.9969
+
+Epoch duration: 1.23 minutes
+Peak allocated GPU memory: 4.77 GiB
+New best model saved.
+Best validation ROC-AUC: 0.996945
+Best epoch: 2
+Latest checkpoint saved.
+
+=================================================================
+EPOCH 3/5
+=================================================================
+Epoch 3 | Batch 20/239 | Loss: 0.0521 | Grad norm: 6.2328 | Clipped batches: 2 | Elapsed: 6.1s
+Epoch 3 | Batch 40/239 | Loss: 0.0476 | Grad norm: 4.6579 | Clipped batches: 2 | Elapsed: 11.9s
+Epoch 3 | Batch 60/239 | Loss: 0.0417 | Grad norm: 0.6923 | Clipped batches: 3 | Elapsed: 17.8s
+Epoch 3 | Batch 80/239 | Loss: 0.0398 | Grad norm: 1.1254 | Clipped batches: 3 | Elapsed: 23.6s
+Epoch 3 | Batch 100/239 | Loss: 0.0403 | Grad norm: 1.0056 | Clipped batches: 5 | Elapsed: 29.4s
+Epoch 3 | Batch 120/239 | Loss: 0.0394 | Grad norm: 1.4403 | Clipped batches: 5 | Elapsed: 35.3s
+Epoch 3 | Batch 140/239 | Loss: 0.0394 | Grad norm: 2.7102 | Clipped batches: 7 | Elapsed: 41.1s
+Epoch 3 | Batch 160/239 | Loss: 0.0408 | Grad norm: 3.0237 | Clipped batches: 7 | Elapsed: 46.9s
+Epoch 3 | Batch 180/239 | Loss: 0.0399 | Grad norm: 3.7133 | Clipped batches: 7 | Elapsed: 52.8s
+Epoch 3 | Batch 200/239 | Loss: 0.0403 | Grad norm: 0.2708 | Clipped batches: 7 | Elapsed: 58.6s
+Epoch 3 | Batch 220/239 | Loss: 0.0388 | Grad norm: 4.3103 | Clipped batches: 7 | Elapsed: 64.5s
+Epoch 3 | Batch 239/239 | Loss: 0.0407 | Grad norm: 5.7163 | Clipped batches: 10 | Elapsed: 69.9s
+Clipped batches: 10/239
+Maximum pre-clipping gradient norm: 10.2075
+
+EPOCH SUMMARY
+Metric                Train     Validation
+------------------------------------------
+loss                 0.0407         0.0768
+accuracy             0.9866         0.9706
+precision            0.9871         0.9769
+recall               0.9837         0.9587
+f1                   0.9854         0.9677
+roc_auc              0.9989         0.9964
+
+Epoch duration: 1.23 minutes
+Peak allocated GPU memory: 4.77 GiB
+Best validation ROC-AUC: 0.996945
+Best epoch: 2
+Latest checkpoint saved.
+
+=================================================================
+EPOCH 4/5
+=================================================================
+Epoch 4 | Batch 20/239 | Loss: 0.0197 | Grad norm: 2.2272 | Clipped batches: 0 | Elapsed: 6.1s
+Epoch 4 | Batch 40/239 | Loss: 0.0348 | Grad norm: 0.1484 | Clipped batches: 1 | Elapsed: 11.9s
+Epoch 4 | Batch 60/239 | Loss: 0.0299 | Grad norm: 0.5910 | Clipped batches: 1 | Elapsed: 17.8s
+Epoch 4 | Batch 80/239 | Loss: 0.0269 | Grad norm: 0.2618 | Clipped batches: 1 | Elapsed: 23.6s
+Epoch 4 | Batch 100/239 | Loss: 0.0265 | Grad norm: 3.0317 | Clipped batches: 1 | Elapsed: 29.4s
+Epoch 4 | Batch 120/239 | Loss: 0.0237 | Grad norm: 0.6868 | Clipped batches: 1 | Elapsed: 35.3s
+Epoch 4 | Batch 140/239 | Loss: 0.0235 | Grad norm: 0.0821 | Clipped batches: 1 | Elapsed: 41.1s
+Epoch 4 | Batch 160/239 | Loss: 0.0240 | Grad norm: 1.4643 | Clipped batches: 2 | Elapsed: 47.0s
+Epoch 4 | Batch 180/239 | Loss: 0.0228 | Grad norm: 0.1109 | Clipped batches: 2 | Elapsed: 52.8s
+Epoch 4 | Batch 200/239 | Loss: 0.0230 | Grad norm: 0.7306 | Clipped batches: 3 | Elapsed: 58.7s
+Epoch 4 | Batch 220/239 | Loss: 0.0228 | Grad norm: 0.1806 | Clipped batches: 4 | Elapsed: 64.5s
+Epoch 4 | Batch 239/239 | Loss: 0.0225 | Grad norm: 1.9761 | Clipped batches: 5 | Elapsed: 70.0s
+Clipped batches: 5/239
+Maximum pre-clipping gradient norm: 6.89731
+
+EPOCH SUMMARY
+Metric                Train     Validation
+------------------------------------------
+loss                 0.0225         0.1042
+accuracy             0.9940         0.9560
+precision            0.9920         0.9761
+recall               0.9949         0.9267
+f1                   0.9934         0.9508
+roc_auc              0.9997         0.9949
+
+Epoch duration: 1.24 minutes
+Peak allocated GPU memory: 4.77 GiB
+Best validation ROC-AUC: 0.996945
+Best epoch: 2
+Latest checkpoint saved.
+
+=================================================================
+EPOCH 5/5
+=================================================================
+Epoch 5 | Batch 20/239 | Loss: 0.0220 | Grad norm: 0.5459 | Clipped batches: 0 | Elapsed: 6.1s
+Epoch 5 | Batch 40/239 | Loss: 0.0167 | Grad norm: 0.7237 | Clipped batches: 0 | Elapsed: 11.9s
+Epoch 5 | Batch 60/239 | Loss: 0.0146 | Grad norm: 1.3031 | Clipped batches: 0 | Elapsed: 17.8s
+Epoch 5 | Batch 80/239 | Loss: 0.0144 | Grad norm: 0.4796 | Clipped batches: 0 | Elapsed: 23.6s
+Epoch 5 | Batch 100/239 | Loss: 0.0144 | Grad norm: 0.3772 | Clipped batches: 0 | Elapsed: 29.5s
+Epoch 5 | Batch 120/239 | Loss: 0.0160 | Grad norm: 0.0257 | Clipped batches: 1 | Elapsed: 35.3s
+Epoch 5 | Batch 140/239 | Loss: 0.0182 | Grad norm: 0.7020 | Clipped batches: 2 | Elapsed: 41.2s
+Epoch 5 | Batch 160/239 | Loss: 0.0177 | Grad norm: 0.0524 | Clipped batches: 2 | Elapsed: 47.0s
+Epoch 5 | Batch 180/239 | Loss: 0.0170 | Grad norm: 1.5886 | Clipped batches: 2 | Elapsed: 52.9s
+Epoch 5 | Batch 200/239 | Loss: 0.0168 | Grad norm: 0.6227 | Clipped batches: 2 | Elapsed: 58.7s
+Epoch 5 | Batch 220/239 | Loss: 0.0166 | Grad norm: 0.1037 | Clipped batches: 2 | Elapsed: 64.6s
+Epoch 5 | Batch 239/239 | Loss: 0.0169 | Grad norm: 5.8106 | Clipped batches: 3 | Elapsed: 70.1s
+Clipped batches: 3/239
+Maximum pre-clipping gradient norm: 7.17577
+
+EPOCH SUMMARY
+Metric                Train     Validation
+------------------------------------------
+loss                 0.0169         0.0898
+accuracy             0.9942         0.9670
+precision            0.9932         0.9416
+recall               0.9943         0.9893
+f1                   0.9937         0.9649
+roc_auc              0.9999         0.9971
+
+Epoch duration: 1.24 minutes
+Peak allocated GPU memory: 4.77 GiB
+New best model saved.
+Best validation ROC-AUC: 0.997131
+Best epoch: 5
+Latest checkpoint saved.
+
+=================================================================
+TRAINING COMPLETED
+=================================================================
+Completed epochs: 5
+Best epoch: 5
+Best validation ROC-AUC: 0.997131
+Current session training time: 6.22 minutes
+
+Saved files:
+/mnt/vstor/courses/csds465/kxd457/Final_project/checkpoints/best_model.pth
+/mnt/vstor/courses/csds465/kxd457/Final_project/checkpoints/latest_checkpoint.pth
+/mnt/vstor/courses/csds465/kxd457/Final_project/results/training_history.csv
+/mnt/vstor/courses/csds465/kxd457/Final_project/results/training_config.json
+
+Test dataset has not been evaluated.

@@ -1,0 +1,18 @@
+# Core machine learning
+torch==2.10.0
+torchvision==0.25.0
+
+# Numerical and statistical analysis
+numpy==2.4.6
+pandas==3.1.1
+scipy==1.17.1
+scikit-learn==1.9.1
+
+# Image processing
+pillow==13.0.0
+opencv-python==5.1.0.95
+scikit-image==0.26.0
+ImageHash==4.3.2
+
+# Visualization
+matplotlib==3.11.2

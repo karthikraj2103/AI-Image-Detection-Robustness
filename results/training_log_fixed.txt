@@ -1,0 +1,37 @@
+=================================================================
+RESNET-50 BASELINE TRAINING
+=================================================================
+Device: cuda:0
+GPU: NVIDIA GeForce RTX 2080 Ti
+
+Configuration:
+Training images: 7632
+Validation images: 1635
+Input resolution: 256
+Batch size: 32
+Total target epochs: 5
+Learning rate: 0.0001
+Weight decay: 0.01
+Random seed: 42
+
+=================================================================
+EPOCH 1/5
+=================================================================
+Epoch 1 | Batch 20/239 | Loss: 0.6463 | Elapsed: 4.7s
+Epoch 1 | Batch 40/239 | Loss: 0.5871 | Elapsed: 8.6s
+Epoch 1 | Batch 60/239 | Loss: 0.5176 | Elapsed: 12.5s
+Epoch 1 | Batch 80/239 | Loss: 0.4509 | Elapsed: 16.5s
+Epoch 1 | Batch 100/239 | Loss: 0.4064 | Elapsed: 20.4s
+Epoch 1 | Batch 120/239 | Loss: 0.3721 | Elapsed: 24.5s
+Epoch 1 | Batch 140/239 | Loss: 0.3398 | Elapsed: 28.7s
+Epoch 1 | Batch 160/239 | Loss: 0.3205 | Elapsed: 32.8s
+Epoch 1 | Batch 180/239 | Loss: 0.3027 | Elapsed: 37.1s
+Traceback (most recent call last):
+  File "/mnt/vstor/courses/csds465/kxd457/Final_project/train_e5.py", line 781, in <module>
+    main()
+  File "/mnt/vstor/courses/csds465/kxd457/Final_project/train_e5.py", line 598, in main
+    train_metrics = train_one_epoch(
+                    ^^^^^^^^^^^^^^^^
+  File "/mnt/vstor/courses/csds465/kxd457/Final_project/train_e5.py", line 154, in train_one_epoch
+    raise RuntimeError(
+RuntimeError: Non-finite loss at epoch 1, batch 198

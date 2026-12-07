@@ -1,0 +1,17 @@
+{
+    "interaction_definition": "sum(individual_metrics) - combined_metric - (number_of_components - 1) * baseline_metric",
+    "interpretation": "positive = amplification; negative = attenuation relative to an additive performance-loss reference",
+    "bootstrap_iterations": 2000,
+    "confidence_level": 0.95,
+    "confidence_interval_method": "paired_percentile_pointwise",
+    "metrics": [
+        "roc_auc",
+        "accuracy",
+        "recall",
+        "f1"
+    ],
+    "combined_conditions": 27,
+    "order_comparisons": 21,
+    "bounded_metric_policy": "Flag additive metric predictions outside the valid [0,1] metric range",
+    "multiple_comparison_note": "Bootstrap confidence intervals are pointwise and not adjusted for multiplicity"
+}

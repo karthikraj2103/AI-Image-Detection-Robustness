@@ -1,0 +1,114 @@
+=====================================================================================
+CONSOLIDATED RESULTS VERIFICATION
+=====================================================================================
+Baseline verification: PASSED
+Threshold: 0.8183331489562988
+Baseline ROC-AUC: 0.9964800601956358
+[01/77] blur_sigma_0p5: PASSED
+[02/77] blur_sigma_1p0: PASSED
+[03/77] blur_sigma_2p0: PASSED
+[04/77] c1_resize_jpeg_light: PASSED
+[05/77] c1_resize_jpeg_moderate: PASSED
+[06/77] c1_resize_jpeg_severe: PASSED
+[07/77] c2_crop_jpeg_light: PASSED
+[08/77] c2_crop_jpeg_moderate: PASSED
+[09/77] c2_crop_jpeg_severe: PASSED
+[10/77] c3_blur_jpeg_light: PASSED
+[11/77] c3_blur_jpeg_moderate: PASSED
+[12/77] c3_blur_jpeg_severe: PASSED
+[13/77] c4_resize_blur_light: PASSED
+[14/77] c4_resize_blur_moderate: PASSED
+[15/77] c4_resize_blur_severe: PASSED
+[16/77] c5_crop_resize_jpeg_light: PASSED
+[17/77] c5_crop_resize_jpeg_moderate: PASSED
+[18/77] c5_crop_resize_jpeg_severe: PASSED
+[19/77] c6_blur_resize_jpeg_light: PASSED
+[20/77] c6_blur_resize_jpeg_moderate: PASSED
+[21/77] c6_blur_resize_jpeg_severe: PASSED
+[22/77] c7_resize_webp_light: PASSED
+[23/77] c7_resize_webp_moderate: PASSED
+[24/77] c7_resize_webp_severe: PASSED
+[25/77] c8_crop_webp_light: PASSED
+[26/77] c8_crop_webp_moderate: PASSED
+[27/77] c8_crop_webp_severe: PASSED
+[28/77] c9_blur_webp_light: PASSED
+[29/77] c9_blur_webp_moderate: PASSED
+[30/77] c9_blur_webp_severe: PASSED
+[31/77] crop_60: PASSED
+[32/77] crop_75: PASSED
+[33/77] crop_90: PASSED
+[34/77] jpeg_q30: PASSED
+[35/77] jpeg_q50: PASSED
+[36/77] jpeg_q70: PASSED
+[37/77] jpeg_q90: PASSED
+[38/77] recompress_q50_q30: PASSED
+[39/77] recompress_q70_q50: PASSED
+[40/77] recompress_q90_q70: PASSED
+[41/77] resize_25_bicubic: PASSED
+[42/77] resize_25_bilinear: PASSED
+[43/77] resize_25_lanczos: PASSED
+[44/77] resize_25_nearest: PASSED
+[45/77] resize_50_bicubic: PASSED
+[46/77] resize_50_bilinear: PASSED
+[47/77] resize_50_lanczos: PASSED
+[48/77] resize_50_nearest: PASSED
+[49/77] resize_75_bicubic: PASSED
+[50/77] resize_75_bilinear: PASSED
+[51/77] resize_75_lanczos: PASSED
+[52/77] resize_75_nearest: PASSED
+[53/77] t1_jpeg_resize_light: PASSED
+[54/77] t1_jpeg_resize_moderate: PASSED
+[55/77] t1_jpeg_resize_severe: PASSED
+[56/77] t2_jpeg_crop_light: PASSED
+[57/77] t2_jpeg_crop_moderate: PASSED
+[58/77] t2_jpeg_crop_severe: PASSED
+[59/77] t3_jpeg_blur_light: PASSED
+[60/77] t3_jpeg_blur_moderate: PASSED
+[61/77] t3_jpeg_blur_severe: PASSED
+[62/77] t4_blur_resize_light: PASSED
+[63/77] t4_blur_resize_moderate: PASSED
+[64/77] t4_blur_resize_severe: PASSED
+[65/77] t5_webp_resize_light: PASSED
+[66/77] t5_webp_resize_moderate: PASSED
+[67/77] t5_webp_resize_severe: PASSED
+[68/77] t6_webp_crop_light: PASSED
+[69/77] t6_webp_crop_moderate: PASSED
+[70/77] t6_webp_crop_severe: PASSED
+[71/77] t7_webp_blur_light: PASSED
+[72/77] t7_webp_blur_moderate: PASSED
+[73/77] t7_webp_blur_severe: PASSED
+[74/77] webp_q30: PASSED
+[75/77] webp_q50: PASSED
+[76/77] webp_q70: PASSED
+[77/77] webp_q90: PASSED
+
+=====================================================================================
+CONSOLIDATED RESULTS SUMMARY
+=====================================================================================
+experiment_group
+baseline                 1
+combined                27
+individual              29
+transformation_order    21
+
+Total conditions: 78
+Unique conditions: 78
+Images per condition: 1636
+Total image evaluations: 127608
+Unique checkpoint identities: 1
+Unique manifest identities: 1
+Unique training epochs: 1
+Classification threshold: 0.8183331489562988
+Classification metric verification: PASSED
+Prediction alignment verification: PASSED
+Prediction flip verification: PASSED
+Image quality policy verification: PASSED
+Transformation-order metrics verification: PASSED
+Master CSV read-back verification: PASSED
+
+Saved files:
+/mnt/vstor/courses/csds465/kxd457/Final_project/results/analysis/master_results.csv
+/mnt/vstor/courses/csds465/kxd457/Final_project/results/analysis/results_verification.csv
+
+ALL CONSOLIDATION CHECKS PASSED
+No model inference performed.
